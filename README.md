@@ -50,9 +50,9 @@ That raises a concrete engineering question: **can one multilingual command inte
 
 ## Preview
 
-<p align="center"><a href="docs/assets/KrishiMitra_Demo.mp4"><img src="docs/assets/Video_Cover.png" alt="Watch the narrated KrishiMitra demo" width="620"></a></p>
+https://github.com/user-attachments/assets/1c1e2717-e5b9-4917-bbad-c95481d3e922
 
-**[Watch the demo (1 min 44 s)](docs/assets/KrishiMitra_Demo.mp4)**: captioned, with a synthetic voice-over; processing waits are shortened and disclosed on screen.
+**Demo (1 min 44 s):** captioned, with a synthetic voice-over; processing waits are shortened and disclosed on screen. [Download the MP4](docs/assets/KrishiMitra_Demo.mp4).
 
 <table>
 <tr>
