@@ -1,0 +1,30 @@
+{
+  "queries_with_tie_for_top_score": 72,
+  "top_tie_group_size": {
+    "min": 1,
+    "max": 45,
+    "mean": 14.45
+  },
+  "original_tiebreak_hit1": 85,
+  "expected_hit1_under_random_tiebreak_exact": 92.811,
+  "monte_carlo": {
+    "replications": 2000,
+    "seed": 20261210,
+    "hit@1": {
+      "min": 84,
+      "mean": 92.86,
+      "max": 108
+    },
+    "hit@3": {
+      "min": 101,
+      "mean": 111.36,
+      "max": 125
+    },
+    "hit@5": {
+      "min": 111,
+      "mean": 120.59,
+      "max": 130
+    }
+  },
+  "interpretation_guard": "Descriptive sensitivity of the lexical baseline to KB row order. It does not replace the pre-specified tie-breaking of configuration A."
+}

@@ -1,0 +1,301 @@
+text,intent,language,expected_behavior
+I irrigated tomato today,activity_log,en,Create one or more farm activity records.
+paddy crop diary dikhao,history_query,hinglish,Return matching timeline or crop diary records.
+गेहूं को सुरक्षित तरीके से कैसे संभालें,knowledge_query,hi,Retrieve agriculture knowledge with source and caution.
+potato reached maturity stage,crop_cycle_log,en,Create or update a crop cycle only when a supported crop is found.
+makka kis stage mein hai field visit ke baad,crop_cycle_query,hinglish,Return active crop-cycle status.
+कपास के पत्तों पर कीड़े हैं खेत देखने के बाद,crop_health_log,hi,Record crop-health observation.
+Create a reminder to weed sugarcane next week after field visit,reminder_create,en,Create reminder with date reference when available.
+Upcoming crop reminders dikhao field visit ke baad,reminder_query,hinglish,Return pending reminders or weekly farm schedule.
+गाना चलाओ,unknown,hi,Ask user to rephrase as a farm request.
+Applied 1 kg urea to mustard in field 5,activity_log,en,Create one or more farm activity records.
+soya ka fertilizer application record dikhao field 1 mein,history_query,hinglish,Return matching timeline or crop diary records.
+मूंगफली में कौन से लक्षण देखने चाहिए खेत 2 में,knowledge_query,hi,Retrieve agriculture knowledge with source and caution.
+I sowed brinjal seeds in field 3 for farm diary,crop_cycle_log,en,Create or update a crop cycle only when a supported crop is found.
+field 4 mein kaunsi crop active hai farm diary ke liye,crop_cycle_query,hinglish,Return active crop-cycle status.
+फूलगोभी के पौधे मुरझा रहे हैं फार्म डायरी के लिए,crop_health_log,hi,Record crop-health observation.
+Remind me to inspect banana and pea tomorrow for farm diary,reminder_create,en,Create reminder with date reference when available.
+Mere reminders dikhao evening round ke time,reminder_query,hinglish,Return pending reminders or weekly farm schedule.
+मुझे चुटकुला सुनाओ,unknown,hi,Ask user to rephrase as a farm request.
+I irrigated pea and rice today during evening round,activity_log,en,Create one or more farm activity records.
+field 5 ka weekly record dikhao evening round ke time,history_query,hinglish,Return matching timeline or crop diary records.
+Why are tomatoes leaves yellow with plot notes,knowledge_query,en,Retrieve agriculture knowledge with source and caution.
+plot 2 mein dhaan crop start kiya plot notes ke saath,crop_cycle_log,hinglish,Create or update a crop cycle only when a supported crop is found.
+मेरी सक्रिय फसलें दिखाओ प्लॉट नोट्स के साथ,crop_cycle_query,hi,Return active crop-cycle status.
+potatoes leaves have brown spots with plot notes,crop_health_log,en,Record crop-health observation.
+Mujhe kal makka mein paani dena yaad dilana,reminder_create,hinglish,Create reminder with date reference when available.
+आज के रिमाइंडर दिखाओ,reminder_query,hi,Return pending reminders or weekly farm schedule.
+Open YouTube,unknown,en,Ask user to rephrase as a farm request.
+Field 3 mein pyaz ka irrigation record karo,activity_log,hinglish,Create one or more farm activity records.
+मिर्च को आखिरी बार पानी कब दिया था खेत देखने के बाद,history_query,hi,Return matching timeline or crop diary records.
+What should I know about field preparation in mustard after field visit,knowledge_query,en,Retrieve agriculture knowledge with source and caution.
+soya flowering stage mein hai field visit ke baad,crop_cycle_log,hinglish,Create or update a crop cycle only when a supported crop is found.
+मैंने मूंगफली कब बोया था खेत देखने के बाद,crop_cycle_query,hi,Return active crop-cycle status.
+eggplant leaves are turning yellow in field 3,crop_health_log,en,Record crop-health observation.
+Mujhe 7 din baad patta gobhi check karna yaad dilana field 4 mein,reminder_create,hinglish,Create reminder with date reference when available.
+इस सप्ताह का फार्म शेड्यूल दिखाओ खेत 5 में,reminder_query,hi,Return pending reminders or weekly farm schedule.
+Call my friend,unknown,en,Ask user to rephrase as a farm request.
+Maine aam ko paani diya farm diary ke liye,activity_log,hinglish,Create one or more farm activity records.
+चना की फसल डायरी दिखाओ फार्म डायरी के लिए,history_query,hi,Return matching timeline or crop diary records.
+How should I manage peas safely for farm diary,knowledge_query,en,Retrieve agriculture knowledge with source and caution.
+bhindi maturity stage mein pahunch gaya farm diary ke liye,crop_cycle_log,hinglish,Create or update a crop cycle only when a supported crop is found.
+What stage is my tomato crop in during evening round,crop_cycle_query,en,Return active crop-cycle status.
+paddy ke patto par keede hain evening round ke time,crop_health_log,hinglish,Record crop-health observation.
+अगले सप्ताह गेहूं की निराई याद दिलाना शाम की जांच के समय,reminder_create,hi,Create reminder with date reference when available.
+Show upcoming crop reminders during evening round,reminder_query,en,Return pending reminders or weekly farm schedule.
+Gaana chalao,unknown,hinglish,Ask user to rephrase as a farm request.
+मैंने कपास में 1 किलो यूरिया डाला प्लॉट नोट्स के साथ,activity_log,hi,Create one or more farm activity records.
+Show fertilizer application records for sugarcane with plot notes,history_query,en,Return matching timeline or crop diary records.
+pyaz mein kaun se symptoms dekhne chahiye plot notes ke saath,knowledge_query,hinglish,Retrieve agriculture knowledge with source and caution.
+मैंने खेत 4 में मिर्च बोया,crop_cycle_log,hi,Create or update a crop cycle only when a supported crop is found.
+Which crop is active in field 5,crop_cycle_query,en,Return active crop-cycle status.
+soya plants murjha rahe hain,crop_health_log,hinglish,Record crop-health observation.
+कल मूंगफली और फूलगोभी की जांच याद दिलाना,reminder_create,hi,Create reminder with date reference when available.
+Show my reminders after field visit,reminder_query,en,Return pending reminders or weekly farm schedule.
+Mujhe joke sunao,unknown,hinglish,Ask user to rephrase as a farm request.
+मैंने फूलगोभी और चना को पानी दिया खेत देखने के बाद,activity_log,hi,Create one or more farm activity records.
+What happened in field 1 this week after field visit,history_query,en,Return matching timeline or crop diary records.
+aam ke patte peele kyu ho rahe hain field 2 mein,knowledge_query,hinglish,Retrieve agriculture knowledge with source and caution.
+प्लॉट 3 में चना की फसल शुरू की खेत 3 में,crop_cycle_log,hi,Create or update a crop cycle only when a supported crop is found.
+Show my active crops in field 4,crop_cycle_query,en,Return active crop-cycle status.
+bhindi mein brown spots dikh rahe hain field 5 mein,crop_health_log,hinglish,Record crop-health observation.
+Remind me to irrigate tomatoes tomorrow for farm diary,reminder_create,en,Create reminder with date reference when available.
+Aaj ke reminders dikhao farm diary ke liye,reminder_query,hinglish,Return pending reminders or weekly farm schedule.
+यूट्यूब खोलो,unknown,hi,Ask user to rephrase as a farm request.
+Recorded irrigation for potatoes in field 4 for farm diary,activity_log,en,Create one or more farm activity records.
+makka ko last paani kab diya tha evening round ke time,history_query,hinglish,Return matching timeline or crop diary records.
+कपास में Harvesting के लिए क्या ध्यान रखें शाम की जांच के समय,knowledge_query,hi,Retrieve agriculture knowledge with source and caution.
+sugarcane crop is flowering during evening round,crop_cycle_log,en,Create or update a crop cycle only when a supported crop is found.
+Maine pyaz kab boya tha evening round ke time,crop_cycle_query,hinglish,Return active crop-cycle status.
+मिर्च के पत्ते पीले हो रहे हैं प्लॉट नोट्स के साथ,crop_health_log,hi,Record crop-health observation.
+Remind me to check mustard after 7 days with plot notes,reminder_create,en,Create reminder with date reference when available.
+Is week ka farm schedule dikhao plot notes ke saath,reminder_query,hinglish,Return pending reminders or weekly farm schedule.
+मेरे दोस्त को कॉल करो,unknown,hi,Ask user to rephrase as a farm request.
+I irrigated eggplant today,activity_log,en,Create one or more farm activity records.
+patta gobhi crop diary dikhao,history_query,hinglish,Return matching timeline or crop diary records.
+फूलगोभी को सुरक्षित तरीके से कैसे संभालें,knowledge_query,hi,Retrieve agriculture knowledge with source and caution.
+banana reached maturity stage,crop_cycle_log,en,Create or update a crop cycle only when a supported crop is found.
+aam kis stage mein hai field visit ke baad,crop_cycle_query,hinglish,Return active crop-cycle status.
+चना के पत्तों पर कीड़े हैं खेत देखने के बाद,crop_health_log,hi,Record crop-health observation.
+Create a reminder to weed peas next week after field visit,reminder_create,en,Create reminder with date reference when available.
+Upcoming crop reminders dikhao field visit ke baad is crop cycle ke liye,reminder_query,hinglish,Return pending reminders or weekly farm schedule.
+Play music,unknown,en,Ask user to rephrase as a farm request.
+Maine paddy mein 1 kg urea dala field 2 mein,activity_log,hinglish,Create one or more farm activity records.
+गेहूं की गतिविधि रिकॉर्ड दिखाओ खेत 3 में,history_query,hi,Return matching timeline or crop diary records.
+What symptoms should I watch in potato in field 4,knowledge_query,en,Retrieve agriculture knowledge with source and caution.
+Maine field 5 mein makka boya farm diary ke liye,crop_cycle_log,hinglish,Create or update a crop cycle only when a supported crop is found.
+खेत 1 में कौन सी फसल चल रही है फार्म डायरी के लिए,crop_cycle_query,hi,Return active crop-cycle status.
+sugarcane plants are wilting for farm diary,crop_health_log,en,Record crop-health observation.
+Kal pyaz aur soya inspect karna yaad dilana farm diary ke liye,reminder_create,hinglish,Create reminder with date reference when available.
+मेरे रिमाइंडर दिखाओ शाम की जांच के समय,reminder_query,hi,Return pending reminders or weekly farm schedule.
+Tell me a joke,unknown,en,Ask user to rephrase as a farm request.
+Maine soya aur patta gobhi ko paani diya evening round ke time,activity_log,hinglish,Create one or more farm activity records.
+खेत 2 का साप्ताहिक रिकॉर्ड दिखाओ शाम की जांच के समय,history_query,hi,Return matching timeline or crop diary records.
+Why are brinjal leaves yellow with plot notes,knowledge_query,en,Retrieve agriculture knowledge with source and caution.
+plot 4 mein patta gobhi crop start kiya plot notes ke saath,crop_cycle_log,hinglish,Create or update a crop cycle only when a supported crop is found.
+मेरी सक्रिय फसलें दिखाओ प्लॉट नोट्स के साथ नहर के पास,crop_cycle_query,hi,Return active crop-cycle status.
+banana leaves have brown spots with plot notes,crop_health_log,en,Record crop-health observation.
+Mujhe kal aam mein paani dena yaad dilana,reminder_create,hinglish,Create reminder with date reference when available.
+आज के रिमाइंडर दिखाओ सुबह की जांच के समय,reminder_query,hi,Return pending reminders or weekly farm schedule.
+Open YouTube near the canal,unknown,en,Ask user to rephrase as a farm request.
+Field 5 mein bhindi ka irrigation record karo,activity_log,hinglish,Create one or more farm activity records.
+When did I last irrigate tomatoes after field visit,history_query,en,Return matching timeline or crop diary records.
+dhaan mein nutrient deficiency ke liye kya dhyan rakhein field visit ke baad,knowledge_query,hinglish,Retrieve agriculture knowledge with source and caution.
+गेहूं में फूल आ रहे हैं खेत देखने के बाद,crop_cycle_log,hi,Create or update a crop cycle only when a supported crop is found.
+When did I sow potatoes after field visit,crop_cycle_query,en,Return active crop-cycle status.
+makka ke patte peele ho rahe hain field 5 mein,crop_health_log,hinglish,Record crop-health observation.
+7 दिन बाद कपास जांचने की याद दिलाना खेत 1 में,reminder_create,hi,Create reminder with date reference when available.
+Show this week's farm schedule in field 2,reminder_query,en,Return pending reminders or weekly farm schedule.
+Mere friend ko call karo,unknown,hinglish,Ask user to rephrase as a farm request.
+मैंने मिर्च को पानी दिया फार्म डायरी के लिए,activity_log,hi,Create one or more farm activity records.
+Show mustard crop diary for farm diary,history_query,en,Return matching timeline or crop diary records.
+soya ko safely kaise manage karein farm diary ke liye,knowledge_query,hinglish,Retrieve agriculture knowledge with source and caution.
+मूंगफली पकने की अवस्था में है फार्म डायरी के लिए,crop_cycle_log,hi,Create or update a crop cycle only when a supported crop is found.
+What stage is my eggplant crop in during evening round,crop_cycle_query,en,Return active crop-cycle status.
+patta gobhi ke patto par keede hain evening round ke time,crop_health_log,hinglish,Record crop-health observation.
+अगले सप्ताह फूलगोभी की निराई याद दिलाना शाम की जांच के समय,reminder_create,hi,Create reminder with date reference when available.
+Show upcoming crop reminders during evening round for this crop cycle,reminder_query,en,Return pending reminders or weekly farm schedule.
+Gaana chalao field one mein,unknown,hinglish,Ask user to rephrase as a farm request.
+मैंने चना में 1 किलो यूरिया डाला प्लॉट नोट्स के साथ,activity_log,hi,Create one or more farm activity records.
+Show fertilizer application records for peas with plot notes,history_query,en,Return matching timeline or crop diary records.
+bhindi mein kaun se symptoms dekhne chahiye plot notes ke saath,knowledge_query,hinglish,Retrieve agriculture knowledge with source and caution.
+I sowed tomato seeds in field 1,crop_cycle_log,en,Create or update a crop cycle only when a supported crop is found.
+field 2 mein kaunsi crop active hai,crop_cycle_query,hinglish,Return active crop-cycle status.
+गेहूं के पौधे मुरझा रहे हैं,crop_health_log,hi,Record crop-health observation.
+Remind me to inspect potato and sugarcane tomorrow,reminder_create,en,Create reminder with date reference when available.
+Mere reminders dikhao field visit ke baad,reminder_query,hinglish,Return pending reminders or weekly farm schedule.
+मुझे चुटकुला सुनाओ सुबह की जांच के समय,unknown,hi,Ask user to rephrase as a farm request.
+I irrigated sugarcane and mustard today after field visit,activity_log,en,Create one or more farm activity records.
+field 3 ka weekly record dikhao field visit ke baad,history_query,hinglish,Return matching timeline or crop diary records.
+मिर्च के पत्ते पीले क्यों हो रहे हैं खेत 4 में,knowledge_query,hi,Retrieve agriculture knowledge with source and caution.
+Started mustard crop in plot 5 in field 5,crop_cycle_log,en,Create or update a crop cycle only when a supported crop is found.
+Active crops dikhao field 1 mein,crop_cycle_query,hinglish,Return active crop-cycle status.
+मूंगफली में भूरे धब्बे दिख रहे हैं खेत 2 में,crop_health_log,hi,Record crop-health observation.
+Remind me to irrigate brinjal tomorrow for farm diary,reminder_create,en,Create reminder with date reference when available.
+Aaj ke reminders dikhao farm diary ke liye morning round ke time,reminder_query,hinglish,Return pending reminders or weekly farm schedule.
+यूट्यूब खोलो नहर के पास,unknown,hi,Ask user to rephrase as a farm request.
+Recorded irrigation for banana in field 1 for farm diary,activity_log,en,Create one or more farm activity records.
+aam ko last paani kab diya tha evening round ke time,history_query,hinglish,Return matching timeline or crop diary records.
+चना में Fertilizer के लिए क्या ध्यान रखें शाम की जांच के समय,knowledge_query,hi,Retrieve agriculture knowledge with source and caution.
+pea crop is flowering during evening round,crop_cycle_log,en,Create or update a crop cycle only when a supported crop is found.
+Maine bhindi kab boya tha evening round ke time,crop_cycle_query,hinglish,Return active crop-cycle status.
+tomatoes leaves are turning yellow with plot notes,crop_health_log,en,Record crop-health observation.
+Mujhe 7 din baad dhaan check karna yaad dilana plot notes ke saath,reminder_create,hinglish,Create reminder with date reference when available.
+इस सप्ताह का फार्म शेड्यूल दिखाओ प्लॉट नोट्स के साथ,reminder_query,hi,Return pending reminders or weekly farm schedule.
+Call my friend for this crop cycle,unknown,en,Ask user to rephrase as a farm request.
+Maine makka ko paani diya,activity_log,hinglish,Create one or more farm activity records.
+कपास की फसल डायरी दिखाओ,history_query,hi,Return matching timeline or crop diary records.
+How should I manage sugarcane safely,knowledge_query,en,Retrieve agriculture knowledge with source and caution.
+pyaz maturity stage mein pahunch gaya,crop_cycle_log,hinglish,Create or update a crop cycle only when a supported crop is found.
+मिर्च किस अवस्था में है खेत देखने के बाद,crop_cycle_query,hi,Return active crop-cycle status.
+There are insects on mustard leaves after field visit,crop_health_log,en,Record crop-health observation.
+Next week soya ki nirai yaad dilana field visit ke baad,reminder_create,hinglish,Create reminder with date reference when available.
+आने वाले फसल रिमाइंडर दिखाओ खेत देखने के बाद,reminder_query,hi,Return pending reminders or weekly farm schedule.
+Play music in field one,unknown,en,Ask user to rephrase as a farm request.
+Maine patta gobhi mein 1 kg urea dala field 4 mein,activity_log,hinglish,Create one or more farm activity records.
+फूलगोभी की गतिविधि रिकॉर्ड दिखाओ खेत 5 में,history_query,hi,Return matching timeline or crop diary records.
+What symptoms should I watch in banana in field 1,knowledge_query,en,Retrieve agriculture knowledge with source and caution.
+Maine field 2 mein aam boya farm diary ke liye,crop_cycle_log,hinglish,Create or update a crop cycle only when a supported crop is found.
+खेत 3 में कौन सी फसल चल रही है फार्म डायरी के लिए,crop_cycle_query,hi,Return active crop-cycle status.
+peas plants are wilting for farm diary,crop_health_log,en,Record crop-health observation.
+Kal bhindi aur gehun inspect karna yaad dilana farm diary ke liye,reminder_create,hinglish,Create reminder with date reference when available.
+Show my reminders during evening round,reminder_query,en,Return pending reminders or weekly farm schedule.
+Mujhe joke sunao morning round ke time,unknown,hinglish,Ask user to rephrase as a farm request.
+मैंने गेहूं और कपास को पानी दिया शाम की जांच के समय,activity_log,hi,Create one or more farm activity records.
+What happened in field 4 this week during evening round,history_query,en,Return matching timeline or crop diary records.
+makka ke patte peele kyu ho rahe hain plot notes ke saath,knowledge_query,hinglish,Retrieve agriculture knowledge with source and caution.
+प्लॉट 1 में कपास की फसल शुरू की प्लॉट नोट्स के साथ,crop_cycle_log,hi,Create or update a crop cycle only when a supported crop is found.
+Show my active crops with plot notes,crop_cycle_query,en,Return active crop-cycle status.
+pyaz mein brown spots dikh rahe hain plot notes ke saath,crop_health_log,hinglish,Record crop-health observation.
+कल मिर्च को पानी देने की याद दिलाना,reminder_create,hi,Create reminder with date reference when available.
+What reminders do I have today,reminder_query,en,Return pending reminders or weekly farm schedule.
+YouTube kholo,unknown,hinglish,Ask user to rephrase as a farm request.
+खेत 2 में मूंगफली की गतिविधि रिकॉर्ड करो,activity_log,hi,Create one or more farm activity records.
+When did I last irrigate brinjal after field visit,history_query,en,Return matching timeline or crop diary records.
+patta gobhi mein weed ke liye kya dhyan rakhein field visit ke baad,knowledge_query,hinglish,Retrieve agriculture knowledge with source and caution.
+फूलगोभी में फूल आ रहे हैं खेत देखने के बाद,crop_cycle_log,hi,Create or update a crop cycle only when a supported crop is found.
+When did I sow banana after field visit,crop_cycle_query,en,Return active crop-cycle status.
+aam ke patte peele ho rahe hain field 2 mein,crop_health_log,hinglish,Record crop-health observation.
+7 दिन बाद चना जांचने की याद दिलाना खेत 3 में,reminder_create,hi,Create reminder with date reference when available.
+Show this week's farm schedule in field 4,reminder_query,en,Return pending reminders or weekly farm schedule.
+Mere friend ko call karo is crop cycle ke liye,unknown,hinglish,Ask user to rephrase as a farm request.
+I irrigated tomatoes today for farm diary,activity_log,en,Create one or more farm activity records.
+dhaan crop diary dikhao farm diary ke liye,history_query,hinglish,Return matching timeline or crop diary records.
+गेहूं को सुरक्षित तरीके से कैसे संभालें फार्म डायरी के लिए,knowledge_query,hi,Retrieve agriculture knowledge with source and caution.
+potatoes reached maturity stage for farm diary,crop_cycle_log,en,Create or update a crop cycle only when a supported crop is found.
+makka kis stage mein hai evening round ke time,crop_cycle_query,hinglish,Return active crop-cycle status.
+कपास के पत्तों पर कीड़े हैं शाम की जांच के समय,crop_health_log,hi,Record crop-health observation.
+Create a reminder to weed sugarcane next week during evening round,reminder_create,en,Create reminder with date reference when available.
+Upcoming crop reminders dikhao evening round ke time,reminder_query,hinglish,Return pending reminders or weekly farm schedule.
+गाना चलाओ खेत एक में,unknown,hi,Ask user to rephrase as a farm request.
+Applied 1 kg urea to mustard with plot notes,activity_log,en,Create one or more farm activity records.
+soya ka fertilizer application record dikhao plot notes ke saath,history_query,hinglish,Return matching timeline or crop diary records.
+मूंगफली में कौन से लक्षण देखने चाहिए प्लॉट नोट्स के साथ,knowledge_query,hi,Retrieve agriculture knowledge with source and caution.
+I sowed eggplant seeds in field 3,crop_cycle_log,en,Create or update a crop cycle only when a supported crop is found.
+field 4 mein kaunsi crop active hai,crop_cycle_query,hinglish,Return active crop-cycle status.
+फूलगोभी के पौधे मुरझा रहे हैं,crop_health_log,hi,Record crop-health observation.
+Remind me to inspect banana and peas tomorrow,reminder_create,en,Create reminder with date reference when available.
+Mere reminders dikhao field visit ke baad field one mein,reminder_query,hinglish,Return pending reminders or weekly farm schedule.
+मुझे चुटकुला सुनाओ सुबह की जांच के समय 197,unknown,hi,Ask user to rephrase as a farm request.
+I irrigated peas and paddy today after field visit,activity_log,en,Create one or more farm activity records.
+field 5 ka weekly record dikhao field visit ke baad,history_query,hinglish,Return matching timeline or crop diary records.
+Why are tomato leaves yellow in field 1,knowledge_query,en,Retrieve agriculture knowledge with source and caution.
+plot 2 mein paddy crop start kiya field 2 mein,crop_cycle_log,hinglish,Create or update a crop cycle only when a supported crop is found.
+मेरी सक्रिय फसलें दिखाओ खेत 3 में,crop_cycle_query,hi,Return active crop-cycle status.
+potato leaves have brown spots in field 4,crop_health_log,en,Record crop-health observation.
+Mujhe kal makka mein paani dena yaad dilana farm diary ke liye,reminder_create,hinglish,Create reminder with date reference when available.
+आज के रिमाइंडर दिखाओ फार्म डायरी के लिए,reminder_query,hi,Return pending reminders or weekly farm schedule.
+Open YouTube near the canal 206,unknown,en,Ask user to rephrase as a farm request.
+Field 3 mein pyaz ka irrigation record karo farm diary ke liye,activity_log,hinglish,Create one or more farm activity records.
+मिर्च को आखिरी बार पानी कब दिया था शाम की जांच के समय,history_query,hi,Return matching timeline or crop diary records.
+What should I know about field preparation in mustard during evening round,knowledge_query,en,Retrieve agriculture knowledge with source and caution.
+soya flowering stage mein hai evening round ke time,crop_cycle_log,hinglish,Create or update a crop cycle only when a supported crop is found.
+मैंने मूंगफली कब बोया था शाम की जांच के समय,crop_cycle_query,hi,Return active crop-cycle status.
+brinjal leaves are turning yellow with plot notes,crop_health_log,en,Record crop-health observation.
+Mujhe 7 din baad patta gobhi check karna yaad dilana plot notes ke saath,reminder_create,hinglish,Create reminder with date reference when available.
+इस सप्ताह का फार्म शेड्यूल दिखाओ प्लॉट नोट्स के साथ नहर के पास,reminder_query,hi,Return pending reminders or weekly farm schedule.
+Call my friend for this crop cycle 215,unknown,en,Ask user to rephrase as a farm request.
+Maine aam ko paani diya,activity_log,hinglish,Create one or more farm activity records.
+चना की फसल डायरी दिखाओ,history_query,hi,Return matching timeline or crop diary records.
+How should I manage pea safely,knowledge_query,en,Retrieve agriculture knowledge with source and caution.
+bhindi maturity stage mein pahunch gaya,crop_cycle_log,hinglish,Create or update a crop cycle only when a supported crop is found.
+What stage is my tomatoes crop in after field visit,crop_cycle_query,en,Return active crop-cycle status.
+dhaan ke patto par keede hain field visit ke baad,crop_health_log,hinglish,Record crop-health observation.
+अगले सप्ताह गेहूं की निराई याद दिलाना खेत देखने के बाद,reminder_create,hi,Create reminder with date reference when available.
+Show upcoming crop reminders after field visit,reminder_query,en,Return pending reminders or weekly farm schedule.
+Gaana chalao field one mein 224,unknown,hinglish,Ask user to rephrase as a farm request.
+मैंने कपास में 1 किलो यूरिया डाला खेत 1 में,activity_log,hi,Create one or more farm activity records.
+Show fertilizer application records for sugarcane in field 2,history_query,en,Return matching timeline or crop diary records.
+pyaz mein kaun se symptoms dekhne chahiye field 3 mein,knowledge_query,hinglish,Retrieve agriculture knowledge with source and caution.
+मैंने खेत 4 में मिर्च बोया फार्म डायरी के लिए,crop_cycle_log,hi,Create or update a crop cycle only when a supported crop is found.
+Which crop is active in field 5 for farm diary,crop_cycle_query,en,Return active crop-cycle status.
+soya plants murjha rahe hain farm diary ke liye,crop_health_log,hinglish,Record crop-health observation.
+कल मूंगफली और फूलगोभी की जांच याद दिलाना फार्म डायरी के लिए,reminder_create,hi,Create reminder with date reference when available.
+Show my reminders during evening round in field one,reminder_query,en,Return pending reminders or weekly farm schedule.
+Mujhe joke sunao morning round ke time 233,unknown,hinglish,Ask user to rephrase as a farm request.
+मैंने फूलगोभी और चना को पानी दिया शाम की जांच के समय,activity_log,hi,Create one or more farm activity records.
+What happened in field 1 this week during evening round,history_query,en,Return matching timeline or crop diary records.
+aam ke patte peele kyu ho rahe hain plot notes ke saath,knowledge_query,hinglish,Retrieve agriculture knowledge with source and caution.
+प्लॉट 3 में चना की फसल शुरू की प्लॉट नोट्स के साथ,crop_cycle_log,hi,Create or update a crop cycle only when a supported crop is found.
+Show my active crops with plot notes near the canal,crop_cycle_query,en,Return active crop-cycle status.
+bhindi mein brown spots dikh rahe hain plot notes ke saath,crop_health_log,hinglish,Record crop-health observation.
+Remind me to irrigate tomato tomorrow,reminder_create,en,Create reminder with date reference when available.
+Aaj ke reminders dikhao,reminder_query,hinglish,Return pending reminders or weekly farm schedule.
+यूट्यूब खोलो नहर के पास 242,unknown,hi,Ask user to rephrase as a farm request.
+Recorded irrigation for potato in field 4,activity_log,en,Create one or more farm activity records.
+makka ko last paani kab diya tha field visit ke baad,history_query,hinglish,Return matching timeline or crop diary records.
+कपास में Harvesting के लिए क्या ध्यान रखें खेत देखने के बाद,knowledge_query,hi,Retrieve agriculture knowledge with source and caution.
+sugarcane crop is flowering after field visit,crop_cycle_log,en,Create or update a crop cycle only when a supported crop is found.
+Maine pyaz kab boya tha field visit ke baad,crop_cycle_query,hinglish,Return active crop-cycle status.
+मिर्च के पत्ते पीले हो रहे हैं खेत 4 में,crop_health_log,hi,Record crop-health observation.
+Remind me to check mustard after 7 days in field 5,reminder_create,en,Create reminder with date reference when available.
+Is week ka farm schedule dikhao field 1 mein,reminder_query,hinglish,Return pending reminders or weekly farm schedule.
+मेरे दोस्त को कॉल करो इस फसल चक्र के लिए,unknown,hi,Ask user to rephrase as a farm request.
+I irrigated brinjal today for farm diary,activity_log,en,Create one or more farm activity records.
+patta gobhi crop diary dikhao farm diary ke liye,history_query,hinglish,Return matching timeline or crop diary records.
+फूलगोभी को सुरक्षित तरीके से कैसे संभालें फार्म डायरी के लिए,knowledge_query,hi,Retrieve agriculture knowledge with source and caution.
+banana reached maturity stage for farm diary,crop_cycle_log,en,Create or update a crop cycle only when a supported crop is found.
+aam kis stage mein hai evening round ke time,crop_cycle_query,hinglish,Return active crop-cycle status.
+चना के पत्तों पर कीड़े हैं शाम की जांच के समय,crop_health_log,hi,Record crop-health observation.
+Create a reminder to weed pea next week during evening round,reminder_create,en,Create reminder with date reference when available.
+Upcoming crop reminders dikhao evening round ke time is crop cycle ke liye,reminder_query,hinglish,Return pending reminders or weekly farm schedule.
+Play music in field one 260,unknown,en,Ask user to rephrase as a farm request.
+Maine dhaan mein 1 kg urea dala plot notes ke saath,activity_log,hinglish,Create one or more farm activity records.
+गेहूं की गतिविधि रिकॉर्ड दिखाओ प्लॉट नोट्स के साथ,history_query,hi,Return matching timeline or crop diary records.
+What symptoms should I watch in potatoes with plot notes,knowledge_query,en,Retrieve agriculture knowledge with source and caution.
+Maine field 5 mein makka boya,crop_cycle_log,hinglish,Create or update a crop cycle only when a supported crop is found.
+खेत 1 में कौन सी फसल चल रही है,crop_cycle_query,hi,Return active crop-cycle status.
+sugarcane plants are wilting,crop_health_log,en,Record crop-health observation.
+Kal pyaz aur soya inspect karna yaad dilana,reminder_create,hinglish,Create reminder with date reference when available.
+मेरे रिमाइंडर दिखाओ खेत देखने के बाद,reminder_query,hi,Return pending reminders or weekly farm schedule.
+Tell me a joke during morning round,unknown,en,Ask user to rephrase as a farm request.
+Maine soya aur patta gobhi ko paani diya field visit ke baad,activity_log,hinglish,Create one or more farm activity records.
+खेत 2 का साप्ताहिक रिकॉर्ड दिखाओ खेत देखने के बाद,history_query,hi,Return matching timeline or crop diary records.
+Why are eggplant leaves yellow in field 3,knowledge_query,en,Retrieve agriculture knowledge with source and caution.
+plot 4 mein patta gobhi crop start kiya field 4 mein,crop_cycle_log,hinglish,Create or update a crop cycle only when a supported crop is found.
+मेरी सक्रिय फसलें दिखाओ खेत 5 में,crop_cycle_query,hi,Return active crop-cycle status.
+banana leaves have brown spots in field 1,crop_health_log,en,Record crop-health observation.
+Mujhe kal aam mein paani dena yaad dilana farm diary ke liye,reminder_create,hinglish,Create reminder with date reference when available.
+आज के रिमाइंडर दिखाओ फार्म डायरी के लिए सुबह की जांच के समय,reminder_query,hi,Return pending reminders or weekly farm schedule.
+Open YouTube near the canal 278,unknown,en,Ask user to rephrase as a farm request.
+Field 5 mein bhindi ka irrigation record karo farm diary ke liye,activity_log,hinglish,Create one or more farm activity records.
+When did I last irrigate tomato during evening round,history_query,en,Return matching timeline or crop diary records.
+paddy mein nutrient deficiency ke liye kya dhyan rakhein evening round ke time,knowledge_query,hinglish,Retrieve agriculture knowledge with source and caution.
+गेहूं में फूल आ रहे हैं शाम की जांच के समय,crop_cycle_log,hi,Create or update a crop cycle only when a supported crop is found.
+When did I sow potato during evening round,crop_cycle_query,en,Return active crop-cycle status.
+makka ke patte peele ho rahe hain plot notes ke saath,crop_health_log,hinglish,Record crop-health observation.
+7 दिन बाद कपास जांचने की याद दिलाना प्लॉट नोट्स के साथ,reminder_create,hi,Create reminder with date reference when available.
+Show this week's farm schedule with plot notes,reminder_query,en,Return pending reminders or weekly farm schedule.
+Mere friend ko call karo is crop cycle ke liye 287,unknown,hinglish,Ask user to rephrase as a farm request.
+मैंने मिर्च को पानी दिया,activity_log,hi,Create one or more farm activity records.
+Show mustard crop diary,history_query,en,Return matching timeline or crop diary records.
+soya ko safely kaise manage karein,knowledge_query,hinglish,Retrieve agriculture knowledge with source and caution.
+मूंगफली पकने की अवस्था में है,crop_cycle_log,hi,Create or update a crop cycle only when a supported crop is found.
+What stage is my brinjal crop in after field visit,crop_cycle_query,en,Return active crop-cycle status.
+patta gobhi ke patto par keede hain field visit ke baad,crop_health_log,hinglish,Record crop-health observation.
+अगले सप्ताह फूलगोभी की निराई याद दिलाना खेत देखने के बाद,reminder_create,hi,Create reminder with date reference when available.
+Show upcoming crop reminders after field visit for this crop cycle,reminder_query,en,Return pending reminders or weekly farm schedule.
+Gaana chalao field one mein 296,unknown,hinglish,Ask user to rephrase as a farm request.
+मैंने चना में 1 किलो यूरिया डाला खेत 3 में,activity_log,hi,Create one or more farm activity records.
+Show fertilizer application records for pea in field 4,history_query,en,Return matching timeline or crop diary records.
+bhindi mein kaun se symptoms dekhne chahiye field 5 mein,knowledge_query,hinglish,Retrieve agriculture knowledge with source and caution.

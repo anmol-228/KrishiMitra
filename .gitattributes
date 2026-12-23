@@ -1,0 +1,12 @@
+* text=auto
+*.sh text eol=lf
+
+# Keep data and saved evidence byte-for-byte
+ml/data/** -text
+ml/models/** -text
+evaluation/results/** -text
+
+*.png binary
+*.mp4 binary
+*.npy binary
+*.joblib binary

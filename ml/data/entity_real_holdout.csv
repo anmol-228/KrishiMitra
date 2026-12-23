@@ -1,0 +1,30 @@
+text,language,expected_crops,expected_activity,expected_plot,expected_input,expected_quantity,expected_quantity_unit,expected_growth_stage,expected_symptom,expected_reminder_date,expected_calendar_date,expected_intent
+chucked about 3 bags of compost onto the potato beds,en,Potato,Fertilizer Application,,Compost,3,bags,,,,,activity_log
+gave the wheat field a good spray against those bugs,en,Wheat,Pesticide Spray,,,,,,,,,activity_log
+just finished watering my tomato patch a little while ago,en,Tomato,Irrigation,,,,,,,,,activity_log
+put down some urea on the paddy this morning,en,Paddy,Fertilizer Application,,Urea,,,,,,,activity_log
+sprayed the cotton with 2 litres of pesticide near the canal,en,Cotton,Pesticide Spray,,Pesticide,2,litres,,,,,activity_log
+dropped 10 kg of dap into the mustard field today,en,Mustard,Fertilizer Application,,DAP,10,kg,,,,today,activity_log
+weeded the onion rows behind the house,en,Onion,Weeding,,,,,,,,,activity_log
+maine gehu pe dawai chidak di kal raat,hinglish,Wheat,Pesticide Spray,,,,,,,,,activity_log
+aaj subah maine tamatar ko paani de diya,hinglish,Tomato,Irrigation,,,,,,,,today,activity_log
+abhi abhi paddy field me 5 kg urea daala,hinglish,Paddy,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+maine tamatar aur mirch dono me spray kiya,hinglish,Tomato;Chilli,Pesticide Spray,,,,,,,,,activity_log
+आज मैंने प्याज़ की क्यारी में निराई की,hi,Onion,Weeding,,,,,,,,,activity_log
+सुबह मक्के के खेत में पानी लगाया,hi,Maize,Irrigation,,,,,,,,,activity_log
+मैंने गेहूं और सरसों में खाद डाली,hi,Wheat;Mustard,Fertilizer Application,,,,,,,,,activity_log
+the wheat has just started flowering this week,en,Wheat,,,,,,Flowering,,,this week,crop_cycle_log
+transplanted the paddy saplings into the lower field today,en,Paddy,Transplanting,,,,,,,,today,crop_cycle_log
+i sowed soybean seeds across the back plot,en,Soybean,Sowing,,,,,,,,,crop_cycle_log
+mirch ab badhwar wali stage me hai,hinglish,Chilli,,,,,,Vegetative Growth,,,,crop_cycle_query
+some white powdery patches showing on the mango leaves,en,Mango,,,,,,,Powdery Mildew,,,crop_health_log
+my chilli plants are looking wilted and droopy today,en,Chilli,,,,,,,Wilting,,,crop_health_log
+there are tiny insects chewing the cabbage leaves,en,Cabbage,,,,,,,Insects,,,crop_health_log
+tamatar ke patton par peele dhabbe dikh rahe hain,hinglish,Tomato,,,,,,,Yellow Leaves,,,crop_health_log
+भिंडी के पत्ते मुरझा रहे हैं,hi,Okra,,,,,,,Wilting,,,crop_health_log
+remind me to spray the paddy day after tomorrow,en,Paddy,Pesticide Spray,,,,,,,day after tomorrow,,reminder_create
+set a reminder to water the onions tomorrow morning,en,Onion,Irrigation,,,,,,,tomorrow,,reminder_create
+kal tamatar ko paani dene ki yaad dilana,hinglish,Tomato,Irrigation,,,,,,,tomorrow,,reminder_create
+अगले हफ्ते गेहूं की निराई याद दिलाना,hi,Wheat,Weeding,,,,,,,next week,,reminder_create
+i irrigated tomato and paddy and onion all in one go,en,Tomato;Paddy;Onion,Irrigation,,,,,,,,,activity_log
+applied 4 bags of compost to brinjal and okra,en,Brinjal;Okra,Fertilizer Application,,Compost,4,bags,,,,,activity_log

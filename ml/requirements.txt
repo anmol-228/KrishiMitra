@@ -1,0 +1,13 @@
+pandas
+numpy
+# Pinned: ml/models/*.joblib were trained with 1.6.1 and scikit-learn does not support
+# loading models across versions. Needs Python 3.9-3.13 (1.6.1 has no 3.14 wheels; untested).
+scikit-learn==1.6.1
+joblib
+# Free local semantic retrieval (multilingual MiniLM)
+sentence-transformers
+# PyTorch (CPU-only is fine for MiniLM inference; also installed by sentence-transformers on most platforms)
+torch
+# Free local STT (Vosk — offline, no API key)
+vosk
+soundfile

@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Build outputs
+dist/
+frontend/dist/
+build/
+coverage/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+.claude/
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local-only downloaded Vosk model weights at the repository root
+/models/
+
+# Logs and temporary files
+logs/
+*.log
+.DS_Store
+.cache/
+temp/
+tmp/
+render_fix/
+
+# LaTeX/build artifacts
+*.aux
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.toc
+*.out
+*.lof
+*.lot
+
+# Archived cleanup material and packages
+archive/
+*.zip

@@ -1,0 +1,515 @@
+text,language,expected_crops,expected_activity,expected_plot,expected_input,expected_quantity,expected_quantity_unit,expected_growth_stage,expected_symptom,expected_reminder_date,expected_calendar_date,expected_intent
+I irrigated tomato in field one today,en,Tomato,Irrigation,Field One,,,,,,,today,activity_log
+Applied 5 kg urea to paddy,en,Paddy,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+Sprayed 2 litres pesticide on wheat,en,Wheat,Pesticide Spray,,Pesticide,2,litres,,,,,activity_log
+potato crop is flowering,en,Potato,,,,,,Flowering,,,,crop_cycle_log
+maize leaves are turning yellow,en,Maize,,,,,,,Yellow Leaves,,,crop_health_log
+Remind me to irrigate cotton tomorrow,en,Cotton,Irrigation,,,,,,,tomorrow,,reminder_create
+Maine field two mein ganna ko paani diya,hinglish,Sugarcane,Irrigation,Field Two,,,,,,,,activity_log
+Maine pyaz mein 5 kg urea dala,hinglish,Onion,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+mirch ke patte peele ho rahe hain,hinglish,Chilli,,,,,,,Yellow Leaves,,,crop_health_log
+Mujhe kal sarson check karna yaad dilana,hinglish,Mustard,,,,,,,,tomorrow,,reminder_create
+मैंने सोयाबीन में 5 किलो यूरिया डाला,hi,Soybean,Fertilizer Application,,Urea,5,किलो,,,,,activity_log
+मूंगफली के पत्ते पीले हो रहे हैं,hi,Groundnut,,,,,,,Yellow Leaves,,,crop_health_log
+कल बैंगन को पानी देने की याद दिलाना,hi,Brinjal,Irrigation,,,,,,,tomorrow,,reminder_create
+पत्ता गोभी में फूल आ रहे हैं,hi,Cabbage,,,,,,Flowering,,,,crop_cycle_log
+I irrigated cauliflower in field one today,en,Cauliflower,Irrigation,Field One,,,,,,,today,activity_log
+Applied 5 kg urea to banana,en,Banana,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+Sprayed 2 litres pesticide on mango,en,Mango,Pesticide Spray,,Pesticide,2,litres,,,,,activity_log
+gram crop is flowering,en,Gram,,,,,,Flowering,,,,crop_cycle_log
+pea leaves are turning yellow,en,Pea,,,,,,,Yellow Leaves,,,crop_health_log
+Remind me to irrigate okra tomorrow,en,Okra,Irrigation,,,,,,,tomorrow,,reminder_create
+Maine field two mein tomato ko paani diya,hinglish,Tomato,Irrigation,Field Two,,,,,,,,activity_log
+Maine paddy mein 5 kg urea dala,hinglish,Paddy,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+gehun ke patte peele ho rahe hain,hinglish,Wheat,,,,,,,Yellow Leaves,,,crop_health_log
+Mujhe kal aloo check karna yaad dilana,hinglish,Potato,,,,,,,,tomorrow,,reminder_create
+मैंने मक्का में 5 किलो यूरिया डाला,hi,Maize,Fertilizer Application,,Urea,5,किलो,,,,,activity_log
+कपास के पत्ते पीले हो रहे हैं,hi,Cotton,,,,,,,Yellow Leaves,,,crop_health_log
+कल गन्ना को पानी देने की याद दिलाना,hi,Sugarcane,Irrigation,,,,,,,tomorrow,,reminder_create
+प्याज में फूल आ रहे हैं,hi,Onion,,,,,,Flowering,,,,crop_cycle_log
+I irrigated chilli in field one today,en,Chilli,Irrigation,Field One,,,,,,,today,activity_log
+Applied 5 kg urea to mustard,en,Mustard,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+Sprayed 2 litres pesticide on soybean,en,Soybean,Pesticide Spray,,Pesticide,2,litres,,,,,activity_log
+groundnut crop is flowering,en,Groundnut,,,,,,Flowering,,,,crop_cycle_log
+brinjal leaves are turning yellow,en,Brinjal,,,,,,,Yellow Leaves,,,crop_health_log
+Remind me to irrigate cabbage tomorrow,en,Cabbage,Irrigation,,,,,,,tomorrow,,reminder_create
+Maine field two mein gobhi ko paani diya,hinglish,Cauliflower,Irrigation,Field Two,,,,,,,,activity_log
+Maine kela mein 5 kg urea dala,hinglish,Banana,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+aam ke patte peele ho rahe hain,hinglish,Mango,,,,,,,Yellow Leaves,,,crop_health_log
+Mujhe kal chana check karna yaad dilana,hinglish,Gram,,,,,,,,tomorrow,,reminder_create
+मैंने मटर में 5 किलो यूरिया डाला,hi,Pea,Fertilizer Application,,Urea,5,किलो,,,,,activity_log
+भिंडी के पत्ते पीले हो रहे हैं,hi,Okra,,,,,,,Yellow Leaves,,,crop_health_log
+कल टमाटर को पानी देने की याद दिलाना,hi,Tomato,Irrigation,,,,,,,tomorrow,,reminder_create
+धान में फूल आ रहे हैं,hi,Paddy,,,,,,Flowering,,,,crop_cycle_log
+I irrigated wheat in field one today,en,Wheat,Irrigation,Field One,,,,,,,today,activity_log
+Applied 5 kg urea to potato,en,Potato,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+Sprayed 2 litres pesticide on maize,en,Maize,Pesticide Spray,,Pesticide,2,litres,,,,,activity_log
+cotton crop is flowering,en,Cotton,,,,,,Flowering,,,,crop_cycle_log
+sugarcane leaves are turning yellow,en,Sugarcane,,,,,,,Yellow Leaves,,,crop_health_log
+Remind me to irrigate onion tomorrow,en,Onion,Irrigation,,,,,,,tomorrow,,reminder_create
+Maine field two mein mirch ko paani diya,hinglish,Chilli,Irrigation,Field Two,,,,,,,,activity_log
+Maine sarson mein 5 kg urea dala,hinglish,Mustard,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+soya ke patte peele ho rahe hain,hinglish,Soybean,,,,,,,Yellow Leaves,,,crop_health_log
+Mujhe kal mungfali check karna yaad dilana,hinglish,Groundnut,,,,,,,,tomorrow,,reminder_create
+मैंने बैंगन में 5 किलो यूरिया डाला,hi,Brinjal,Fertilizer Application,,Urea,5,किलो,,,,,activity_log
+पत्ता गोभी के पत्ते पीले हो रहे हैं,hi,Cabbage,,,,,,,Yellow Leaves,,,crop_health_log
+कल फूलगोभी को पानी देने की याद दिलाना,hi,Cauliflower,Irrigation,,,,,,,tomorrow,,reminder_create
+केला में फूल आ रहे हैं,hi,Banana,,,,,,Flowering,,,,crop_cycle_log
+I irrigated mango in field one today,en,Mango,Irrigation,Field One,,,,,,,today,activity_log
+Applied 5 kg urea to gram,en,Gram,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+Sprayed 2 litres pesticide on pea,en,Pea,Pesticide Spray,,Pesticide,2,litres,,,,,activity_log
+okra crop is flowering,en,Okra,,,,,,Flowering,,,,crop_cycle_log
+tomato leaves are turning yellow,en,Tomato,,,,,,,Yellow Leaves,,,crop_health_log
+Remind me to irrigate paddy tomorrow,en,Paddy,Irrigation,,,,,,,tomorrow,,reminder_create
+Maine field two mein gehun ko paani diya,hinglish,Wheat,Irrigation,Field Two,,,,,,,,activity_log
+Maine aloo mein 5 kg urea dala,hinglish,Potato,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+makka ke patte peele ho rahe hain,hinglish,Maize,,,,,,,Yellow Leaves,,,crop_health_log
+Mujhe kal kapas check karna yaad dilana,hinglish,Cotton,,,,,,,,tomorrow,,reminder_create
+मैंने गन्ना में 5 किलो यूरिया डाला,hi,Sugarcane,Fertilizer Application,,Urea,5,किलो,,,,,activity_log
+प्याज के पत्ते पीले हो रहे हैं,hi,Onion,,,,,,,Yellow Leaves,,,crop_health_log
+कल मिर्च को पानी देने की याद दिलाना,hi,Chilli,Irrigation,,,,,,,tomorrow,,reminder_create
+सरसों में फूल आ रहे हैं,hi,Mustard,,,,,,Flowering,,,,crop_cycle_log
+I irrigated soybean in field one today,en,Soybean,Irrigation,Field One,,,,,,,today,activity_log
+Applied 5 kg urea to groundnut,en,Groundnut,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+Sprayed 2 litres pesticide on brinjal,en,Brinjal,Pesticide Spray,,Pesticide,2,litres,,,,,activity_log
+cabbage crop is flowering,en,Cabbage,,,,,,Flowering,,,,crop_cycle_log
+cauliflower leaves are turning yellow,en,Cauliflower,,,,,,,Yellow Leaves,,,crop_health_log
+Remind me to irrigate banana tomorrow,en,Banana,Irrigation,,,,,,,tomorrow,,reminder_create
+Maine field two mein aam ko paani diya,hinglish,Mango,Irrigation,Field Two,,,,,,,,activity_log
+Maine chana mein 5 kg urea dala,hinglish,Gram,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+matar ke patte peele ho rahe hain,hinglish,Pea,,,,,,,Yellow Leaves,,,crop_health_log
+Mujhe kal bhindi check karna yaad dilana,hinglish,Okra,,,,,,,,tomorrow,,reminder_create
+मैंने टमाटर में 5 किलो यूरिया डाला,hi,Tomato,Fertilizer Application,,Urea,5,किलो,,,,,activity_log
+धान के पत्ते पीले हो रहे हैं,hi,Paddy,,,,,,,Yellow Leaves,,,crop_health_log
+कल गेहूं को पानी देने की याद दिलाना,hi,Wheat,Irrigation,,,,,,,tomorrow,,reminder_create
+आलू में फूल आ रहे हैं,hi,Potato,,,,,,Flowering,,,,crop_cycle_log
+I irrigated maize in field one today,en,Maize,Irrigation,Field One,,,,,,,today,activity_log
+Applied 5 kg urea to cotton,en,Cotton,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+Sprayed 2 litres pesticide on sugarcane,en,Sugarcane,Pesticide Spray,,Pesticide,2,litres,,,,,activity_log
+onion crop is flowering,en,Onion,,,,,,Flowering,,,,crop_cycle_log
+chilli leaves are turning yellow,en,Chilli,,,,,,,Yellow Leaves,,,crop_health_log
+Remind me to irrigate mustard tomorrow,en,Mustard,Irrigation,,,,,,,tomorrow,,reminder_create
+Maine field two mein soya ko paani diya,hinglish,Soybean,Irrigation,Field Two,,,,,,,,activity_log
+Maine mungfali mein 5 kg urea dala,hinglish,Groundnut,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+baingan ke patte peele ho rahe hain,hinglish,Brinjal,,,,,,,Yellow Leaves,,,crop_health_log
+Mujhe kal patta gobhi check karna yaad dilana,hinglish,Cabbage,,,,,,,,tomorrow,,reminder_create
+मैंने फूलगोभी में 5 किलो यूरिया डाला,hi,Cauliflower,Fertilizer Application,,Urea,5,किलो,,,,,activity_log
+केला के पत्ते पीले हो रहे हैं,hi,Banana,,,,,,,Yellow Leaves,,,crop_health_log
+कल आम को पानी देने की याद दिलाना,hi,Mango,Irrigation,,,,,,,tomorrow,,reminder_create
+चना में फूल आ रहे हैं,hi,Gram,,,,,,Flowering,,,,crop_cycle_log
+I irrigated pea in field one today,en,Pea,Irrigation,Field One,,,,,,,today,activity_log
+Applied 5 kg urea to okra,en,Okra,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+Sprayed 2 litres pesticide on tomato,en,Tomato,Pesticide Spray,,Pesticide,2,litres,,,,,activity_log
+paddy crop is flowering,en,Paddy,,,,,,Flowering,,,,crop_cycle_log
+wheat leaves are turning yellow,en,Wheat,,,,,,,Yellow Leaves,,,crop_health_log
+Remind me to irrigate potato tomorrow,en,Potato,Irrigation,,,,,,,tomorrow,,reminder_create
+Maine field two mein makka ko paani diya,hinglish,Maize,Irrigation,Field Two,,,,,,,,activity_log
+Maine kapas mein 5 kg urea dala,hinglish,Cotton,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+ganna ke patte peele ho rahe hain,hinglish,Sugarcane,,,,,,,Yellow Leaves,,,crop_health_log
+Mujhe kal pyaz check karna yaad dilana,hinglish,Onion,,,,,,,,tomorrow,,reminder_create
+मैंने मिर्च में 5 किलो यूरिया डाला,hi,Chilli,Fertilizer Application,,Urea,5,किलो,,,,,activity_log
+सरसों के पत्ते पीले हो रहे हैं,hi,Mustard,,,,,,,Yellow Leaves,,,crop_health_log
+कल सोयाबीन को पानी देने की याद दिलाना,hi,Soybean,Irrigation,,,,,,,tomorrow,,reminder_create
+मूंगफली में फूल आ रहे हैं,hi,Groundnut,,,,,,Flowering,,,,crop_cycle_log
+I irrigated brinjal in field one today,en,Brinjal,Irrigation,Field One,,,,,,,today,activity_log
+Applied 5 kg urea to cabbage,en,Cabbage,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+Sprayed 2 litres pesticide on cauliflower,en,Cauliflower,Pesticide Spray,,Pesticide,2,litres,,,,,activity_log
+banana crop is flowering,en,Banana,,,,,,Flowering,,,,crop_cycle_log
+mango leaves are turning yellow,en,Mango,,,,,,,Yellow Leaves,,,crop_health_log
+Remind me to irrigate gram tomorrow,en,Gram,Irrigation,,,,,,,tomorrow,,reminder_create
+Maine field two mein matar ko paani diya,hinglish,Pea,Irrigation,Field Two,,,,,,,,activity_log
+Maine bhindi mein 5 kg urea dala,hinglish,Okra,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+tomato ke patte peele ho rahe hain,hinglish,Tomato,,,,,,,Yellow Leaves,,,crop_health_log
+Mujhe kal paddy check karna yaad dilana,hinglish,Paddy,,,,,,,,tomorrow,,reminder_create
+मैंने गेहूं में 5 किलो यूरिया डाला,hi,Wheat,Fertilizer Application,,Urea,5,किलो,,,,,activity_log
+आलू के पत्ते पीले हो रहे हैं,hi,Potato,,,,,,,Yellow Leaves,,,crop_health_log
+कल मक्का को पानी देने की याद दिलाना,hi,Maize,Irrigation,,,,,,,tomorrow,,reminder_create
+कपास में फूल आ रहे हैं,hi,Cotton,,,,,,Flowering,,,,crop_cycle_log
+I irrigated sugarcane in field one today,en,Sugarcane,Irrigation,Field One,,,,,,,today,activity_log
+Applied 5 kg urea to onion,en,Onion,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+Sprayed 2 litres pesticide on chilli,en,Chilli,Pesticide Spray,,Pesticide,2,litres,,,,,activity_log
+mustard crop is flowering,en,Mustard,,,,,,Flowering,,,,crop_cycle_log
+soybean leaves are turning yellow,en,Soybean,,,,,,,Yellow Leaves,,,crop_health_log
+Remind me to irrigate groundnut tomorrow,en,Groundnut,Irrigation,,,,,,,tomorrow,,reminder_create
+Maine field two mein baingan ko paani diya,hinglish,Brinjal,Irrigation,Field Two,,,,,,,,activity_log
+Maine patta gobhi mein 5 kg urea dala,hinglish,Cabbage,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+gobhi ke patte peele ho rahe hain,hinglish,Cauliflower,,,,,,,Yellow Leaves,,,crop_health_log
+Mujhe kal kela check karna yaad dilana,hinglish,Banana,,,,,,,,tomorrow,,reminder_create
+मैंने आम में 5 किलो यूरिया डाला,hi,Mango,Fertilizer Application,,Urea,5,किलो,,,,,activity_log
+चना के पत्ते पीले हो रहे हैं,hi,Gram,,,,,,,Yellow Leaves,,,crop_health_log
+कल मटर को पानी देने की याद दिलाना,hi,Pea,Irrigation,,,,,,,tomorrow,,reminder_create
+भिंडी में फूल आ रहे हैं,hi,Okra,,,,,,Flowering,,,,crop_cycle_log
+I irrigated tomato in field one today during morning round,en,Tomato,Irrigation,Field One,,,,,,,today,activity_log
+Applied 5 kg urea to paddy during morning round,en,Paddy,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+Sprayed 2 litres pesticide on wheat during morning round,en,Wheat,Pesticide Spray,,Pesticide,2,litres,,,,,activity_log
+potato crop is flowering during morning round,en,Potato,,,,,,Flowering,,,,crop_cycle_log
+maize leaves are turning yellow during morning round,en,Maize,,,,,,,Yellow Leaves,,,crop_health_log
+Remind me to irrigate cotton tomorrow during morning round,en,Cotton,Irrigation,,,,,,,tomorrow,,reminder_create
+Maine field two mein ganna ko paani diya morning round ke time,hinglish,Sugarcane,Irrigation,Field Two,,,,,,,,activity_log
+Maine pyaz mein 5 kg urea dala morning round ke time,hinglish,Onion,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+mirch ke patte peele ho rahe hain morning round ke time,hinglish,Chilli,,,,,,,Yellow Leaves,,,crop_health_log
+Mujhe kal sarson check karna yaad dilana morning round ke time,hinglish,Mustard,,,,,,,,tomorrow,,reminder_create
+मैंने सोयाबीन में 5 किलो यूरिया डाला सुबह की जांच के समय,hi,Soybean,Fertilizer Application,,Urea,5,किलो,,,,,activity_log
+मूंगफली के पत्ते पीले हो रहे हैं सुबह की जांच के समय,hi,Groundnut,,,,,,,Yellow Leaves,,,crop_health_log
+कल बैंगन को पानी देने की याद दिलाना सुबह की जांच के समय,hi,Brinjal,Irrigation,,,,,,,tomorrow,,reminder_create
+पत्ता गोभी में फूल आ रहे हैं सुबह की जांच के समय,hi,Cabbage,,,,,,Flowering,,,,crop_cycle_log
+I irrigated cauliflower in field one today during morning round,en,Cauliflower,Irrigation,Field One,,,,,,,today,activity_log
+Applied 5 kg urea to banana during morning round,en,Banana,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+Sprayed 2 litres pesticide on mango during morning round,en,Mango,Pesticide Spray,,Pesticide,2,litres,,,,,activity_log
+gram crop is flowering during morning round,en,Gram,,,,,,Flowering,,,,crop_cycle_log
+pea leaves are turning yellow during morning round,en,Pea,,,,,,,Yellow Leaves,,,crop_health_log
+Remind me to irrigate okra tomorrow during morning round,en,Okra,Irrigation,,,,,,,tomorrow,,reminder_create
+Maine field two mein tomato ko paani diya morning round ke time,hinglish,Tomato,Irrigation,Field Two,,,,,,,,activity_log
+Maine paddy mein 5 kg urea dala morning round ke time,hinglish,Paddy,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+gehun ke patte peele ho rahe hain morning round ke time,hinglish,Wheat,,,,,,,Yellow Leaves,,,crop_health_log
+Mujhe kal aloo check karna yaad dilana morning round ke time,hinglish,Potato,,,,,,,,tomorrow,,reminder_create
+मैंने मक्का में 5 किलो यूरिया डाला सुबह की जांच के समय,hi,Maize,Fertilizer Application,,Urea,5,किलो,,,,,activity_log
+कपास के पत्ते पीले हो रहे हैं सुबह की जांच के समय,hi,Cotton,,,,,,,Yellow Leaves,,,crop_health_log
+कल गन्ना को पानी देने की याद दिलाना सुबह की जांच के समय,hi,Sugarcane,Irrigation,,,,,,,tomorrow,,reminder_create
+प्याज में फूल आ रहे हैं सुबह की जांच के समय,hi,Onion,,,,,,Flowering,,,,crop_cycle_log
+I irrigated chilli in field one today during morning round,en,Chilli,Irrigation,Field One,,,,,,,today,activity_log
+Applied 5 kg urea to mustard during morning round,en,Mustard,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+Sprayed 2 litres pesticide on soybean during morning round,en,Soybean,Pesticide Spray,,Pesticide,2,litres,,,,,activity_log
+groundnut crop is flowering during morning round,en,Groundnut,,,,,,Flowering,,,,crop_cycle_log
+brinjal leaves are turning yellow during morning round,en,Brinjal,,,,,,,Yellow Leaves,,,crop_health_log
+Remind me to irrigate cabbage tomorrow during morning round,en,Cabbage,Irrigation,,,,,,,tomorrow,,reminder_create
+Maine field two mein gobhi ko paani diya morning round ke time,hinglish,Cauliflower,Irrigation,Field Two,,,,,,,,activity_log
+Maine kela mein 5 kg urea dala morning round ke time,hinglish,Banana,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+aam ke patte peele ho rahe hain morning round ke time,hinglish,Mango,,,,,,,Yellow Leaves,,,crop_health_log
+Mujhe kal chana check karna yaad dilana morning round ke time,hinglish,Gram,,,,,,,,tomorrow,,reminder_create
+मैंने मटर में 5 किलो यूरिया डाला सुबह की जांच के समय,hi,Pea,Fertilizer Application,,Urea,5,किलो,,,,,activity_log
+भिंडी के पत्ते पीले हो रहे हैं सुबह की जांच के समय,hi,Okra,,,,,,,Yellow Leaves,,,crop_health_log
+कल टमाटर को पानी देने की याद दिलाना सुबह की जांच के समय,hi,Tomato,Irrigation,,,,,,,tomorrow,,reminder_create
+धान में फूल आ रहे हैं सुबह की जांच के समय,hi,Paddy,,,,,,Flowering,,,,crop_cycle_log
+I irrigated wheat in field one today during morning round,en,Wheat,Irrigation,Field One,,,,,,,today,activity_log
+Applied 5 kg urea to potato during morning round,en,Potato,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+Sprayed 2 litres pesticide on maize during morning round,en,Maize,Pesticide Spray,,Pesticide,2,litres,,,,,activity_log
+cotton crop is flowering during morning round,en,Cotton,,,,,,Flowering,,,,crop_cycle_log
+sugarcane leaves are turning yellow during morning round,en,Sugarcane,,,,,,,Yellow Leaves,,,crop_health_log
+Remind me to irrigate onion tomorrow during morning round,en,Onion,Irrigation,,,,,,,tomorrow,,reminder_create
+Maine field two mein mirch ko paani diya morning round ke time,hinglish,Chilli,Irrigation,Field Two,,,,,,,,activity_log
+Maine sarson mein 5 kg urea dala morning round ke time,hinglish,Mustard,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+soya ke patte peele ho rahe hain morning round ke time,hinglish,Soybean,,,,,,,Yellow Leaves,,,crop_health_log
+Mujhe kal mungfali check karna yaad dilana morning round ke time,hinglish,Groundnut,,,,,,,,tomorrow,,reminder_create
+मैंने बैंगन में 5 किलो यूरिया डाला सुबह की जांच के समय,hi,Brinjal,Fertilizer Application,,Urea,5,किलो,,,,,activity_log
+पत्ता गोभी के पत्ते पीले हो रहे हैं सुबह की जांच के समय,hi,Cabbage,,,,,,,Yellow Leaves,,,crop_health_log
+कल फूलगोभी को पानी देने की याद दिलाना सुबह की जांच के समय,hi,Cauliflower,Irrigation,,,,,,,tomorrow,,reminder_create
+केला में फूल आ रहे हैं सुबह की जांच के समय,hi,Banana,,,,,,Flowering,,,,crop_cycle_log
+I irrigated mango in field one today during morning round,en,Mango,Irrigation,Field One,,,,,,,today,activity_log
+Applied 5 kg urea to gram during morning round,en,Gram,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+Sprayed 2 litres pesticide on pea during morning round,en,Pea,Pesticide Spray,,Pesticide,2,litres,,,,,activity_log
+okra crop is flowering during morning round,en,Okra,,,,,,Flowering,,,,crop_cycle_log
+tomato leaves are turning yellow during morning round,en,Tomato,,,,,,,Yellow Leaves,,,crop_health_log
+Remind me to irrigate paddy tomorrow during morning round,en,Paddy,Irrigation,,,,,,,tomorrow,,reminder_create
+Maine field two mein gehun ko paani diya morning round ke time,hinglish,Wheat,Irrigation,Field Two,,,,,,,,activity_log
+Maine aloo mein 5 kg urea dala morning round ke time,hinglish,Potato,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+makka ke patte peele ho rahe hain morning round ke time,hinglish,Maize,,,,,,,Yellow Leaves,,,crop_health_log
+Mujhe kal kapas check karna yaad dilana morning round ke time,hinglish,Cotton,,,,,,,,tomorrow,,reminder_create
+मैंने गन्ना में 5 किलो यूरिया डाला सुबह की जांच के समय,hi,Sugarcane,Fertilizer Application,,Urea,5,किलो,,,,,activity_log
+प्याज के पत्ते पीले हो रहे हैं सुबह की जांच के समय,hi,Onion,,,,,,,Yellow Leaves,,,crop_health_log
+कल मिर्च को पानी देने की याद दिलाना सुबह की जांच के समय,hi,Chilli,Irrigation,,,,,,,tomorrow,,reminder_create
+सरसों में फूल आ रहे हैं सुबह की जांच के समय,hi,Mustard,,,,,,Flowering,,,,crop_cycle_log
+I irrigated soybean in field one today during morning round,en,Soybean,Irrigation,Field One,,,,,,,today,activity_log
+Applied 5 kg urea to groundnut during morning round,en,Groundnut,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+Sprayed 2 litres pesticide on brinjal during morning round,en,Brinjal,Pesticide Spray,,Pesticide,2,litres,,,,,activity_log
+cabbage crop is flowering during morning round,en,Cabbage,,,,,,Flowering,,,,crop_cycle_log
+cauliflower leaves are turning yellow during morning round,en,Cauliflower,,,,,,,Yellow Leaves,,,crop_health_log
+Remind me to irrigate banana tomorrow during morning round,en,Banana,Irrigation,,,,,,,tomorrow,,reminder_create
+Maine field two mein aam ko paani diya morning round ke time,hinglish,Mango,Irrigation,Field Two,,,,,,,,activity_log
+Maine chana mein 5 kg urea dala morning round ke time,hinglish,Gram,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+matar ke patte peele ho rahe hain morning round ke time,hinglish,Pea,,,,,,,Yellow Leaves,,,crop_health_log
+Mujhe kal bhindi check karna yaad dilana morning round ke time,hinglish,Okra,,,,,,,,tomorrow,,reminder_create
+मैंने टमाटर में 5 किलो यूरिया डाला सुबह की जांच के समय,hi,Tomato,Fertilizer Application,,Urea,5,किलो,,,,,activity_log
+धान के पत्ते पीले हो रहे हैं सुबह की जांच के समय,hi,Paddy,,,,,,,Yellow Leaves,,,crop_health_log
+कल गेहूं को पानी देने की याद दिलाना सुबह की जांच के समय,hi,Wheat,Irrigation,,,,,,,tomorrow,,reminder_create
+आलू में फूल आ रहे हैं सुबह की जांच के समय,hi,Potato,,,,,,Flowering,,,,crop_cycle_log
+I irrigated maize in field one today during morning round,en,Maize,Irrigation,Field One,,,,,,,today,activity_log
+Applied 5 kg urea to cotton during morning round,en,Cotton,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+Sprayed 2 litres pesticide on sugarcane during morning round,en,Sugarcane,Pesticide Spray,,Pesticide,2,litres,,,,,activity_log
+onion crop is flowering during morning round,en,Onion,,,,,,Flowering,,,,crop_cycle_log
+chilli leaves are turning yellow during morning round,en,Chilli,,,,,,,Yellow Leaves,,,crop_health_log
+Remind me to irrigate mustard tomorrow during morning round,en,Mustard,Irrigation,,,,,,,tomorrow,,reminder_create
+Maine field two mein soya ko paani diya morning round ke time,hinglish,Soybean,Irrigation,Field Two,,,,,,,,activity_log
+Maine mungfali mein 5 kg urea dala morning round ke time,hinglish,Groundnut,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+baingan ke patte peele ho rahe hain morning round ke time,hinglish,Brinjal,,,,,,,Yellow Leaves,,,crop_health_log
+Mujhe kal patta gobhi check karna yaad dilana morning round ke time,hinglish,Cabbage,,,,,,,,tomorrow,,reminder_create
+मैंने फूलगोभी में 5 किलो यूरिया डाला सुबह की जांच के समय,hi,Cauliflower,Fertilizer Application,,Urea,5,किलो,,,,,activity_log
+केला के पत्ते पीले हो रहे हैं सुबह की जांच के समय,hi,Banana,,,,,,,Yellow Leaves,,,crop_health_log
+कल आम को पानी देने की याद दिलाना सुबह की जांच के समय,hi,Mango,Irrigation,,,,,,,tomorrow,,reminder_create
+चना में फूल आ रहे हैं सुबह की जांच के समय,hi,Gram,,,,,,Flowering,,,,crop_cycle_log
+I irrigated pea in field one today during morning round,en,Pea,Irrigation,Field One,,,,,,,today,activity_log
+Applied 5 kg urea to okra during morning round,en,Okra,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+Sprayed 2 litres pesticide on tomato during morning round,en,Tomato,Pesticide Spray,,Pesticide,2,litres,,,,,activity_log
+paddy crop is flowering during morning round,en,Paddy,,,,,,Flowering,,,,crop_cycle_log
+wheat leaves are turning yellow during morning round,en,Wheat,,,,,,,Yellow Leaves,,,crop_health_log
+Remind me to irrigate potato tomorrow during morning round,en,Potato,Irrigation,,,,,,,tomorrow,,reminder_create
+Maine field two mein makka ko paani diya morning round ke time,hinglish,Maize,Irrigation,Field Two,,,,,,,,activity_log
+Maine kapas mein 5 kg urea dala morning round ke time,hinglish,Cotton,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+ganna ke patte peele ho rahe hain morning round ke time,hinglish,Sugarcane,,,,,,,Yellow Leaves,,,crop_health_log
+Mujhe kal pyaz check karna yaad dilana morning round ke time,hinglish,Onion,,,,,,,,tomorrow,,reminder_create
+मैंने मिर्च में 5 किलो यूरिया डाला सुबह की जांच के समय,hi,Chilli,Fertilizer Application,,Urea,5,किलो,,,,,activity_log
+सरसों के पत्ते पीले हो रहे हैं सुबह की जांच के समय,hi,Mustard,,,,,,,Yellow Leaves,,,crop_health_log
+कल सोयाबीन को पानी देने की याद दिलाना सुबह की जांच के समय,hi,Soybean,Irrigation,,,,,,,tomorrow,,reminder_create
+मूंगफली में फूल आ रहे हैं सुबह की जांच के समय,hi,Groundnut,,,,,,Flowering,,,,crop_cycle_log
+I irrigated brinjal in field one today during morning round,en,Brinjal,Irrigation,Field One,,,,,,,today,activity_log
+Applied 5 kg urea to cabbage during morning round,en,Cabbage,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+Sprayed 2 litres pesticide on cauliflower during morning round,en,Cauliflower,Pesticide Spray,,Pesticide,2,litres,,,,,activity_log
+banana crop is flowering during morning round,en,Banana,,,,,,Flowering,,,,crop_cycle_log
+mango leaves are turning yellow during morning round,en,Mango,,,,,,,Yellow Leaves,,,crop_health_log
+Remind me to irrigate gram tomorrow during morning round,en,Gram,Irrigation,,,,,,,tomorrow,,reminder_create
+Maine field two mein matar ko paani diya morning round ke time,hinglish,Pea,Irrigation,Field Two,,,,,,,,activity_log
+Maine bhindi mein 5 kg urea dala morning round ke time,hinglish,Okra,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+tomato ke patte peele ho rahe hain morning round ke time,hinglish,Tomato,,,,,,,Yellow Leaves,,,crop_health_log
+Mujhe kal paddy check karna yaad dilana morning round ke time,hinglish,Paddy,,,,,,,,tomorrow,,reminder_create
+मैंने गेहूं में 5 किलो यूरिया डाला सुबह की जांच के समय,hi,Wheat,Fertilizer Application,,Urea,5,किलो,,,,,activity_log
+आलू के पत्ते पीले हो रहे हैं सुबह की जांच के समय,hi,Potato,,,,,,,Yellow Leaves,,,crop_health_log
+कल मक्का को पानी देने की याद दिलाना सुबह की जांच के समय,hi,Maize,Irrigation,,,,,,,tomorrow,,reminder_create
+कपास में फूल आ रहे हैं सुबह की जांच के समय,hi,Cotton,,,,,,Flowering,,,,crop_cycle_log
+I irrigated sugarcane in field one today during morning round,en,Sugarcane,Irrigation,Field One,,,,,,,today,activity_log
+Applied 5 kg urea to onion during morning round,en,Onion,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+Sprayed 2 litres pesticide on chilli during morning round,en,Chilli,Pesticide Spray,,Pesticide,2,litres,,,,,activity_log
+mustard crop is flowering during morning round,en,Mustard,,,,,,Flowering,,,,crop_cycle_log
+soybean leaves are turning yellow during morning round,en,Soybean,,,,,,,Yellow Leaves,,,crop_health_log
+Remind me to irrigate groundnut tomorrow during morning round,en,Groundnut,Irrigation,,,,,,,tomorrow,,reminder_create
+Maine field two mein baingan ko paani diya morning round ke time,hinglish,Brinjal,Irrigation,Field Two,,,,,,,,activity_log
+Maine patta gobhi mein 5 kg urea dala morning round ke time,hinglish,Cabbage,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+gobhi ke patte peele ho rahe hain morning round ke time,hinglish,Cauliflower,,,,,,,Yellow Leaves,,,crop_health_log
+Mujhe kal kela check karna yaad dilana morning round ke time,hinglish,Banana,,,,,,,,tomorrow,,reminder_create
+मैंने आम में 5 किलो यूरिया डाला सुबह की जांच के समय,hi,Mango,Fertilizer Application,,Urea,5,किलो,,,,,activity_log
+चना के पत्ते पीले हो रहे हैं सुबह की जांच के समय,hi,Gram,,,,,,,Yellow Leaves,,,crop_health_log
+कल मटर को पानी देने की याद दिलाना सुबह की जांच के समय,hi,Pea,Irrigation,,,,,,,tomorrow,,reminder_create
+भिंडी में फूल आ रहे हैं सुबह की जांच के समय,hi,Okra,,,,,,Flowering,,,,crop_cycle_log
+I irrigated tomato in field one today near block two,en,Tomato,Irrigation,Field One,,,,,,,today,activity_log
+Applied 5 kg urea to paddy near block two,en,Paddy,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+Sprayed 2 litres pesticide on wheat near block two,en,Wheat,Pesticide Spray,,Pesticide,2,litres,,,,,activity_log
+potato crop is flowering near block two,en,Potato,,,,,,Flowering,,,,crop_cycle_log
+maize leaves are turning yellow near block two,en,Maize,,,,,,,Yellow Leaves,,,crop_health_log
+Remind me to irrigate cotton tomorrow near block two,en,Cotton,Irrigation,,,,,,,tomorrow,,reminder_create
+Maine field two mein ganna ko paani diya block two ke paas,hinglish,Sugarcane,Irrigation,Field Two,,,,,,,,activity_log
+Maine pyaz mein 5 kg urea dala block two ke paas,hinglish,Onion,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+mirch ke patte peele ho rahe hain block two ke paas,hinglish,Chilli,,,,,,,Yellow Leaves,,,crop_health_log
+Mujhe kal sarson check karna yaad dilana block two ke paas,hinglish,Mustard,,,,,,,,tomorrow,,reminder_create
+मैंने सोयाबीन में 5 किलो यूरिया डाला ब्लॉक दो के पास,hi,Soybean,Fertilizer Application,,Urea,5,किलो,,,,,activity_log
+मूंगफली के पत्ते पीले हो रहे हैं ब्लॉक दो के पास,hi,Groundnut,,,,,,,Yellow Leaves,,,crop_health_log
+कल बैंगन को पानी देने की याद दिलाना ब्लॉक दो के पास,hi,Brinjal,Irrigation,,,,,,,tomorrow,,reminder_create
+पत्ता गोभी में फूल आ रहे हैं ब्लॉक दो के पास,hi,Cabbage,,,,,,Flowering,,,,crop_cycle_log
+I irrigated cauliflower in field one today near block two,en,Cauliflower,Irrigation,Field One,,,,,,,today,activity_log
+Applied 5 kg urea to banana near block two,en,Banana,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+Sprayed 2 litres pesticide on mango near block two,en,Mango,Pesticide Spray,,Pesticide,2,litres,,,,,activity_log
+gram crop is flowering near block two,en,Gram,,,,,,Flowering,,,,crop_cycle_log
+pea leaves are turning yellow near block two,en,Pea,,,,,,,Yellow Leaves,,,crop_health_log
+Remind me to irrigate okra tomorrow near block two,en,Okra,Irrigation,,,,,,,tomorrow,,reminder_create
+Maine field two mein tomato ko paani diya block two ke paas,hinglish,Tomato,Irrigation,Field Two,,,,,,,,activity_log
+Maine paddy mein 5 kg urea dala block two ke paas,hinglish,Paddy,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+gehun ke patte peele ho rahe hain block two ke paas,hinglish,Wheat,,,,,,,Yellow Leaves,,,crop_health_log
+Mujhe kal aloo check karna yaad dilana block two ke paas,hinglish,Potato,,,,,,,,tomorrow,,reminder_create
+मैंने मक्का में 5 किलो यूरिया डाला ब्लॉक दो के पास,hi,Maize,Fertilizer Application,,Urea,5,किलो,,,,,activity_log
+कपास के पत्ते पीले हो रहे हैं ब्लॉक दो के पास,hi,Cotton,,,,,,,Yellow Leaves,,,crop_health_log
+कल गन्ना को पानी देने की याद दिलाना ब्लॉक दो के पास,hi,Sugarcane,Irrigation,,,,,,,tomorrow,,reminder_create
+प्याज में फूल आ रहे हैं ब्लॉक दो के पास,hi,Onion,,,,,,Flowering,,,,crop_cycle_log
+I irrigated chilli in field one today near block two,en,Chilli,Irrigation,Field One,,,,,,,today,activity_log
+Applied 5 kg urea to mustard near block two,en,Mustard,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+Sprayed 2 litres pesticide on soybean near block two,en,Soybean,Pesticide Spray,,Pesticide,2,litres,,,,,activity_log
+groundnut crop is flowering near block two,en,Groundnut,,,,,,Flowering,,,,crop_cycle_log
+brinjal leaves are turning yellow near block two,en,Brinjal,,,,,,,Yellow Leaves,,,crop_health_log
+Remind me to irrigate cabbage tomorrow near block two,en,Cabbage,Irrigation,,,,,,,tomorrow,,reminder_create
+Maine field two mein gobhi ko paani diya block two ke paas,hinglish,Cauliflower,Irrigation,Field Two,,,,,,,,activity_log
+Maine kela mein 5 kg urea dala block two ke paas,hinglish,Banana,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+aam ke patte peele ho rahe hain block two ke paas,hinglish,Mango,,,,,,,Yellow Leaves,,,crop_health_log
+Mujhe kal chana check karna yaad dilana block two ke paas,hinglish,Gram,,,,,,,,tomorrow,,reminder_create
+मैंने मटर में 5 किलो यूरिया डाला ब्लॉक दो के पास,hi,Pea,Fertilizer Application,,Urea,5,किलो,,,,,activity_log
+भिंडी के पत्ते पीले हो रहे हैं ब्लॉक दो के पास,hi,Okra,,,,,,,Yellow Leaves,,,crop_health_log
+कल टमाटर को पानी देने की याद दिलाना ब्लॉक दो के पास,hi,Tomato,Irrigation,,,,,,,tomorrow,,reminder_create
+धान में फूल आ रहे हैं ब्लॉक दो के पास,hi,Paddy,,,,,,Flowering,,,,crop_cycle_log
+I irrigated wheat in field one today near block two,en,Wheat,Irrigation,Field One,,,,,,,today,activity_log
+Applied 5 kg urea to potato near block two,en,Potato,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+Sprayed 2 litres pesticide on maize near block two,en,Maize,Pesticide Spray,,Pesticide,2,litres,,,,,activity_log
+cotton crop is flowering near block two,en,Cotton,,,,,,Flowering,,,,crop_cycle_log
+sugarcane leaves are turning yellow near block two,en,Sugarcane,,,,,,,Yellow Leaves,,,crop_health_log
+Remind me to irrigate onion tomorrow near block two,en,Onion,Irrigation,,,,,,,tomorrow,,reminder_create
+Maine field two mein mirch ko paani diya block two ke paas,hinglish,Chilli,Irrigation,Field Two,,,,,,,,activity_log
+Maine sarson mein 5 kg urea dala block two ke paas,hinglish,Mustard,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+soya ke patte peele ho rahe hain block two ke paas,hinglish,Soybean,,,,,,,Yellow Leaves,,,crop_health_log
+Mujhe kal mungfali check karna yaad dilana block two ke paas,hinglish,Groundnut,,,,,,,,tomorrow,,reminder_create
+मैंने बैंगन में 5 किलो यूरिया डाला ब्लॉक दो के पास,hi,Brinjal,Fertilizer Application,,Urea,5,किलो,,,,,activity_log
+पत्ता गोभी के पत्ते पीले हो रहे हैं ब्लॉक दो के पास,hi,Cabbage,,,,,,,Yellow Leaves,,,crop_health_log
+कल फूलगोभी को पानी देने की याद दिलाना ब्लॉक दो के पास,hi,Cauliflower,Irrigation,,,,,,,tomorrow,,reminder_create
+केला में फूल आ रहे हैं ब्लॉक दो के पास,hi,Banana,,,,,,Flowering,,,,crop_cycle_log
+I irrigated mango in field one today near block two,en,Mango,Irrigation,Field One,,,,,,,today,activity_log
+Applied 5 kg urea to gram near block two,en,Gram,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+Sprayed 2 litres pesticide on pea near block two,en,Pea,Pesticide Spray,,Pesticide,2,litres,,,,,activity_log
+okra crop is flowering near block two,en,Okra,,,,,,Flowering,,,,crop_cycle_log
+tomato leaves are turning yellow near block two,en,Tomato,,,,,,,Yellow Leaves,,,crop_health_log
+Remind me to irrigate paddy tomorrow near block two,en,Paddy,Irrigation,,,,,,,tomorrow,,reminder_create
+Maine field two mein gehun ko paani diya block two ke paas,hinglish,Wheat,Irrigation,Field Two,,,,,,,,activity_log
+Maine aloo mein 5 kg urea dala block two ke paas,hinglish,Potato,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+makka ke patte peele ho rahe hain block two ke paas,hinglish,Maize,,,,,,,Yellow Leaves,,,crop_health_log
+Mujhe kal kapas check karna yaad dilana block two ke paas,hinglish,Cotton,,,,,,,,tomorrow,,reminder_create
+मैंने गन्ना में 5 किलो यूरिया डाला ब्लॉक दो के पास,hi,Sugarcane,Fertilizer Application,,Urea,5,किलो,,,,,activity_log
+प्याज के पत्ते पीले हो रहे हैं ब्लॉक दो के पास,hi,Onion,,,,,,,Yellow Leaves,,,crop_health_log
+कल मिर्च को पानी देने की याद दिलाना ब्लॉक दो के पास,hi,Chilli,Irrigation,,,,,,,tomorrow,,reminder_create
+सरसों में फूल आ रहे हैं ब्लॉक दो के पास,hi,Mustard,,,,,,Flowering,,,,crop_cycle_log
+I irrigated soybean in field one today near block two,en,Soybean,Irrigation,Field One,,,,,,,today,activity_log
+Applied 5 kg urea to groundnut near block two,en,Groundnut,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+Sprayed 2 litres pesticide on brinjal near block two,en,Brinjal,Pesticide Spray,,Pesticide,2,litres,,,,,activity_log
+cabbage crop is flowering near block two,en,Cabbage,,,,,,Flowering,,,,crop_cycle_log
+cauliflower leaves are turning yellow near block two,en,Cauliflower,,,,,,,Yellow Leaves,,,crop_health_log
+Remind me to irrigate banana tomorrow near block two,en,Banana,Irrigation,,,,,,,tomorrow,,reminder_create
+Maine field two mein aam ko paani diya block two ke paas,hinglish,Mango,Irrigation,Field Two,,,,,,,,activity_log
+Maine chana mein 5 kg urea dala block two ke paas,hinglish,Gram,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+matar ke patte peele ho rahe hain block two ke paas,hinglish,Pea,,,,,,,Yellow Leaves,,,crop_health_log
+Mujhe kal bhindi check karna yaad dilana block two ke paas,hinglish,Okra,,,,,,,,tomorrow,,reminder_create
+मैंने टमाटर में 5 किलो यूरिया डाला ब्लॉक दो के पास,hi,Tomato,Fertilizer Application,,Urea,5,किलो,,,,,activity_log
+धान के पत्ते पीले हो रहे हैं ब्लॉक दो के पास,hi,Paddy,,,,,,,Yellow Leaves,,,crop_health_log
+कल गेहूं को पानी देने की याद दिलाना ब्लॉक दो के पास,hi,Wheat,Irrigation,,,,,,,tomorrow,,reminder_create
+आलू में फूल आ रहे हैं ब्लॉक दो के पास,hi,Potato,,,,,,Flowering,,,,crop_cycle_log
+I irrigated maize in field one today near block two,en,Maize,Irrigation,Field One,,,,,,,today,activity_log
+Applied 5 kg urea to cotton near block two,en,Cotton,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+Sprayed 2 litres pesticide on sugarcane near block two,en,Sugarcane,Pesticide Spray,,Pesticide,2,litres,,,,,activity_log
+onion crop is flowering near block two,en,Onion,,,,,,Flowering,,,,crop_cycle_log
+chilli leaves are turning yellow near block two,en,Chilli,,,,,,,Yellow Leaves,,,crop_health_log
+Remind me to irrigate mustard tomorrow near block two,en,Mustard,Irrigation,,,,,,,tomorrow,,reminder_create
+Maine field two mein soya ko paani diya block two ke paas,hinglish,Soybean,Irrigation,Field Two,,,,,,,,activity_log
+Maine mungfali mein 5 kg urea dala block two ke paas,hinglish,Groundnut,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+baingan ke patte peele ho rahe hain block two ke paas,hinglish,Brinjal,,,,,,,Yellow Leaves,,,crop_health_log
+Mujhe kal patta gobhi check karna yaad dilana block two ke paas,hinglish,Cabbage,,,,,,,,tomorrow,,reminder_create
+मैंने फूलगोभी में 5 किलो यूरिया डाला ब्लॉक दो के पास,hi,Cauliflower,Fertilizer Application,,Urea,5,किलो,,,,,activity_log
+केला के पत्ते पीले हो रहे हैं ब्लॉक दो के पास,hi,Banana,,,,,,,Yellow Leaves,,,crop_health_log
+कल आम को पानी देने की याद दिलाना ब्लॉक दो के पास,hi,Mango,Irrigation,,,,,,,tomorrow,,reminder_create
+चना में फूल आ रहे हैं ब्लॉक दो के पास,hi,Gram,,,,,,Flowering,,,,crop_cycle_log
+I irrigated pea in field one today near block two,en,Pea,Irrigation,Field One,,,,,,,today,activity_log
+Applied 5 kg urea to okra near block two,en,Okra,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+Sprayed 2 litres pesticide on tomato near block two,en,Tomato,Pesticide Spray,,Pesticide,2,litres,,,,,activity_log
+paddy crop is flowering near block two,en,Paddy,,,,,,Flowering,,,,crop_cycle_log
+wheat leaves are turning yellow near block two,en,Wheat,,,,,,,Yellow Leaves,,,crop_health_log
+Remind me to irrigate potato tomorrow near block two,en,Potato,Irrigation,,,,,,,tomorrow,,reminder_create
+Maine field two mein makka ko paani diya block two ke paas,hinglish,Maize,Irrigation,Field Two,,,,,,,,activity_log
+Maine kapas mein 5 kg urea dala block two ke paas,hinglish,Cotton,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+ganna ke patte peele ho rahe hain block two ke paas,hinglish,Sugarcane,,,,,,,Yellow Leaves,,,crop_health_log
+Mujhe kal pyaz check karna yaad dilana block two ke paas,hinglish,Onion,,,,,,,,tomorrow,,reminder_create
+मैंने मिर्च में 5 किलो यूरिया डाला ब्लॉक दो के पास,hi,Chilli,Fertilizer Application,,Urea,5,किलो,,,,,activity_log
+सरसों के पत्ते पीले हो रहे हैं ब्लॉक दो के पास,hi,Mustard,,,,,,,Yellow Leaves,,,crop_health_log
+कल सोयाबीन को पानी देने की याद दिलाना ब्लॉक दो के पास,hi,Soybean,Irrigation,,,,,,,tomorrow,,reminder_create
+मूंगफली में फूल आ रहे हैं ब्लॉक दो के पास,hi,Groundnut,,,,,,Flowering,,,,crop_cycle_log
+I irrigated brinjal in field one today near block two,en,Brinjal,Irrigation,Field One,,,,,,,today,activity_log
+Applied 5 kg urea to cabbage near block two,en,Cabbage,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+Sprayed 2 litres pesticide on cauliflower near block two,en,Cauliflower,Pesticide Spray,,Pesticide,2,litres,,,,,activity_log
+banana crop is flowering near block two,en,Banana,,,,,,Flowering,,,,crop_cycle_log
+mango leaves are turning yellow near block two,en,Mango,,,,,,,Yellow Leaves,,,crop_health_log
+Remind me to irrigate gram tomorrow near block two,en,Gram,Irrigation,,,,,,,tomorrow,,reminder_create
+Maine field two mein matar ko paani diya block two ke paas,hinglish,Pea,Irrigation,Field Two,,,,,,,,activity_log
+Maine bhindi mein 5 kg urea dala block two ke paas,hinglish,Okra,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+tomato ke patte peele ho rahe hain block two ke paas,hinglish,Tomato,,,,,,,Yellow Leaves,,,crop_health_log
+Mujhe kal paddy check karna yaad dilana block two ke paas,hinglish,Paddy,,,,,,,,tomorrow,,reminder_create
+मैंने गेहूं में 5 किलो यूरिया डाला ब्लॉक दो के पास,hi,Wheat,Fertilizer Application,,Urea,5,किलो,,,,,activity_log
+आलू के पत्ते पीले हो रहे हैं ब्लॉक दो के पास,hi,Potato,,,,,,,Yellow Leaves,,,crop_health_log
+कल मक्का को पानी देने की याद दिलाना ब्लॉक दो के पास,hi,Maize,Irrigation,,,,,,,tomorrow,,reminder_create
+कपास में फूल आ रहे हैं ब्लॉक दो के पास,hi,Cotton,,,,,,Flowering,,,,crop_cycle_log
+I irrigated sugarcane in field one today near block two,en,Sugarcane,Irrigation,Field One,,,,,,,today,activity_log
+Applied 5 kg urea to onion near block two,en,Onion,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+Sprayed 2 litres pesticide on chilli near block two,en,Chilli,Pesticide Spray,,Pesticide,2,litres,,,,,activity_log
+mustard crop is flowering near block two,en,Mustard,,,,,,Flowering,,,,crop_cycle_log
+soybean leaves are turning yellow near block two,en,Soybean,,,,,,,Yellow Leaves,,,crop_health_log
+Remind me to irrigate groundnut tomorrow near block two,en,Groundnut,Irrigation,,,,,,,tomorrow,,reminder_create
+Maine field two mein baingan ko paani diya block two ke paas,hinglish,Brinjal,Irrigation,Field Two,,,,,,,,activity_log
+Maine patta gobhi mein 5 kg urea dala block two ke paas,hinglish,Cabbage,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+gobhi ke patte peele ho rahe hain block two ke paas,hinglish,Cauliflower,,,,,,,Yellow Leaves,,,crop_health_log
+Mujhe kal kela check karna yaad dilana block two ke paas,hinglish,Banana,,,,,,,,tomorrow,,reminder_create
+मैंने आम में 5 किलो यूरिया डाला ब्लॉक दो के पास,hi,Mango,Fertilizer Application,,Urea,5,किलो,,,,,activity_log
+चना के पत्ते पीले हो रहे हैं ब्लॉक दो के पास,hi,Gram,,,,,,,Yellow Leaves,,,crop_health_log
+कल मटर को पानी देने की याद दिलाना ब्लॉक दो के पास,hi,Pea,Irrigation,,,,,,,tomorrow,,reminder_create
+भिंडी में फूल आ रहे हैं ब्लॉक दो के पास,hi,Okra,,,,,,Flowering,,,,crop_cycle_log
+I irrigated tomato in field one today after field visit,en,Tomato,Irrigation,Field One,,,,,,,today,activity_log
+Applied 5 kg urea to paddy after field visit,en,Paddy,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+Sprayed 2 litres pesticide on wheat after field visit,en,Wheat,Pesticide Spray,,Pesticide,2,litres,,,,,activity_log
+potato crop is flowering after field visit,en,Potato,,,,,,Flowering,,,,crop_cycle_log
+maize leaves are turning yellow after field visit,en,Maize,,,,,,,Yellow Leaves,,,crop_health_log
+Remind me to irrigate cotton tomorrow after field visit,en,Cotton,Irrigation,,,,,,,tomorrow,,reminder_create
+Maine field two mein ganna ko paani diya field visit ke baad,hinglish,Sugarcane,Irrigation,Field Two,,,,,,,,activity_log
+Maine pyaz mein 5 kg urea dala field visit ke baad,hinglish,Onion,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+mirch ke patte peele ho rahe hain field visit ke baad,hinglish,Chilli,,,,,,,Yellow Leaves,,,crop_health_log
+Mujhe kal sarson check karna yaad dilana field visit ke baad,hinglish,Mustard,,,,,,,,tomorrow,,reminder_create
+मैंने सोयाबीन में 5 किलो यूरिया डाला खेत देखने के बाद,hi,Soybean,Fertilizer Application,,Urea,5,किलो,,,,,activity_log
+मूंगफली के पत्ते पीले हो रहे हैं खेत देखने के बाद,hi,Groundnut,,,,,,,Yellow Leaves,,,crop_health_log
+कल बैंगन को पानी देने की याद दिलाना खेत देखने के बाद,hi,Brinjal,Irrigation,,,,,,,tomorrow,,reminder_create
+पत्ता गोभी में फूल आ रहे हैं खेत देखने के बाद,hi,Cabbage,,,,,,Flowering,,,,crop_cycle_log
+I irrigated cauliflower in field one today after field visit,en,Cauliflower,Irrigation,Field One,,,,,,,today,activity_log
+Applied 5 kg urea to banana after field visit,en,Banana,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+Sprayed 2 litres pesticide on mango after field visit,en,Mango,Pesticide Spray,,Pesticide,2,litres,,,,,activity_log
+gram crop is flowering after field visit,en,Gram,,,,,,Flowering,,,,crop_cycle_log
+pea leaves are turning yellow after field visit,en,Pea,,,,,,,Yellow Leaves,,,crop_health_log
+Remind me to irrigate okra tomorrow after field visit,en,Okra,Irrigation,,,,,,,tomorrow,,reminder_create
+Maine field two mein tomato ko paani diya field visit ke baad,hinglish,Tomato,Irrigation,Field Two,,,,,,,,activity_log
+Maine paddy mein 5 kg urea dala field visit ke baad,hinglish,Paddy,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+gehun ke patte peele ho rahe hain field visit ke baad,hinglish,Wheat,,,,,,,Yellow Leaves,,,crop_health_log
+Mujhe kal aloo check karna yaad dilana field visit ke baad,hinglish,Potato,,,,,,,,tomorrow,,reminder_create
+मैंने मक्का में 5 किलो यूरिया डाला खेत देखने के बाद,hi,Maize,Fertilizer Application,,Urea,5,किलो,,,,,activity_log
+कपास के पत्ते पीले हो रहे हैं खेत देखने के बाद,hi,Cotton,,,,,,,Yellow Leaves,,,crop_health_log
+कल गन्ना को पानी देने की याद दिलाना खेत देखने के बाद,hi,Sugarcane,Irrigation,,,,,,,tomorrow,,reminder_create
+प्याज में फूल आ रहे हैं खेत देखने के बाद,hi,Onion,,,,,,Flowering,,,,crop_cycle_log
+I irrigated chilli in field one today after field visit,en,Chilli,Irrigation,Field One,,,,,,,today,activity_log
+Applied 5 kg urea to mustard after field visit,en,Mustard,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+Sprayed 2 litres pesticide on soybean after field visit,en,Soybean,Pesticide Spray,,Pesticide,2,litres,,,,,activity_log
+groundnut crop is flowering after field visit,en,Groundnut,,,,,,Flowering,,,,crop_cycle_log
+brinjal leaves are turning yellow after field visit,en,Brinjal,,,,,,,Yellow Leaves,,,crop_health_log
+Remind me to irrigate cabbage tomorrow after field visit,en,Cabbage,Irrigation,,,,,,,tomorrow,,reminder_create
+Maine field two mein gobhi ko paani diya field visit ke baad,hinglish,Cauliflower,Irrigation,Field Two,,,,,,,,activity_log
+Maine kela mein 5 kg urea dala field visit ke baad,hinglish,Banana,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+aam ke patte peele ho rahe hain field visit ke baad,hinglish,Mango,,,,,,,Yellow Leaves,,,crop_health_log
+Mujhe kal chana check karna yaad dilana field visit ke baad,hinglish,Gram,,,,,,,,tomorrow,,reminder_create
+मैंने मटर में 5 किलो यूरिया डाला खेत देखने के बाद,hi,Pea,Fertilizer Application,,Urea,5,किलो,,,,,activity_log
+भिंडी के पत्ते पीले हो रहे हैं खेत देखने के बाद,hi,Okra,,,,,,,Yellow Leaves,,,crop_health_log
+कल टमाटर को पानी देने की याद दिलाना खेत देखने के बाद,hi,Tomato,Irrigation,,,,,,,tomorrow,,reminder_create
+धान में फूल आ रहे हैं खेत देखने के बाद,hi,Paddy,,,,,,Flowering,,,,crop_cycle_log
+I irrigated wheat in field one today after field visit,en,Wheat,Irrigation,Field One,,,,,,,today,activity_log
+Applied 5 kg urea to potato after field visit,en,Potato,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+Sprayed 2 litres pesticide on maize after field visit,en,Maize,Pesticide Spray,,Pesticide,2,litres,,,,,activity_log
+cotton crop is flowering after field visit,en,Cotton,,,,,,Flowering,,,,crop_cycle_log
+sugarcane leaves are turning yellow after field visit,en,Sugarcane,,,,,,,Yellow Leaves,,,crop_health_log
+Remind me to irrigate onion tomorrow after field visit,en,Onion,Irrigation,,,,,,,tomorrow,,reminder_create
+Maine field two mein mirch ko paani diya field visit ke baad,hinglish,Chilli,Irrigation,Field Two,,,,,,,,activity_log
+Maine sarson mein 5 kg urea dala field visit ke baad,hinglish,Mustard,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+soya ke patte peele ho rahe hain field visit ke baad,hinglish,Soybean,,,,,,,Yellow Leaves,,,crop_health_log
+Mujhe kal mungfali check karna yaad dilana field visit ke baad,hinglish,Groundnut,,,,,,,,tomorrow,,reminder_create
+मैंने बैंगन में 5 किलो यूरिया डाला खेत देखने के बाद,hi,Brinjal,Fertilizer Application,,Urea,5,किलो,,,,,activity_log
+पत्ता गोभी के पत्ते पीले हो रहे हैं खेत देखने के बाद,hi,Cabbage,,,,,,,Yellow Leaves,,,crop_health_log
+कल फूलगोभी को पानी देने की याद दिलाना खेत देखने के बाद,hi,Cauliflower,Irrigation,,,,,,,tomorrow,,reminder_create
+केला में फूल आ रहे हैं खेत देखने के बाद,hi,Banana,,,,,,Flowering,,,,crop_cycle_log
+I irrigated mango in field one today after field visit,en,Mango,Irrigation,Field One,,,,,,,today,activity_log
+Applied 5 kg urea to gram after field visit,en,Gram,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+Sprayed 2 litres pesticide on pea after field visit,en,Pea,Pesticide Spray,,Pesticide,2,litres,,,,,activity_log
+okra crop is flowering after field visit,en,Okra,,,,,,Flowering,,,,crop_cycle_log
+tomato leaves are turning yellow after field visit,en,Tomato,,,,,,,Yellow Leaves,,,crop_health_log
+Remind me to irrigate paddy tomorrow after field visit,en,Paddy,Irrigation,,,,,,,tomorrow,,reminder_create
+Maine field two mein gehun ko paani diya field visit ke baad,hinglish,Wheat,Irrigation,Field Two,,,,,,,,activity_log
+Maine aloo mein 5 kg urea dala field visit ke baad,hinglish,Potato,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+makka ke patte peele ho rahe hain field visit ke baad,hinglish,Maize,,,,,,,Yellow Leaves,,,crop_health_log
+Mujhe kal kapas check karna yaad dilana field visit ke baad,hinglish,Cotton,,,,,,,,tomorrow,,reminder_create
+मैंने गन्ना में 5 किलो यूरिया डाला खेत देखने के बाद,hi,Sugarcane,Fertilizer Application,,Urea,5,किलो,,,,,activity_log
+प्याज के पत्ते पीले हो रहे हैं खेत देखने के बाद,hi,Onion,,,,,,,Yellow Leaves,,,crop_health_log
+कल मिर्च को पानी देने की याद दिलाना खेत देखने के बाद,hi,Chilli,Irrigation,,,,,,,tomorrow,,reminder_create
+सरसों में फूल आ रहे हैं खेत देखने के बाद,hi,Mustard,,,,,,Flowering,,,,crop_cycle_log
+I irrigated soybean in field one today after field visit,en,Soybean,Irrigation,Field One,,,,,,,today,activity_log
+Applied 5 kg urea to groundnut after field visit,en,Groundnut,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+Sprayed 2 litres pesticide on brinjal after field visit,en,Brinjal,Pesticide Spray,,Pesticide,2,litres,,,,,activity_log
+cabbage crop is flowering after field visit,en,Cabbage,,,,,,Flowering,,,,crop_cycle_log
+cauliflower leaves are turning yellow after field visit,en,Cauliflower,,,,,,,Yellow Leaves,,,crop_health_log
+Remind me to irrigate banana tomorrow after field visit,en,Banana,Irrigation,,,,,,,tomorrow,,reminder_create
+Maine field two mein aam ko paani diya field visit ke baad,hinglish,Mango,Irrigation,Field Two,,,,,,,,activity_log
+Maine chana mein 5 kg urea dala field visit ke baad,hinglish,Gram,Fertilizer Application,,Urea,5,kg,,,,,activity_log
+matar ke patte peele ho rahe hain field visit ke baad,hinglish,Pea,,,,,,,Yellow Leaves,,,crop_health_log
+Mujhe kal bhindi check karna yaad dilana field visit ke baad,hinglish,Okra,,,,,,,,tomorrow,,reminder_create
+मैंने टमाटर में 5 किलो यूरिया डाला खेत देखने के बाद,hi,Tomato,Fertilizer Application,,Urea,5,किलो,,,,,activity_log
+धान के पत्ते पीले हो रहे हैं खेत देखने के बाद,hi,Paddy,,,,,,,Yellow Leaves,,,crop_health_log
+कल गेहूं को पानी देने की याद दिलाना खेत देखने के बाद,hi,Wheat,Irrigation,,,,,,,tomorrow,,reminder_create
+आलू में फूल आ रहे हैं खेत देखने के बाद,hi,Potato,,,,,,Flowering,,,,crop_cycle_log
+I irrigated tomato and paddy today,en,Tomato;Paddy,Irrigation,,,,,,,,today,activity_log
+Applied compost to wheat and maize,en,Wheat;Maize,Fertilizer Application,,Compost,,,,,,,activity_log
+Maine tomato aur paddy ko paani diya,hinglish,Tomato;Paddy,Irrigation,,,,,,,,,activity_log
+मैंने टमाटर और धान को पानी दिया,hi,Tomato;Paddy,Irrigation,,,,,,,,,activity_log
+Remind me to inspect cotton and sugarcane tomorrow,en,Cotton;Sugarcane,,,,,,,,tomorrow,,reminder_create
+I sowed okra seeds in field one,en,Okra,Sowing,Field One,,,,,,,,crop_cycle_log
+Onion crop is at maturity stage,en,Onion,,,,,,Maturity,,,,crop_cycle_log
+Mirch ke patte peele ho rahe hain,hinglish,Chilli,,,,,,,Yellow Leaves,,,crop_health_log
+कपास के पत्तों पर कीड़े हैं,hi,Cotton,,,,,,,Insects,,,crop_health_log
+I planted barley today,en,,Sowing,,,,,,,,today,crop_cycle_log

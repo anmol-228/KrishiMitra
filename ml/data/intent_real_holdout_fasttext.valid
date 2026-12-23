@@ -1,0 +1,72 @@
+__label__activity_log Just finished watering my tomato patch a little while ago
+__label__activity_log Put down some urea on the paddy this morning
+__label__activity_log gave the wheat field a good spray against those bugs
+__label__activity_log chucked about 3 bags of compost onto the potato beds
+__label__activity_log did the weeding in the onion rows today
+__label__activity_log aaj subah maine tamatar ko paani de diya
+__label__activity_log abhi abhi paddy field me khaad daali hai
+__label__activity_log maine gehu pe dawai chidak di kal raat
+__label__activity_log आज मैंने प्याज़ की क्यारी में निराई की
+__label__activity_log सुबह मक्के के खेत में पानी लगाया
+__label__history_query can you pull up what i did on the tomato field last week
+__label__history_query show me everything logged for paddy so far
+__label__history_query what activities are recorded against wheat
+__label__history_query mujhe tamatar ka pura record dikha do
+__label__history_query paddy ke saare kaam ki history chahiye
+__label__history_query गेहूं के खेत का पिछला रिकॉर्ड दिखाओ
+__label__history_query धान में अब तक क्या क्या किया वो बताओ
+__label__knowledge_query why have the tomato leaves started going yellow
+__label__knowledge_query what is the best way to deal with stem borer in rice
+__label__knowledge_query how do i stop powdery mildew showing up on my mango trees
+__label__knowledge_query onion leaves are curling what could be the reason
+__label__knowledge_query tamatar ke patte peele kyu pad rahe hain
+__label__knowledge_query dhaan me tana chhedak ka ilaaj kya hai
+__label__knowledge_query kapas me sundi lag gayi hai kya karu
+__label__knowledge_query आम में पाउडरी मिल्ड्यू कैसे रोकें
+__label__knowledge_query भिंडी के पौधे मुरझा रहे हैं क्यों
+__label__crop_cycle_log i just sowed my tomato seedlings out in the field
+__label__crop_cycle_log the wheat has moved into the flowering stage now
+__label__crop_cycle_log transplanted the paddy saplings today
+__label__crop_cycle_log maine aaj mirch ki ropai ki hai
+__label__crop_cycle_log gehu ab pakne wali stage me aa gaya hai
+__label__crop_cycle_log मैंने आज सोयाबीन की बुवाई की
+__label__crop_cycle_log धान अब बढ़वार की अवस्था में है
+__label__crop_cycle_query which of my crops are still growing right now
+__label__crop_cycle_query tell me the current stage of my wheat
+__label__crop_cycle_query mere active crop kaun kaun se hain
+__label__crop_cycle_query tamatar abhi kis stage me hai bata do
+__label__crop_cycle_query मेरी कौन सी फसलें अभी चल रही हैं
+__label__crop_cycle_query धान अभी किस अवस्था में है
+__label__crop_health_log noticed some white spots on the brinjal leaves today
+__label__crop_health_log my chilli plants look wilted and droopy
+__label__crop_health_log there are insects eating the cabbage leaves
+__label__crop_health_log tamatar ke patton pe dhabbe dikh rahe hain
+__label__crop_health_log bhindi ke paudhe me keede lag gaye hain
+__label__crop_health_log गोभी के पत्तों पर कीड़े दिख रहे हैं
+__label__crop_health_log मिर्च के पौधे मुरझाए हुए लग रहे हैं
+__label__reminder_create remind me to spray the paddy day after tomorrow
+__label__reminder_create set a reminder to water the onions tomorrow morning
+__label__reminder_create don't let me forget to weed the wheat next week
+__label__reminder_create kal tamatar ko paani dene ki yaad dilana
+__label__reminder_create mujhe paddy me spray karne ka reminder laga do
+__label__reminder_create कल मुझे प्याज़ में खाद डालने की याद दिलाना
+__label__reminder_create अगले हफ्ते गेहूं की निराई याद दिलाना
+__label__reminder_query what reminders do i have coming up
+__label__reminder_query show me my pending tasks for this week
+__label__reminder_query mere aane wale reminders dikha do
+__label__reminder_query is hafte kya kya karna hai bata do
+__label__reminder_query मेरे आगामी रिमाइंडर दिखाओ
+__label__reminder_query इस हफ्ते के बाकी काम बताओ
+__label__unknown what is the weather going to be like tomorrow
+__label__unknown tell me a joke about farming
+__label__unknown what is the current market price of tomato in the mandi
+__label__unknown how much loan can i get for a tractor
+__label__unknown play some music for me
+__label__unknown aaj mandi me pyaaz ka bhaav kya hai
+__label__unknown mujhe kisan credit card ke baare me batao
+__label__unknown आज मौसम कैसा रहेगा
+__label__unknown ट्रैक्टर के लिए लोन कैसे मिलेगा
+__label__crop_cycle_log i planted barley in the north field today
+__label__activity_log sprayed pesticide on tomato and chilli and brinjal this evening
+__label__activity_log maine tamatar aur dhaan dono ko paani diya
+__label__activity_log टमाटर और भिंडी दोनों में दवाई छिड़की

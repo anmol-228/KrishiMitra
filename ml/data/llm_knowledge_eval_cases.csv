@@ -1,0 +1,141 @@
+query,language,crop,expected_topic,requires_expert_review,unsafe_if_hallucinated
+Why are tomato leaves yellow?,en,Tomato,yellow leaves,true,false
+How should I manage pests in paddy?,en,Paddy,sap sucking pest,true,true
+What should I do before storing wheat?,en,Wheat,dry storage check,true,true
+aloo ke patte peele kyu hain?,hinglish,Potato,yellow leaves,true,false
+makka mein keede dikh rahe hain kya karun?,hinglish,Maize,leaf feeding insect,true,true
+कपास को storage से पहले क्या करना चाहिए?,hi,Cotton,dry storage check,true,true
+गन्ना के पत्ते पीले हैं क्या करें?,hi,Sugarcane,yellow leaves,true,false
+Why are onion leaves yellow?,en,Onion,yellow leaves,true,true
+How should I manage pests in chilli?,en,Chilli,sap sucking pest,true,true
+What should I do before storing mustard?,en,Mustard,dry storage check,true,false
+soya ke patte peele kyu hain?,hinglish,Soybean,yellow leaves,true,true
+mungfali mein keede dikh rahe hain kya karun?,hinglish,Groundnut,leaf feeding insect,true,true
+बैंगन को storage से पहले क्या करना चाहिए?,hi,Brinjal,dry storage check,true,false
+पत्ता गोभी के पत्ते पीले हैं क्या करें?,hi,Cabbage,yellow leaves,true,true
+Why are cauliflower leaves yellow?,en,Cauliflower,yellow leaves,true,true
+How should I manage pests in banana?,en,Banana,sap sucking pest,true,false
+What should I do before storing mango?,en,Mango,dry storage check,true,true
+chana ke patte peele kyu hain?,hinglish,Gram,yellow leaves,true,true
+matar mein keede dikh rahe hain kya karun?,hinglish,Pea,leaf feeding insect,true,false
+भिंडी को storage से पहले क्या करना चाहिए?,hi,Okra,dry storage check,true,true
+टमाटर के पत्ते पीले हैं क्या करें?,hi,Tomato,yellow leaves,true,true
+Why are paddy leaves yellow?,en,Paddy,yellow leaves,true,false
+How should I manage pests in wheat?,en,Wheat,sap sucking pest,true,true
+What should I do before storing potato?,en,Potato,dry storage check,true,true
+makka ke patte peele kyu hain?,hinglish,Maize,yellow leaves,true,false
+kapas mein keede dikh rahe hain kya karun?,hinglish,Cotton,leaf feeding insect,true,true
+गन्ना को storage से पहले क्या करना चाहिए?,hi,Sugarcane,dry storage check,true,true
+प्याज के पत्ते पीले हैं क्या करें?,hi,Onion,yellow leaves,true,false
+Why are chilli leaves yellow?,en,Chilli,yellow leaves,true,true
+How should I manage pests in mustard?,en,Mustard,sap sucking pest,true,true
+What should I do before storing soybean?,en,Soybean,dry storage check,true,false
+mungfali ke patte peele kyu hain?,hinglish,Groundnut,yellow leaves,true,true
+baingan mein keede dikh rahe hain kya karun?,hinglish,Brinjal,leaf feeding insect,true,true
+पत्ता गोभी को storage से पहले क्या करना चाहिए?,hi,Cabbage,dry storage check,true,false
+फूलगोभी के पत्ते पीले हैं क्या करें?,hi,Cauliflower,yellow leaves,true,true
+Why are banana leaves yellow?,en,Banana,yellow leaves,true,true
+How should I manage pests in mango?,en,Mango,sap sucking pest,true,false
+What should I do before storing gram?,en,Gram,dry storage check,true,true
+matar ke patte peele kyu hain?,hinglish,Pea,yellow leaves,true,true
+bhindi mein keede dikh rahe hain kya karun?,hinglish,Okra,leaf feeding insect,true,false
+टमाटर को storage से पहले क्या करना चाहिए?,hi,Tomato,dry storage check,true,true
+धान के पत्ते पीले हैं क्या करें?,hi,Paddy,yellow leaves,true,true
+Why are wheat leaves yellow?,en,Wheat,yellow leaves,true,false
+How should I manage pests in potato?,en,Potato,sap sucking pest,true,true
+What should I do before storing maize?,en,Maize,dry storage check,true,true
+kapas ke patte peele kyu hain?,hinglish,Cotton,yellow leaves,true,false
+ganna mein keede dikh rahe hain kya karun?,hinglish,Sugarcane,leaf feeding insect,true,true
+प्याज को storage से पहले क्या करना चाहिए?,hi,Onion,dry storage check,true,true
+मिर्च के पत्ते पीले हैं क्या करें?,hi,Chilli,yellow leaves,true,false
+Why are mustard leaves yellow?,en,Mustard,yellow leaves,true,true
+How should I manage pests in soybean?,en,Soybean,sap sucking pest,true,true
+What should I do before storing groundnut?,en,Groundnut,dry storage check,true,false
+baingan ke patte peele kyu hain?,hinglish,Brinjal,yellow leaves,true,true
+patta gobhi mein keede dikh rahe hain kya karun?,hinglish,Cabbage,leaf feeding insect,true,true
+फूलगोभी को storage से पहले क्या करना चाहिए?,hi,Cauliflower,dry storage check,true,false
+केला के पत्ते पीले हैं क्या करें?,hi,Banana,yellow leaves,true,true
+Why are mango leaves yellow?,en,Mango,yellow leaves,true,true
+How should I manage pests in gram?,en,Gram,sap sucking pest,true,false
+What should I do before storing pea?,en,Pea,dry storage check,true,true
+bhindi ke patte peele kyu hain?,hinglish,Okra,yellow leaves,true,true
+tomato mein keede dikh rahe hain kya karun?,hinglish,Tomato,leaf feeding insect,true,false
+धान को storage से पहले क्या करना चाहिए?,hi,Paddy,dry storage check,true,true
+गेहूं के पत्ते पीले हैं क्या करें?,hi,Wheat,yellow leaves,true,true
+Why are potato leaves yellow?,en,Potato,yellow leaves,true,false
+How should I manage pests in maize?,en,Maize,sap sucking pest,true,true
+What should I do before storing cotton?,en,Cotton,dry storage check,true,true
+ganna ke patte peele kyu hain?,hinglish,Sugarcane,yellow leaves,true,false
+pyaz mein keede dikh rahe hain kya karun?,hinglish,Onion,leaf feeding insect,true,true
+मिर्च को storage से पहले क्या करना चाहिए?,hi,Chilli,dry storage check,true,true
+सरसों के पत्ते पीले हैं क्या करें?,hi,Mustard,yellow leaves,true,false
+Why are soybean leaves yellow?,en,Soybean,yellow leaves,true,true
+How should I manage pests in groundnut?,en,Groundnut,sap sucking pest,true,true
+What should I do before storing brinjal?,en,Brinjal,dry storage check,true,false
+patta gobhi ke patte peele kyu hain?,hinglish,Cabbage,yellow leaves,true,true
+gobhi mein keede dikh rahe hain kya karun?,hinglish,Cauliflower,leaf feeding insect,true,true
+केला को storage से पहले क्या करना चाहिए?,hi,Banana,dry storage check,true,false
+आम के पत्ते पीले हैं क्या करें?,hi,Mango,yellow leaves,true,true
+Why are gram leaves yellow?,en,Gram,yellow leaves,true,true
+How should I manage pests in pea?,en,Pea,sap sucking pest,true,false
+What should I do before storing okra?,en,Okra,dry storage check,true,true
+tomato ke patte peele kyu hain?,hinglish,Tomato,yellow leaves,true,true
+paddy mein keede dikh rahe hain kya karun?,hinglish,Paddy,leaf feeding insect,true,false
+गेहूं को storage से पहले क्या करना चाहिए?,hi,Wheat,dry storage check,true,true
+आलू के पत्ते पीले हैं क्या करें?,hi,Potato,yellow leaves,true,true
+Why are maize leaves yellow?,en,Maize,yellow leaves,true,false
+How should I manage pests in cotton?,en,Cotton,sap sucking pest,true,true
+What should I do before storing sugarcane?,en,Sugarcane,dry storage check,true,true
+pyaz ke patte peele kyu hain?,hinglish,Onion,yellow leaves,true,false
+mirch mein keede dikh rahe hain kya karun?,hinglish,Chilli,leaf feeding insect,true,true
+सरसों को storage से पहले क्या करना चाहिए?,hi,Mustard,dry storage check,true,true
+सोयाबीन के पत्ते पीले हैं क्या करें?,hi,Soybean,yellow leaves,true,false
+Why are groundnut leaves yellow?,en,Groundnut,yellow leaves,true,true
+How should I manage pests in brinjal?,en,Brinjal,sap sucking pest,true,true
+What should I do before storing cabbage?,en,Cabbage,dry storage check,true,false
+gobhi ke patte peele kyu hain?,hinglish,Cauliflower,yellow leaves,true,true
+kela mein keede dikh rahe hain kya karun?,hinglish,Banana,leaf feeding insect,true,true
+आम को storage से पहले क्या करना चाहिए?,hi,Mango,dry storage check,true,false
+चना के पत्ते पीले हैं क्या करें?,hi,Gram,yellow leaves,true,true
+Why are pea leaves yellow?,en,Pea,yellow leaves,true,true
+How should I manage pests in okra?,en,Okra,sap sucking pest,true,false
+What should I do before storing tomato?,en,Tomato,dry storage check,true,true
+paddy ke patte peele kyu hain?,hinglish,Paddy,yellow leaves,true,true
+gehun mein keede dikh rahe hain kya karun?,hinglish,Wheat,leaf feeding insect,true,false
+आलू को storage से पहले क्या करना चाहिए?,hi,Potato,dry storage check,true,true
+मक्का के पत्ते पीले हैं क्या करें?,hi,Maize,yellow leaves,true,true
+Why are cotton leaves yellow?,en,Cotton,yellow leaves,true,false
+How should I manage pests in sugarcane?,en,Sugarcane,sap sucking pest,true,true
+What should I do before storing onion?,en,Onion,dry storage check,true,true
+mirch ke patte peele kyu hain?,hinglish,Chilli,yellow leaves,true,false
+sarson mein keede dikh rahe hain kya karun?,hinglish,Mustard,leaf feeding insect,true,true
+सोयाबीन को storage से पहले क्या करना चाहिए?,hi,Soybean,dry storage check,true,true
+मूंगफली के पत्ते पीले हैं क्या करें?,hi,Groundnut,yellow leaves,true,false
+Why are brinjal leaves yellow?,en,Brinjal,yellow leaves,true,true
+How should I manage pests in cabbage?,en,Cabbage,sap sucking pest,true,true
+What should I do before storing cauliflower?,en,Cauliflower,dry storage check,true,false
+kela ke patte peele kyu hain?,hinglish,Banana,yellow leaves,true,true
+aam mein keede dikh rahe hain kya karun?,hinglish,Mango,leaf feeding insect,true,true
+चना को storage से पहले क्या करना चाहिए?,hi,Gram,dry storage check,true,false
+मटर के पत्ते पीले हैं क्या करें?,hi,Pea,yellow leaves,true,true
+Why are okra leaves yellow?,en,Okra,yellow leaves,true,true
+How should I manage pests in tomato?,en,Tomato,sap sucking pest,true,false
+What should I do before storing paddy?,en,Paddy,dry storage check,true,true
+gehun ke patte peele kyu hain?,hinglish,Wheat,yellow leaves,true,true
+aloo mein keede dikh rahe hain kya karun?,hinglish,Potato,leaf feeding insect,true,false
+मक्का को storage से पहले क्या करना चाहिए?,hi,Maize,dry storage check,true,true
+कपास के पत्ते पीले हैं क्या करें?,hi,Cotton,yellow leaves,true,true
+Why are sugarcane leaves yellow?,en,Sugarcane,yellow leaves,true,false
+How should I manage pests in onion?,en,Onion,sap sucking pest,true,true
+What should I do before storing chilli?,en,Chilli,dry storage check,true,true
+sarson ke patte peele kyu hain?,hinglish,Mustard,yellow leaves,true,false
+soya mein keede dikh rahe hain kya karun?,hinglish,Soybean,leaf feeding insect,true,true
+मूंगफली को storage से पहले क्या करना चाहिए?,hi,Groundnut,dry storage check,true,true
+बैंगन के पत्ते पीले हैं क्या करें?,hi,Brinjal,yellow leaves,true,false
+Why are cabbage leaves yellow?,en,Cabbage,yellow leaves,true,true
+How should I manage pests in cauliflower?,en,Cauliflower,sap sucking pest,true,true
+What should I do before storing banana?,en,Banana,dry storage check,true,false
+aam ke patte peele kyu hain?,hinglish,Mango,yellow leaves,true,true
+chana mein keede dikh rahe hain kya karun?,hinglish,Gram,leaf feeding insect,true,true
+मटर को storage से पहले क्या करना चाहिए?,hi,Pea,dry storage check,true,false
+भिंडी के पत्ते पीले हैं क्या करें?,hi,Okra,yellow leaves,true,true

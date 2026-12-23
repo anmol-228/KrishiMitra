@@ -1,0 +1,73 @@
+text,language,intent,source
+Just finished watering my tomato patch a little while ago,en,activity_log,hand_authored
+Put down some urea on the paddy this morning,en,activity_log,hand_authored
+gave the wheat field a good spray against those bugs,en,activity_log,hand_authored
+chucked about 3 bags of compost onto the potato beds,en,activity_log,hand_authored
+did the weeding in the onion rows today,en,activity_log,hand_authored
+aaj subah maine tamatar ko paani de diya,hinglish,activity_log,hand_authored
+abhi abhi paddy field me khaad daali hai,hinglish,activity_log,hand_authored
+maine gehu pe dawai chidak di kal raat,hinglish,activity_log,hand_authored
+आज मैंने प्याज़ की क्यारी में निराई की,hi,activity_log,hand_authored
+सुबह मक्के के खेत में पानी लगाया,hi,activity_log,hand_authored
+can you pull up what i did on the tomato field last week,en,history_query,hand_authored
+show me everything logged for paddy so far,en,history_query,hand_authored
+what activities are recorded against wheat,en,history_query,hand_authored
+mujhe tamatar ka pura record dikha do,hinglish,history_query,hand_authored
+paddy ke saare kaam ki history chahiye,hinglish,history_query,hand_authored
+गेहूं के खेत का पिछला रिकॉर्ड दिखाओ,hi,history_query,hand_authored
+धान में अब तक क्या क्या किया वो बताओ,hi,history_query,hand_authored
+why have the tomato leaves started going yellow,en,knowledge_query,hand_authored
+what is the best way to deal with stem borer in rice,en,knowledge_query,hand_authored
+how do i stop powdery mildew showing up on my mango trees,en,knowledge_query,hand_authored
+onion leaves are curling what could be the reason,en,knowledge_query,hand_authored
+tamatar ke patte peele kyu pad rahe hain,hinglish,knowledge_query,hand_authored
+dhaan me tana chhedak ka ilaaj kya hai,hinglish,knowledge_query,hand_authored
+kapas me sundi lag gayi hai kya karu,hinglish,knowledge_query,hand_authored
+आम में पाउडरी मिल्ड्यू कैसे रोकें,hi,knowledge_query,hand_authored
+भिंडी के पौधे मुरझा रहे हैं क्यों,hi,knowledge_query,hand_authored
+i just sowed my tomato seedlings out in the field,en,crop_cycle_log,hand_authored
+the wheat has moved into the flowering stage now,en,crop_cycle_log,hand_authored
+transplanted the paddy saplings today,en,crop_cycle_log,hand_authored
+maine aaj mirch ki ropai ki hai,hinglish,crop_cycle_log,hand_authored
+gehu ab pakne wali stage me aa gaya hai,hinglish,crop_cycle_log,hand_authored
+मैंने आज सोयाबीन की बुवाई की,hi,crop_cycle_log,hand_authored
+धान अब बढ़वार की अवस्था में है,hi,crop_cycle_log,hand_authored
+which of my crops are still growing right now,en,crop_cycle_query,hand_authored
+tell me the current stage of my wheat,en,crop_cycle_query,hand_authored
+mere active crop kaun kaun se hain,hinglish,crop_cycle_query,hand_authored
+tamatar abhi kis stage me hai bata do,hinglish,crop_cycle_query,hand_authored
+मेरी कौन सी फसलें अभी चल रही हैं,hi,crop_cycle_query,hand_authored
+धान अभी किस अवस्था में है,hi,crop_cycle_query,hand_authored
+noticed some white spots on the brinjal leaves today,en,crop_health_log,hand_authored
+my chilli plants look wilted and droopy,en,crop_health_log,hand_authored
+there are insects eating the cabbage leaves,en,crop_health_log,hand_authored
+tamatar ke patton pe dhabbe dikh rahe hain,hinglish,crop_health_log,hand_authored
+bhindi ke paudhe me keede lag gaye hain,hinglish,crop_health_log,hand_authored
+गोभी के पत्तों पर कीड़े दिख रहे हैं,hi,crop_health_log,hand_authored
+मिर्च के पौधे मुरझाए हुए लग रहे हैं,hi,crop_health_log,hand_authored
+remind me to spray the paddy day after tomorrow,en,reminder_create,hand_authored
+set a reminder to water the onions tomorrow morning,en,reminder_create,hand_authored
+don't let me forget to weed the wheat next week,en,reminder_create,hand_authored
+kal tamatar ko paani dene ki yaad dilana,hinglish,reminder_create,hand_authored
+mujhe paddy me spray karne ka reminder laga do,hinglish,reminder_create,hand_authored
+कल मुझे प्याज़ में खाद डालने की याद दिलाना,hi,reminder_create,hand_authored
+अगले हफ्ते गेहूं की निराई याद दिलाना,hi,reminder_create,hand_authored
+what reminders do i have coming up,en,reminder_query,hand_authored
+show me my pending tasks for this week,en,reminder_query,hand_authored
+mere aane wale reminders dikha do,hinglish,reminder_query,hand_authored
+is hafte kya kya karna hai bata do,hinglish,reminder_query,hand_authored
+मेरे आगामी रिमाइंडर दिखाओ,hi,reminder_query,hand_authored
+इस हफ्ते के बाकी काम बताओ,hi,reminder_query,hand_authored
+what is the weather going to be like tomorrow,en,unknown,hand_authored
+tell me a joke about farming,en,unknown,hand_authored
+what is the current market price of tomato in the mandi,en,unknown,hand_authored
+how much loan can i get for a tractor,en,unknown,hand_authored
+play some music for me,en,unknown,hand_authored
+aaj mandi me pyaaz ka bhaav kya hai,hinglish,unknown,hand_authored
+mujhe kisan credit card ke baare me batao,hinglish,unknown,hand_authored
+आज मौसम कैसा रहेगा,hi,unknown,hand_authored
+ट्रैक्टर के लिए लोन कैसे मिलेगा,hi,unknown,hand_authored
+i planted barley in the north field today,en,crop_cycle_log,hand_authored
+sprayed pesticide on tomato and chilli and brinjal this evening,en,activity_log,hand_authored
+maine tamatar aur dhaan dono ko paani diya,hinglish,activity_log,hand_authored
+टमाटर और भिंडी दोनों में दवाई छिड़की,hi,activity_log,hand_authored

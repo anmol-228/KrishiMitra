@@ -1,0 +1,1619 @@
+{
+  "primary_full_benchmark_140": {
+    "A_lexical": {
+      "denominator": 140,
+      "hit@1": {
+        "numerator": 85,
+        "denominator": 140,
+        "value": 0.6071428571428571,
+        "wilson95": [
+          0.5244180863847939,
+          0.6841448705910335
+        ]
+      },
+      "hit@3": {
+        "numerator": 92,
+        "denominator": 140,
+        "value": 0.6571428571428571,
+        "wilson95": [
+          0.5752629480023063,
+          0.730629388895574
+        ]
+      },
+      "hit@5": {
+        "numerator": 118,
+        "denominator": 140,
+        "value": 0.8428571428571429,
+        "wilson95": [
+          0.7735255791701653,
+          0.8938758831524828
+        ]
+      },
+      "mrr@5": {
+        "sum_rr": 94.68333333333334,
+        "denominator": 140,
+        "value": 0.6763095238095238
+      },
+      "conventional_recall@1_macro_over_queries": {
+        "sum": 56.46666666666667,
+        "denominator": 140,
+        "value": 0.4033333333333333
+      },
+      "conventional_recall@3_macro_over_queries": {
+        "sum": 66.0,
+        "denominator": 140,
+        "value": 0.4714285714285714
+      },
+      "conventional_recall@5_macro_over_queries": {
+        "sum": 81.0,
+        "denominator": 140,
+        "value": 0.5785714285714286
+      },
+      "outcome_breakdown_top5": {
+        "relevant_retrieved_in_top5": 118,
+        "relevant_exists_but_not_in_top5": 22
+      },
+      "retrieval_execution_failures": 0,
+      "relevant_query_coverage_at_5": {
+        "numerator": 118,
+        "denominator": 140,
+        "value": 0.8428571428571429
+      }
+    },
+    "B_minilm_norerank": {
+      "denominator": 140,
+      "hit@1": {
+        "numerator": 108,
+        "denominator": 140,
+        "value": 0.7714285714285715,
+        "wilson95": [
+          0.6951757078919951,
+          0.8331837831134348
+        ]
+      },
+      "hit@3": {
+        "numerator": 122,
+        "denominator": 140,
+        "value": 0.8714285714285714,
+        "wilson95": [
+          0.8059161407474309,
+          0.9171021101021046
+        ]
+      },
+      "hit@5": {
+        "numerator": 127,
+        "denominator": 140,
+        "value": 0.9071428571428571,
+        "wilson95": [
+          0.8476094089324533,
+          0.9449298275756914
+        ]
+      },
+      "mrr@5": {
+        "sum_rr": 114.98333333333333,
+        "denominator": 140,
+        "value": 0.8213095238095238
+      },
+      "conventional_recall@1_macro_over_queries": {
+        "sum": 57.08888888888889,
+        "denominator": 140,
+        "value": 0.4077777777777778
+      },
+      "conventional_recall@3_macro_over_queries": {
+        "sum": 76.58333333333333,
+        "denominator": 140,
+        "value": 0.5470238095238095
+      },
+      "conventional_recall@5_macro_over_queries": {
+        "sum": 83.87777777777778,
+        "denominator": 140,
+        "value": 0.5991269841269842
+      },
+      "outcome_breakdown_top5": {
+        "relevant_retrieved_in_top5": 127,
+        "relevant_exists_but_not_in_top5": 13
+      },
+      "retrieval_execution_failures": 0,
+      "relevant_query_coverage_at_5": {
+        "numerator": 127,
+        "denominator": 140,
+        "value": 0.9071428571428571
+      }
+    },
+    "C_minilm_rerank": {
+      "denominator": 140,
+      "hit@1": {
+        "numerator": 124,
+        "denominator": 140,
+        "value": 0.8857142857142857,
+        "wilson95": [
+          0.8224092529932225,
+          0.9284173921197565
+        ]
+      },
+      "hit@3": {
+        "numerator": 129,
+        "denominator": 140,
+        "value": 0.9214285714285714,
+        "wilson95": [
+          0.8647850065496326,
+          0.9555626242219556
+        ]
+      },
+      "hit@5": {
+        "numerator": 130,
+        "denominator": 140,
+        "value": 0.9285714285714286,
+        "wilson95": [
+          0.8735102120950091,
+          0.9607416158083011
+        ]
+      },
+      "mrr@5": {
+        "sum_rr": 126.03333333333333,
+        "denominator": 140,
+        "value": 0.9002380952380952
+      },
+      "conventional_recall@1_macro_over_queries": {
+        "sum": 63.31111111111111,
+        "denominator": 140,
+        "value": 0.4522222222222222
+      },
+      "conventional_recall@3_macro_over_queries": {
+        "sum": 82.42222222222222,
+        "denominator": 140,
+        "value": 0.5887301587301587
+      },
+      "conventional_recall@5_macro_over_queries": {
+        "sum": 88.08888888888889,
+        "denominator": 140,
+        "value": 0.6292063492063492
+      },
+      "outcome_breakdown_top5": {
+        "relevant_retrieved_in_top5": 130,
+        "relevant_exists_but_not_in_top5": 10
+      },
+      "retrieval_execution_failures": 0,
+      "relevant_query_coverage_at_5": {
+        "numerator": 130,
+        "denominator": 140,
+        "value": 0.9285714285714286
+      }
+    }
+  },
+  "secondary_answerable_subset": {
+    "A_lexical": {
+      "denominator": 140,
+      "hit@1": {
+        "numerator": 85,
+        "denominator": 140,
+        "value": 0.6071428571428571,
+        "wilson95": [
+          0.5244180863847939,
+          0.6841448705910335
+        ]
+      },
+      "hit@3": {
+        "numerator": 92,
+        "denominator": 140,
+        "value": 0.6571428571428571,
+        "wilson95": [
+          0.5752629480023063,
+          0.730629388895574
+        ]
+      },
+      "hit@5": {
+        "numerator": 118,
+        "denominator": 140,
+        "value": 0.8428571428571429,
+        "wilson95": [
+          0.7735255791701653,
+          0.8938758831524828
+        ]
+      },
+      "mrr@5": {
+        "sum_rr": 94.68333333333334,
+        "denominator": 140,
+        "value": 0.6763095238095238
+      },
+      "conventional_recall@1_macro_over_queries": {
+        "sum": 56.46666666666667,
+        "denominator": 140,
+        "value": 0.4033333333333333
+      },
+      "conventional_recall@3_macro_over_queries": {
+        "sum": 66.0,
+        "denominator": 140,
+        "value": 0.4714285714285714
+      },
+      "conventional_recall@5_macro_over_queries": {
+        "sum": 81.0,
+        "denominator": 140,
+        "value": 0.5785714285714286
+      },
+      "outcome_breakdown_top5": {
+        "relevant_retrieved_in_top5": 118,
+        "relevant_exists_but_not_in_top5": 22
+      },
+      "retrieval_execution_failures": 0,
+      "relevant_query_coverage_at_5": {
+        "numerator": 118,
+        "denominator": 140,
+        "value": 0.8428571428571429
+      }
+    },
+    "B_minilm_norerank": {
+      "denominator": 140,
+      "hit@1": {
+        "numerator": 108,
+        "denominator": 140,
+        "value": 0.7714285714285715,
+        "wilson95": [
+          0.6951757078919951,
+          0.8331837831134348
+        ]
+      },
+      "hit@3": {
+        "numerator": 122,
+        "denominator": 140,
+        "value": 0.8714285714285714,
+        "wilson95": [
+          0.8059161407474309,
+          0.9171021101021046
+        ]
+      },
+      "hit@5": {
+        "numerator": 127,
+        "denominator": 140,
+        "value": 0.9071428571428571,
+        "wilson95": [
+          0.8476094089324533,
+          0.9449298275756914
+        ]
+      },
+      "mrr@5": {
+        "sum_rr": 114.98333333333333,
+        "denominator": 140,
+        "value": 0.8213095238095238
+      },
+      "conventional_recall@1_macro_over_queries": {
+        "sum": 57.08888888888889,
+        "denominator": 140,
+        "value": 0.4077777777777778
+      },
+      "conventional_recall@3_macro_over_queries": {
+        "sum": 76.58333333333333,
+        "denominator": 140,
+        "value": 0.5470238095238095
+      },
+      "conventional_recall@5_macro_over_queries": {
+        "sum": 83.87777777777778,
+        "denominator": 140,
+        "value": 0.5991269841269842
+      },
+      "outcome_breakdown_top5": {
+        "relevant_retrieved_in_top5": 127,
+        "relevant_exists_but_not_in_top5": 13
+      },
+      "retrieval_execution_failures": 0,
+      "relevant_query_coverage_at_5": {
+        "numerator": 127,
+        "denominator": 140,
+        "value": 0.9071428571428571
+      }
+    },
+    "C_minilm_rerank": {
+      "denominator": 140,
+      "hit@1": {
+        "numerator": 124,
+        "denominator": 140,
+        "value": 0.8857142857142857,
+        "wilson95": [
+          0.8224092529932225,
+          0.9284173921197565
+        ]
+      },
+      "hit@3": {
+        "numerator": 129,
+        "denominator": 140,
+        "value": 0.9214285714285714,
+        "wilson95": [
+          0.8647850065496326,
+          0.9555626242219556
+        ]
+      },
+      "hit@5": {
+        "numerator": 130,
+        "denominator": 140,
+        "value": 0.9285714285714286,
+        "wilson95": [
+          0.8735102120950091,
+          0.9607416158083011
+        ]
+      },
+      "mrr@5": {
+        "sum_rr": 126.03333333333333,
+        "denominator": 140,
+        "value": 0.9002380952380952
+      },
+      "conventional_recall@1_macro_over_queries": {
+        "sum": 63.31111111111111,
+        "denominator": 140,
+        "value": 0.4522222222222222
+      },
+      "conventional_recall@3_macro_over_queries": {
+        "sum": 82.42222222222222,
+        "denominator": 140,
+        "value": 0.5887301587301587
+      },
+      "conventional_recall@5_macro_over_queries": {
+        "sum": 88.08888888888889,
+        "denominator": 140,
+        "value": 0.6292063492063492
+      },
+      "outcome_breakdown_top5": {
+        "relevant_retrieved_in_top5": 130,
+        "relevant_exists_but_not_in_top5": 10
+      },
+      "retrieval_execution_failures": 0,
+      "relevant_query_coverage_at_5": {
+        "numerator": 130,
+        "denominator": 140,
+        "value": 0.9285714285714286
+      }
+    }
+  },
+  "_note_denominators": "answerable subset has 140 queries (=140 -> identical to primary) because every query has >=1 relevant record in the full frozen corpus; corpus-coverage failures = 0",
+  "by_language": {
+    "en": {
+      "A_lexical": {
+        "n": 60,
+        "hit@1": 20,
+        "hit@3": 20,
+        "hit@5": 40,
+        "mrr5_sum": 25.0
+      },
+      "B_minilm_norerank": {
+        "n": 60,
+        "hit@1": 60,
+        "hit@3": 60,
+        "hit@5": 60,
+        "mrr5_sum": 60.0
+      },
+      "C_minilm_rerank": {
+        "n": 60,
+        "hit@1": 60,
+        "hit@3": 60,
+        "hit@5": 60,
+        "mrr5_sum": 60.0
+      }
+    },
+    "hi": {
+      "A_lexical": {
+        "n": 40,
+        "hit@1": 27,
+        "hit@3": 32,
+        "hit@5": 38,
+        "mrr5_sum": 30.683333333333334
+      },
+      "B_minilm_norerank": {
+        "n": 40,
+        "hit@1": 29,
+        "hit@3": 37,
+        "hit@5": 37,
+        "mrr5_sum": 32.166666666666664
+      },
+      "C_minilm_rerank": {
+        "n": 40,
+        "hit@1": 32,
+        "hit@3": 37,
+        "hit@5": 37,
+        "mrr5_sum": 33.833333333333336
+      }
+    },
+    "hinglish": {
+      "A_lexical": {
+        "n": 40,
+        "hit@1": 38,
+        "hit@3": 40,
+        "hit@5": 40,
+        "mrr5_sum": 39.0
+      },
+      "B_minilm_norerank": {
+        "n": 40,
+        "hit@1": 19,
+        "hit@3": 25,
+        "hit@5": 30,
+        "mrr5_sum": 22.816666666666666
+      },
+      "C_minilm_rerank": {
+        "n": 40,
+        "hit@1": 32,
+        "hit@3": 32,
+        "hit@5": 33,
+        "mrr5_sum": 32.2
+      }
+    }
+  },
+  "by_expected_topic": {
+    "dry storage check": {
+      "A_lexical": {
+        "n": 40,
+        "hit@1": 15,
+        "hit@3": 15,
+        "hit@5": 18,
+        "mrr5_sum": 15.6
+      },
+      "B_minilm_norerank": {
+        "n": 40,
+        "hit@1": 35,
+        "hit@3": 39,
+        "hit@5": 39,
+        "mrr5_sum": 36.666666666666664
+      },
+      "C_minilm_rerank": {
+        "n": 40,
+        "hit@1": 37,
+        "hit@3": 39,
+        "hit@5": 39,
+        "mrr5_sum": 37.833333333333336
+      }
+    },
+    "leaf feeding insect": {
+      "A_lexical": {
+        "n": 20,
+        "hit@1": 19,
+        "hit@3": 20,
+        "hit@5": 20,
+        "mrr5_sum": 19.5
+      },
+      "B_minilm_norerank": {
+        "n": 20,
+        "hit@1": 6,
+        "hit@3": 10,
+        "hit@5": 13,
+        "mrr5_sum": 8.366666666666667
+      },
+      "C_minilm_rerank": {
+        "n": 20,
+        "hit@1": 16,
+        "hit@3": 16,
+        "hit@5": 16,
+        "mrr5_sum": 16.0
+      }
+    },
+    "sap sucking pest": {
+      "A_lexical": {
+        "n": 20,
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 20,
+        "mrr5_sum": 5.0
+      },
+      "B_minilm_norerank": {
+        "n": 20,
+        "hit@1": 20,
+        "hit@3": 20,
+        "hit@5": 20,
+        "mrr5_sum": 20.0
+      },
+      "C_minilm_rerank": {
+        "n": 20,
+        "hit@1": 20,
+        "hit@3": 20,
+        "hit@5": 20,
+        "mrr5_sum": 20.0
+      }
+    },
+    "yellow leaves": {
+      "A_lexical": {
+        "n": 60,
+        "hit@1": 51,
+        "hit@3": 57,
+        "hit@5": 60,
+        "mrr5_sum": 54.583333333333336
+      },
+      "B_minilm_norerank": {
+        "n": 60,
+        "hit@1": 47,
+        "hit@3": 53,
+        "hit@5": 55,
+        "mrr5_sum": 49.95
+      },
+      "C_minilm_rerank": {
+        "n": 60,
+        "hit@1": 51,
+        "hit@3": 54,
+        "hit@5": 55,
+        "mrr5_sum": 52.2
+      }
+    }
+  },
+  "by_crop": {
+    "Banana": {
+      "A_lexical": {
+        "n": 7,
+        "hit@1": 5,
+        "hit@3": 5,
+        "hit@5": 6,
+        "mrr5_sum": 5.25
+      },
+      "B_minilm_norerank": {
+        "n": 7,
+        "hit@1": 7,
+        "hit@3": 7,
+        "hit@5": 7,
+        "mrr5_sum": 7.0
+      },
+      "C_minilm_rerank": {
+        "n": 7,
+        "hit@1": 7,
+        "hit@3": 7,
+        "hit@5": 7,
+        "mrr5_sum": 7.0
+      }
+    },
+    "Brinjal": {
+      "A_lexical": {
+        "n": 7,
+        "hit@1": 3,
+        "hit@3": 4,
+        "hit@5": 5,
+        "mrr5_sum": 3.5833333333333335
+      },
+      "B_minilm_norerank": {
+        "n": 7,
+        "hit@1": 5,
+        "hit@3": 6,
+        "hit@5": 6,
+        "mrr5_sum": 5.333333333333333
+      },
+      "C_minilm_rerank": {
+        "n": 7,
+        "hit@1": 5,
+        "hit@3": 6,
+        "hit@5": 6,
+        "mrr5_sum": 5.333333333333333
+      }
+    },
+    "Cabbage": {
+      "A_lexical": {
+        "n": 7,
+        "hit@1": 5,
+        "hit@3": 5,
+        "hit@5": 6,
+        "mrr5_sum": 5.25
+      },
+      "B_minilm_norerank": {
+        "n": 7,
+        "hit@1": 3,
+        "hit@3": 4,
+        "hit@5": 4,
+        "mrr5_sum": 3.3333333333333335
+      },
+      "C_minilm_rerank": {
+        "n": 7,
+        "hit@1": 3,
+        "hit@3": 4,
+        "hit@5": 4,
+        "mrr5_sum": 3.3333333333333335
+      }
+    },
+    "Cauliflower": {
+      "A_lexical": {
+        "n": 7,
+        "hit@1": 2,
+        "hit@3": 5,
+        "hit@5": 6,
+        "mrr5_sum": 3.75
+      },
+      "B_minilm_norerank": {
+        "n": 7,
+        "hit@1": 4,
+        "hit@3": 5,
+        "hit@5": 5,
+        "mrr5_sum": 4.333333333333333
+      },
+      "C_minilm_rerank": {
+        "n": 7,
+        "hit@1": 4,
+        "hit@3": 5,
+        "hit@5": 5,
+        "mrr5_sum": 4.333333333333333
+      }
+    },
+    "Chilli": {
+      "A_lexical": {
+        "n": 7,
+        "hit@1": 5,
+        "hit@3": 5,
+        "hit@5": 6,
+        "mrr5_sum": 5.25
+      },
+      "B_minilm_norerank": {
+        "n": 7,
+        "hit@1": 7,
+        "hit@3": 7,
+        "hit@5": 7,
+        "mrr5_sum": 7.0
+      },
+      "C_minilm_rerank": {
+        "n": 7,
+        "hit@1": 7,
+        "hit@3": 7,
+        "hit@5": 7,
+        "mrr5_sum": 7.0
+      }
+    },
+    "Cotton": {
+      "A_lexical": {
+        "n": 7,
+        "hit@1": 5,
+        "hit@3": 5,
+        "hit@5": 6,
+        "mrr5_sum": 5.25
+      },
+      "B_minilm_norerank": {
+        "n": 7,
+        "hit@1": 7,
+        "hit@3": 7,
+        "hit@5": 7,
+        "mrr5_sum": 7.0
+      },
+      "C_minilm_rerank": {
+        "n": 7,
+        "hit@1": 7,
+        "hit@3": 7,
+        "hit@5": 7,
+        "mrr5_sum": 7.0
+      }
+    },
+    "Gram": {
+      "A_lexical": {
+        "n": 7,
+        "hit@1": 3,
+        "hit@3": 3,
+        "hit@5": 6,
+        "mrr5_sum": 3.7
+      },
+      "B_minilm_norerank": {
+        "n": 7,
+        "hit@1": 6,
+        "hit@3": 6,
+        "hit@5": 7,
+        "mrr5_sum": 6.25
+      },
+      "C_minilm_rerank": {
+        "n": 7,
+        "hit@1": 7,
+        "hit@3": 7,
+        "hit@5": 7,
+        "mrr5_sum": 7.0
+      }
+    },
+    "Groundnut": {
+      "A_lexical": {
+        "n": 7,
+        "hit@1": 3,
+        "hit@3": 4,
+        "hit@5": 5,
+        "mrr5_sum": 3.75
+      },
+      "B_minilm_norerank": {
+        "n": 7,
+        "hit@1": 4,
+        "hit@3": 5,
+        "hit@5": 5,
+        "mrr5_sum": 4.333333333333333
+      },
+      "C_minilm_rerank": {
+        "n": 7,
+        "hit@1": 4,
+        "hit@3": 5,
+        "hit@5": 5,
+        "mrr5_sum": 4.333333333333333
+      }
+    },
+    "Maize": {
+      "A_lexical": {
+        "n": 7,
+        "hit@1": 5,
+        "hit@3": 5,
+        "hit@5": 6,
+        "mrr5_sum": 5.25
+      },
+      "B_minilm_norerank": {
+        "n": 7,
+        "hit@1": 6,
+        "hit@3": 6,
+        "hit@5": 6,
+        "mrr5_sum": 6.0
+      },
+      "C_minilm_rerank": {
+        "n": 7,
+        "hit@1": 7,
+        "hit@3": 7,
+        "hit@5": 7,
+        "mrr5_sum": 7.0
+      }
+    },
+    "Mango": {
+      "A_lexical": {
+        "n": 7,
+        "hit@1": 3,
+        "hit@3": 3,
+        "hit@5": 6,
+        "mrr5_sum": 3.7
+      },
+      "B_minilm_norerank": {
+        "n": 7,
+        "hit@1": 6,
+        "hit@3": 7,
+        "hit@5": 7,
+        "mrr5_sum": 6.5
+      },
+      "C_minilm_rerank": {
+        "n": 7,
+        "hit@1": 7,
+        "hit@3": 7,
+        "hit@5": 7,
+        "mrr5_sum": 7.0
+      }
+    },
+    "Mustard": {
+      "A_lexical": {
+        "n": 7,
+        "hit@1": 4,
+        "hit@3": 5,
+        "hit@5": 6,
+        "mrr5_sum": 4.75
+      },
+      "B_minilm_norerank": {
+        "n": 7,
+        "hit@1": 6,
+        "hit@3": 6,
+        "hit@5": 7,
+        "mrr5_sum": 6.25
+      },
+      "C_minilm_rerank": {
+        "n": 7,
+        "hit@1": 7,
+        "hit@3": 7,
+        "hit@5": 7,
+        "mrr5_sum": 7.0
+      }
+    },
+    "Okra": {
+      "A_lexical": {
+        "n": 7,
+        "hit@1": 4,
+        "hit@3": 5,
+        "hit@5": 6,
+        "mrr5_sum": 4.75
+      },
+      "B_minilm_norerank": {
+        "n": 7,
+        "hit@1": 5,
+        "hit@3": 7,
+        "hit@5": 7,
+        "mrr5_sum": 6.0
+      },
+      "C_minilm_rerank": {
+        "n": 7,
+        "hit@1": 7,
+        "hit@3": 7,
+        "hit@5": 7,
+        "mrr5_sum": 7.0
+      }
+    },
+    "Onion": {
+      "A_lexical": {
+        "n": 7,
+        "hit@1": 5,
+        "hit@3": 5,
+        "hit@5": 6,
+        "mrr5_sum": 5.25
+      },
+      "B_minilm_norerank": {
+        "n": 7,
+        "hit@1": 5,
+        "hit@3": 7,
+        "hit@5": 7,
+        "mrr5_sum": 5.833333333333333
+      },
+      "C_minilm_rerank": {
+        "n": 7,
+        "hit@1": 7,
+        "hit@3": 7,
+        "hit@5": 7,
+        "mrr5_sum": 7.0
+      }
+    },
+    "Paddy": {
+      "A_lexical": {
+        "n": 7,
+        "hit@1": 5,
+        "hit@3": 5,
+        "hit@5": 6,
+        "mrr5_sum": 5.25
+      },
+      "B_minilm_norerank": {
+        "n": 7,
+        "hit@1": 5,
+        "hit@3": 6,
+        "hit@5": 7,
+        "mrr5_sum": 5.75
+      },
+      "C_minilm_rerank": {
+        "n": 7,
+        "hit@1": 7,
+        "hit@3": 7,
+        "hit@5": 7,
+        "mrr5_sum": 7.0
+      }
+    },
+    "Pea": {
+      "A_lexical": {
+        "n": 7,
+        "hit@1": 3,
+        "hit@3": 3,
+        "hit@5": 6,
+        "mrr5_sum": 3.7
+      },
+      "B_minilm_norerank": {
+        "n": 7,
+        "hit@1": 4,
+        "hit@3": 6,
+        "hit@5": 6,
+        "mrr5_sum": 4.833333333333333
+      },
+      "C_minilm_rerank": {
+        "n": 7,
+        "hit@1": 7,
+        "hit@3": 7,
+        "hit@5": 7,
+        "mrr5_sum": 7.0
+      }
+    },
+    "Potato": {
+      "A_lexical": {
+        "n": 7,
+        "hit@1": 5,
+        "hit@3": 5,
+        "hit@5": 6,
+        "mrr5_sum": 5.25
+      },
+      "B_minilm_norerank": {
+        "n": 7,
+        "hit@1": 6,
+        "hit@3": 7,
+        "hit@5": 7,
+        "mrr5_sum": 6.333333333333333
+      },
+      "C_minilm_rerank": {
+        "n": 7,
+        "hit@1": 7,
+        "hit@3": 7,
+        "hit@5": 7,
+        "mrr5_sum": 7.0
+      }
+    },
+    "Soybean": {
+      "A_lexical": {
+        "n": 7,
+        "hit@1": 5,
+        "hit@3": 5,
+        "hit@5": 6,
+        "mrr5_sum": 5.25
+      },
+      "B_minilm_norerank": {
+        "n": 7,
+        "hit@1": 3,
+        "hit@3": 4,
+        "hit@5": 5,
+        "mrr5_sum": 3.7
+      },
+      "C_minilm_rerank": {
+        "n": 7,
+        "hit@1": 3,
+        "hit@3": 4,
+        "hit@5": 5,
+        "mrr5_sum": 3.7
+      }
+    },
+    "Sugarcane": {
+      "A_lexical": {
+        "n": 7,
+        "hit@1": 5,
+        "hit@3": 5,
+        "hit@5": 6,
+        "mrr5_sum": 5.25
+      },
+      "B_minilm_norerank": {
+        "n": 7,
+        "hit@1": 7,
+        "hit@3": 7,
+        "hit@5": 7,
+        "mrr5_sum": 7.0
+      },
+      "C_minilm_rerank": {
+        "n": 7,
+        "hit@1": 7,
+        "hit@3": 7,
+        "hit@5": 7,
+        "mrr5_sum": 7.0
+      }
+    },
+    "Tomato": {
+      "A_lexical": {
+        "n": 7,
+        "hit@1": 5,
+        "hit@3": 5,
+        "hit@5": 6,
+        "mrr5_sum": 5.25
+      },
+      "B_minilm_norerank": {
+        "n": 7,
+        "hit@1": 6,
+        "hit@3": 6,
+        "hit@5": 7,
+        "mrr5_sum": 6.2
+      },
+      "C_minilm_rerank": {
+        "n": 7,
+        "hit@1": 7,
+        "hit@3": 7,
+        "hit@5": 7,
+        "mrr5_sum": 7.0
+      }
+    },
+    "Wheat": {
+      "A_lexical": {
+        "n": 7,
+        "hit@1": 5,
+        "hit@3": 5,
+        "hit@5": 6,
+        "mrr5_sum": 5.25
+      },
+      "B_minilm_norerank": {
+        "n": 7,
+        "hit@1": 6,
+        "hit@3": 6,
+        "hit@5": 6,
+        "mrr5_sum": 6.0
+      },
+      "C_minilm_rerank": {
+        "n": 7,
+        "hit@1": 7,
+        "hit@3": 7,
+        "hit@5": 7,
+        "mrr5_sum": 7.0
+      }
+    }
+  },
+  "paired": {
+    "A_lexical__vs__B_minilm_norerank": {
+      "hit@1": {
+        "both_hit": 60,
+        "both_miss": 7,
+        "gained_by_second": 48,
+        "lost_by_second": 25,
+        "unchanged": 67,
+        "net": 23,
+        "first_value": 0.6071428571428571,
+        "second_value": 0.7714285714285715,
+        "abs_diff_pp": 16.428571428571438,
+        "relative_change_pct": 27.05882352941178,
+        "gained_query_ids": [
+          "Q002",
+          "Q003",
+          "Q009",
+          "Q010",
+          "Q016",
+          "Q017",
+          "Q023",
+          "Q024",
+          "Q030",
+          "Q031",
+          "Q037",
+          "Q038",
+          "Q044",
+          "Q045",
+          "Q051",
+          "Q052",
+          "Q058",
+          "Q059",
+          "Q065",
+          "Q066",
+          "Q070",
+          "Q072",
+          "Q073",
+          "Q077",
+          "Q079",
+          "Q080",
+          "Q086",
+          "Q087",
+          "Q093",
+          "Q094",
+          "Q097",
+          "Q098",
+          "Q100",
+          "Q101",
+          "Q107",
+          "Q108",
+          "Q114",
+          "Q115",
+          "Q118",
+          "Q119",
+          "Q121",
+          "Q122",
+          "Q128",
+          "Q129",
+          "Q132",
+          "Q135",
+          "Q136",
+          "Q140"
+        ],
+        "lost_query_ids": [
+          "Q005",
+          "Q011",
+          "Q012",
+          "Q014",
+          "Q018",
+          "Q019",
+          "Q020",
+          "Q032",
+          "Q034",
+          "Q039",
+          "Q040",
+          "Q042",
+          "Q054",
+          "Q061",
+          "Q068",
+          "Q074",
+          "Q082",
+          "Q088",
+          "Q091",
+          "Q103",
+          "Q110",
+          "Q111",
+          "Q117",
+          "Q124",
+          "Q131"
+        ],
+        "exact_mcnemar_two_sided_p_SUPPLEMENTARY": 0.009542211425865475
+      },
+      "hit@3": {
+        "both_hit": 75,
+        "both_miss": 1,
+        "gained_by_second": 47,
+        "lost_by_second": 17,
+        "unchanged": 76,
+        "net": 30,
+        "first_value": 0.6571428571428571,
+        "second_value": 0.8714285714285714,
+        "abs_diff_pp": 21.42857142857143,
+        "relative_change_pct": 32.608695652173914,
+        "gained_query_ids": [
+          "Q002",
+          "Q003",
+          "Q009",
+          "Q010",
+          "Q016",
+          "Q017",
+          "Q023",
+          "Q024",
+          "Q030",
+          "Q031",
+          "Q037",
+          "Q038",
+          "Q044",
+          "Q045",
+          "Q051",
+          "Q052",
+          "Q058",
+          "Q059",
+          "Q065",
+          "Q066",
+          "Q072",
+          "Q073",
+          "Q077",
+          "Q079",
+          "Q080",
+          "Q086",
+          "Q087",
+          "Q093",
+          "Q094",
+          "Q097",
+          "Q098",
+          "Q100",
+          "Q101",
+          "Q107",
+          "Q108",
+          "Q114",
+          "Q115",
+          "Q118",
+          "Q119",
+          "Q121",
+          "Q122",
+          "Q128",
+          "Q129",
+          "Q132",
+          "Q135",
+          "Q136",
+          "Q139"
+        ],
+        "lost_query_ids": [
+          "Q005",
+          "Q011",
+          "Q012",
+          "Q014",
+          "Q018",
+          "Q019",
+          "Q032",
+          "Q054",
+          "Q061",
+          "Q074",
+          "Q075",
+          "Q082",
+          "Q091",
+          "Q095",
+          "Q103",
+          "Q110",
+          "Q131"
+        ],
+        "exact_mcnemar_two_sided_p_SUPPLEMENTARY": 0.0002268823828832806
+      },
+      "hit@5": {
+        "both_hit": 106,
+        "both_miss": 1,
+        "gained_by_second": 21,
+        "lost_by_second": 12,
+        "unchanged": 107,
+        "net": 9,
+        "first_value": 0.8428571428571429,
+        "second_value": 0.9071428571428571,
+        "abs_diff_pp": 6.428571428571428,
+        "relative_change_pct": 7.627118644067796,
+        "gained_query_ids": [
+          "Q003",
+          "Q010",
+          "Q017",
+          "Q024",
+          "Q031",
+          "Q038",
+          "Q045",
+          "Q052",
+          "Q059",
+          "Q066",
+          "Q073",
+          "Q080",
+          "Q087",
+          "Q094",
+          "Q101",
+          "Q108",
+          "Q115",
+          "Q122",
+          "Q129",
+          "Q132",
+          "Q136"
+        ],
+        "lost_query_ids": [
+          "Q005",
+          "Q012",
+          "Q014",
+          "Q019",
+          "Q032",
+          "Q054",
+          "Q074",
+          "Q075",
+          "Q091",
+          "Q095",
+          "Q103",
+          "Q131"
+        ],
+        "exact_mcnemar_two_sided_p_SUPPLEMENTARY": 0.16275565745308995
+      },
+      "rr@5": {
+        "mean_first": 0.6763095238095238,
+        "mean_second": 0.8213095238095238,
+        "abs_diff": 0.145,
+        "queries_rr_improved": 49,
+        "queries_rr_worsened": 29,
+        "queries_rr_equal": 62
+      }
+    },
+    "A_lexical__vs__C_minilm_rerank": {
+      "hit@1": {
+        "both_hit": 75,
+        "both_miss": 6,
+        "gained_by_second": 49,
+        "lost_by_second": 10,
+        "unchanged": 81,
+        "net": 39,
+        "first_value": 0.6071428571428571,
+        "second_value": 0.8857142857142857,
+        "abs_diff_pp": 27.857142857142858,
+        "relative_change_pct": 45.88235294117647,
+        "gained_query_ids": [
+          "Q002",
+          "Q003",
+          "Q009",
+          "Q010",
+          "Q016",
+          "Q017",
+          "Q023",
+          "Q024",
+          "Q030",
+          "Q031",
+          "Q037",
+          "Q038",
+          "Q044",
+          "Q045",
+          "Q051",
+          "Q052",
+          "Q058",
+          "Q059",
+          "Q065",
+          "Q066",
+          "Q070",
+          "Q072",
+          "Q073",
+          "Q077",
+          "Q079",
+          "Q080",
+          "Q086",
+          "Q087",
+          "Q093",
+          "Q094",
+          "Q097",
+          "Q098",
+          "Q100",
+          "Q101",
+          "Q107",
+          "Q108",
+          "Q114",
+          "Q115",
+          "Q118",
+          "Q119",
+          "Q121",
+          "Q122",
+          "Q128",
+          "Q129",
+          "Q132",
+          "Q135",
+          "Q136",
+          "Q139",
+          "Q140"
+        ],
+        "lost_query_ids": [
+          "Q011",
+          "Q012",
+          "Q014",
+          "Q032",
+          "Q034",
+          "Q054",
+          "Q074",
+          "Q091",
+          "Q111",
+          "Q131"
+        ],
+        "exact_mcnemar_two_sided_p_SUPPLEMENTARY": 2.706279703008907e-07
+      },
+      "hit@3": {
+        "both_hit": 82,
+        "both_miss": 1,
+        "gained_by_second": 47,
+        "lost_by_second": 10,
+        "unchanged": 83,
+        "net": 37,
+        "first_value": 0.6571428571428571,
+        "second_value": 0.9214285714285714,
+        "abs_diff_pp": 26.428571428571423,
+        "relative_change_pct": 40.217391304347814,
+        "gained_query_ids": [
+          "Q002",
+          "Q003",
+          "Q009",
+          "Q010",
+          "Q016",
+          "Q017",
+          "Q023",
+          "Q024",
+          "Q030",
+          "Q031",
+          "Q037",
+          "Q038",
+          "Q044",
+          "Q045",
+          "Q051",
+          "Q052",
+          "Q058",
+          "Q059",
+          "Q065",
+          "Q066",
+          "Q072",
+          "Q073",
+          "Q077",
+          "Q079",
+          "Q080",
+          "Q086",
+          "Q087",
+          "Q093",
+          "Q094",
+          "Q097",
+          "Q098",
+          "Q100",
+          "Q101",
+          "Q107",
+          "Q108",
+          "Q114",
+          "Q115",
+          "Q118",
+          "Q119",
+          "Q121",
+          "Q122",
+          "Q128",
+          "Q129",
+          "Q132",
+          "Q135",
+          "Q136",
+          "Q139"
+        ],
+        "lost_query_ids": [
+          "Q011",
+          "Q012",
+          "Q014",
+          "Q032",
+          "Q054",
+          "Q074",
+          "Q075",
+          "Q091",
+          "Q095",
+          "Q131"
+        ],
+        "exact_mcnemar_two_sided_p_SUPPLEMENTARY": 7.513043097095995e-07
+      },
+      "hit@5": {
+        "both_hit": 109,
+        "both_miss": 1,
+        "gained_by_second": 21,
+        "lost_by_second": 9,
+        "unchanged": 110,
+        "net": 12,
+        "first_value": 0.8428571428571429,
+        "second_value": 0.9285714285714286,
+        "abs_diff_pp": 8.571428571428575,
+        "relative_change_pct": 10.169491525423732,
+        "gained_query_ids": [
+          "Q003",
+          "Q010",
+          "Q017",
+          "Q024",
+          "Q031",
+          "Q038",
+          "Q045",
+          "Q052",
+          "Q059",
+          "Q066",
+          "Q073",
+          "Q080",
+          "Q087",
+          "Q094",
+          "Q101",
+          "Q108",
+          "Q115",
+          "Q122",
+          "Q129",
+          "Q132",
+          "Q136"
+        ],
+        "lost_query_ids": [
+          "Q012",
+          "Q014",
+          "Q032",
+          "Q054",
+          "Q074",
+          "Q075",
+          "Q091",
+          "Q095",
+          "Q131"
+        ],
+        "exact_mcnemar_two_sided_p_SUPPLEMENTARY": 0.04277394525706768
+      },
+      "rr@5": {
+        "mean_first": 0.6763095238095238,
+        "mean_second": 0.9002380952380952,
+        "abs_diff": 0.2239285714285714,
+        "queries_rr_improved": 49,
+        "queries_rr_worsened": 14,
+        "queries_rr_equal": 77
+      }
+    },
+    "B_minilm_norerank__vs__C_minilm_rerank": {
+      "hit@1": {
+        "both_hit": 108,
+        "both_miss": 16,
+        "gained_by_second": 16,
+        "lost_by_second": 0,
+        "unchanged": 124,
+        "net": 16,
+        "first_value": 0.7714285714285715,
+        "second_value": 0.8857142857142857,
+        "abs_diff_pp": 11.428571428571422,
+        "relative_change_pct": 14.814814814814806,
+        "gained_query_ids": [
+          "Q005",
+          "Q018",
+          "Q019",
+          "Q020",
+          "Q039",
+          "Q040",
+          "Q042",
+          "Q061",
+          "Q068",
+          "Q082",
+          "Q088",
+          "Q103",
+          "Q110",
+          "Q117",
+          "Q124",
+          "Q139"
+        ],
+        "lost_query_ids": [],
+        "exact_mcnemar_two_sided_p_SUPPLEMENTARY": 3.0517578125e-05
+      },
+      "hit@3": {
+        "both_hit": 122,
+        "both_miss": 11,
+        "gained_by_second": 7,
+        "lost_by_second": 0,
+        "unchanged": 133,
+        "net": 7,
+        "first_value": 0.8714285714285714,
+        "second_value": 0.9214285714285714,
+        "abs_diff_pp": 4.999999999999993,
+        "relative_change_pct": 5.7377049180327795,
+        "gained_query_ids": [
+          "Q005",
+          "Q018",
+          "Q019",
+          "Q061",
+          "Q082",
+          "Q103",
+          "Q110"
+        ],
+        "lost_query_ids": [],
+        "exact_mcnemar_two_sided_p_SUPPLEMENTARY": 0.015625
+      },
+      "hit@5": {
+        "both_hit": 127,
+        "both_miss": 10,
+        "gained_by_second": 3,
+        "lost_by_second": 0,
+        "unchanged": 137,
+        "net": 3,
+        "first_value": 0.9071428571428571,
+        "second_value": 0.9285714285714286,
+        "abs_diff_pp": 2.1428571428571463,
+        "relative_change_pct": 2.3622047244094526,
+        "gained_query_ids": [
+          "Q005",
+          "Q019",
+          "Q103"
+        ],
+        "lost_query_ids": [],
+        "exact_mcnemar_two_sided_p_SUPPLEMENTARY": 0.25
+      },
+      "rr@5": {
+        "mean_first": 0.8213095238095238,
+        "mean_second": 0.9002380952380952,
+        "abs_diff": 0.0789285714285714,
+        "queries_rr_improved": 16,
+        "queries_rr_worsened": 0,
+        "queries_rr_equal": 124
+      }
+    }
+  },
+  "paired_note": "'first' = left config, 'second' = right config. gained_by_second = first missed, second hit. McNemar p is SUPPLEMENTARY and DESCRIPTIVE ONLY: queries are 7 templates x 20 crops (not independent random draws) and the rerank rules may have been developed with these queries in view; no significance claim is made.",
+  "historical_protocol_recomputed": {
+    "A_lexical": {
+      "queries_judged": 140,
+      "recall@1": 0.6071,
+      "recall@3": 0.6571,
+      "recall@5": 0.8429,
+      "hit_numerators": {
+        "1": 85,
+        "3": 92,
+        "5": 118
+      },
+      "mrr@5": 0.6763,
+      "coverage": 1.0
+    },
+    "B_minilm_norerank": {
+      "queries_judged": 139,
+      "recall@1": 0.777,
+      "recall@3": 0.8777,
+      "recall@5": 0.9137,
+      "hit_numerators": {
+        "1": 108,
+        "3": 122,
+        "5": 127
+      },
+      "mrr@5": 0.8272,
+      "coverage": 0.9929
+    },
+    "C_minilm_rerank": {
+      "queries_judged": 140,
+      "recall@1": 0.8857,
+      "recall@3": 0.9214,
+      "recall@5": 0.9286,
+      "hit_numerators": {
+        "1": 124,
+        "3": 129,
+        "5": 130
+      },
+      "mrr@5": 0.9002,
+      "coverage": 1.0
+    }
+  },
+  "historical_protocol_note": "Original score(): a query is 'judged' only if >=1 relevant record occurs in that METHOD's own top-50 ranking, so eligibility is retrieval-dependent. Recomputed here from the saved top-50 lists. Metric label 'recall@k' is the historical name for query-level Hit@k.",
+  "ties": {
+    "A_lexical": {
+      "rank1_boundary_ties": 72,
+      "rank5_boundary_ties": 135
+    },
+    "B_minilm_norerank": {
+      "rank1_boundary_ties": 0,
+      "rank5_boundary_ties": 0
+    },
+    "C_minilm_rerank": {
+      "rank1_boundary_ties": 0,
+      "rank5_boundary_ties": 0
+    }
+  },
+  "run_metadata": {
+    "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "kb_records": 900,
+    "queries": 140,
+    "embedding_dim": 384,
+    "candidate_pool": "all 900 records (full ranking; no pre-filter)",
+    "similarity": "cosine = dot product of L2-normalised MiniLM vectors (stored KB embeddings . query embedding)",
+    "query_preprocessing": "ml/query_normalization.py::normalize_query (alias expansion) then MiniLM encode normalize_embeddings=True, single batch of 140",
+    "rerank": "ml/evaluate_semantic_retrieval.py::rerank_bonus (additive constants), identical to semantic_retrieve_knowledge.py::rerank_bonus",
+    "tie_breaking": "A: stable by KB row index (original sort key (-overlap, i)); B and C: numpy default argsort(-scores) exactly as original",
+    "C_equals_sims_plus_bonus_ranking": true,
+    "embedding_artifact_check": {
+      "reencoded_rows": 900,
+      "min_row_cosine_vs_stored": 0.9999998211860657,
+      "mean_row_cosine_vs_stored": 1.0,
+      "max_abs_elementwise_diff": 1.5273690223693848e-07,
+      "rows_with_cosine_below_0.999": 0,
+      "kb_records_json_order_matches_csv": true
+    },
+    "single_vs_batch_query_encoding": {
+      "max_abs_diff_batch_vs_single_query_embedding": 1.4901161193847656e-07,
+      "min_cosine_batch_vs_single": 0.9999998211860657
+    },
+    "random_seed": "none required (deterministic inference); torch.manual_seed(0) set anyway",
+    "torch_threads": 6,
+    "versions": {
+      "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+      "numpy": "2.5.5",
+      "torch": "2.15.0+cpu",
+      "sentence_transformers": "6.3.0",
+      "transformers": "5.26.0",
+      "pandas": "3.1.2"
+    },
+    "device": "cpu",
+    "hf_hub_offline": "1",
+    "judgments_csv_sha256_verified": "7cd0ba0478c9728f8587bb469b514cb1f33088189b81a72b2e6f293829b9bd89",
+    "inputs_sha256": {
+      "kb_csv": "e62c7c43ffb2c3b72b9b8fbca7e387b17964ee7736449c7d6cd575572a2e62ad",
+      "queries_csv": "68d2275cf1c1d18712fb2244813f93331d181d57ec69049b0c83781968a6fe8e",
+      "kb_embeddings_npy": "afbaa258fd91f69c367f1457877d34b08d951e8eb114ca3cba1770ae7d0daa76",
+      "kb_embedding_meta_json": "429e55b2160e58b434fb84d53d59c2aa96bf4b3a0b380f338ef67c44ff58c408"
+    },
+    "failures": []
+  }
+}

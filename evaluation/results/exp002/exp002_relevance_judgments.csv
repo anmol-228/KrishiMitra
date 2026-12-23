@@ -1,0 +1,141 @@
+query_id,query_row,query,language,expected_crop,expected_topic,n_relevant_in_corpus,answerable,relevant_kb_rows(0-based CSV row index; ';'-separated)
+Q001,0,Why are tomato leaves yellow?,en,Tomato,yellow leaves,1,1,18
+Q002,1,How should I manage pests in paddy?,en,Paddy,sap sucking pest,4,1,48;49;50;86
+Q003,2,What should I do before storing wheat?,en,Wheat,dry storage check,9,1,99;107;126;127;128;129;130;131;133
+Q004,3,aloo ke patte peele kyu hain?,hinglish,Potato,yellow leaves,1,1,153
+Q005,4,makka mein keede dikh rahe hain kya karun?,hinglish,Maize,leaf feeding insect,5,1,180;183;199;213;215
+Q006,5,कपास को storage से पहले क्या करना चाहिए?,hi,Cotton,dry storage check,9,1,234;242;261;262;263;264;265;266;268
+Q007,6,गन्ना के पत्ते पीले हैं क्या करें?,hi,Sugarcane,yellow leaves,1,1,288
+Q008,7,Why are onion leaves yellow?,en,Onion,yellow leaves,1,1,333
+Q009,8,How should I manage pests in chilli?,en,Chilli,sap sucking pest,4,1,363;364;365;401
+Q010,9,What should I do before storing mustard?,en,Mustard,dry storage check,9,1,414;422;441;442;443;444;445;446;448
+Q011,10,soya ke patte peele kyu hain?,hinglish,Soybean,yellow leaves,1,1,468
+Q012,11,mungfali mein keede dikh rahe hain kya karun?,hinglish,Groundnut,leaf feeding insect,5,1,495;498;514;528;530
+Q013,12,बैंगन को storage से पहले क्या करना चाहिए?,hi,Brinjal,dry storage check,9,1,549;557;576;577;578;579;580;581;583
+Q014,13,पत्ता गोभी के पत्ते पीले हैं क्या करें?,hi,Cabbage,yellow leaves,1,1,603
+Q015,14,Why are cauliflower leaves yellow?,en,Cauliflower,yellow leaves,1,1,648
+Q016,15,How should I manage pests in banana?,en,Banana,sap sucking pest,4,1,678;679;680;716
+Q017,16,What should I do before storing mango?,en,Mango,dry storage check,9,1,729;737;756;757;758;759;760;761;763
+Q018,17,chana ke patte peele kyu hain?,hinglish,Gram,yellow leaves,1,1,783
+Q019,18,matar mein keede dikh rahe hain kya karun?,hinglish,Pea,leaf feeding insect,5,1,810;813;829;843;845
+Q020,19,भिंडी को storage से पहले क्या करना चाहिए?,hi,Okra,dry storage check,9,1,864;872;891;892;893;894;895;896;898
+Q021,20,टमाटर के पत्ते पीले हैं क्या करें?,hi,Tomato,yellow leaves,1,1,18
+Q022,21,Why are paddy leaves yellow?,en,Paddy,yellow leaves,1,1,63
+Q023,22,How should I manage pests in wheat?,en,Wheat,sap sucking pest,4,1,93;94;95;131
+Q024,23,What should I do before storing potato?,en,Potato,dry storage check,9,1,144;152;171;172;173;174;175;176;178
+Q025,24,makka ke patte peele kyu hain?,hinglish,Maize,yellow leaves,1,1,198
+Q026,25,kapas mein keede dikh rahe hain kya karun?,hinglish,Cotton,leaf feeding insect,5,1,225;228;244;258;260
+Q027,26,गन्ना को storage से पहले क्या करना चाहिए?,hi,Sugarcane,dry storage check,9,1,279;287;306;307;308;309;310;311;313
+Q028,27,प्याज के पत्ते पीले हैं क्या करें?,hi,Onion,yellow leaves,1,1,333
+Q029,28,Why are chilli leaves yellow?,en,Chilli,yellow leaves,1,1,378
+Q030,29,How should I manage pests in mustard?,en,Mustard,sap sucking pest,4,1,408;409;410;446
+Q031,30,What should I do before storing soybean?,en,Soybean,dry storage check,9,1,459;467;486;487;488;489;490;491;493
+Q032,31,mungfali ke patte peele kyu hain?,hinglish,Groundnut,yellow leaves,1,1,513
+Q033,32,baingan mein keede dikh rahe hain kya karun?,hinglish,Brinjal,leaf feeding insect,5,1,540;543;559;573;575
+Q034,33,पत्ता गोभी को storage से पहले क्या करना चाहिए?,hi,Cabbage,dry storage check,9,1,594;602;621;622;623;624;625;626;628
+Q035,34,फूलगोभी के पत्ते पीले हैं क्या करें?,hi,Cauliflower,yellow leaves,1,1,648
+Q036,35,Why are banana leaves yellow?,en,Banana,yellow leaves,1,1,693
+Q037,36,How should I manage pests in mango?,en,Mango,sap sucking pest,4,1,723;724;725;761
+Q038,37,What should I do before storing gram?,en,Gram,dry storage check,9,1,774;782;801;802;803;804;805;806;808
+Q039,38,matar ke patte peele kyu hain?,hinglish,Pea,yellow leaves,1,1,828
+Q040,39,bhindi mein keede dikh rahe hain kya karun?,hinglish,Okra,leaf feeding insect,5,1,855;858;874;888;890
+Q041,40,टमाटर को storage से पहले क्या करना चाहिए?,hi,Tomato,dry storage check,9,1,9;17;36;37;38;39;40;41;43
+Q042,41,धान के पत्ते पीले हैं क्या करें?,hi,Paddy,yellow leaves,1,1,63
+Q043,42,Why are wheat leaves yellow?,en,Wheat,yellow leaves,1,1,108
+Q044,43,How should I manage pests in potato?,en,Potato,sap sucking pest,4,1,138;139;140;176
+Q045,44,What should I do before storing maize?,en,Maize,dry storage check,9,1,189;197;216;217;218;219;220;221;223
+Q046,45,kapas ke patte peele kyu hain?,hinglish,Cotton,yellow leaves,1,1,243
+Q047,46,ganna mein keede dikh rahe hain kya karun?,hinglish,Sugarcane,leaf feeding insect,5,1,270;273;289;303;305
+Q048,47,प्याज को storage से पहले क्या करना चाहिए?,hi,Onion,dry storage check,9,1,324;332;351;352;353;354;355;356;358
+Q049,48,मिर्च के पत्ते पीले हैं क्या करें?,hi,Chilli,yellow leaves,1,1,378
+Q050,49,Why are mustard leaves yellow?,en,Mustard,yellow leaves,1,1,423
+Q051,50,How should I manage pests in soybean?,en,Soybean,sap sucking pest,4,1,453;454;455;491
+Q052,51,What should I do before storing groundnut?,en,Groundnut,dry storage check,9,1,504;512;531;532;533;534;535;536;538
+Q053,52,baingan ke patte peele kyu hain?,hinglish,Brinjal,yellow leaves,1,1,558
+Q054,53,patta gobhi mein keede dikh rahe hain kya karun?,hinglish,Cabbage,leaf feeding insect,5,1,585;588;604;618;620
+Q055,54,फूलगोभी को storage से पहले क्या करना चाहिए?,hi,Cauliflower,dry storage check,9,1,639;647;666;667;668;669;670;671;673
+Q056,55,केला के पत्ते पीले हैं क्या करें?,hi,Banana,yellow leaves,1,1,693
+Q057,56,Why are mango leaves yellow?,en,Mango,yellow leaves,1,1,738
+Q058,57,How should I manage pests in gram?,en,Gram,sap sucking pest,4,1,768;769;770;806
+Q059,58,What should I do before storing pea?,en,Pea,dry storage check,9,1,819;827;846;847;848;849;850;851;853
+Q060,59,bhindi ke patte peele kyu hain?,hinglish,Okra,yellow leaves,1,1,873
+Q061,60,tomato mein keede dikh rahe hain kya karun?,hinglish,Tomato,leaf feeding insect,5,1,0;3;19;33;35
+Q062,61,धान को storage से पहले क्या करना चाहिए?,hi,Paddy,dry storage check,9,1,54;62;81;82;83;84;85;86;88
+Q063,62,गेहूं के पत्ते पीले हैं क्या करें?,hi,Wheat,yellow leaves,1,1,108
+Q064,63,Why are potato leaves yellow?,en,Potato,yellow leaves,1,1,153
+Q065,64,How should I manage pests in maize?,en,Maize,sap sucking pest,4,1,183;184;185;221
+Q066,65,What should I do before storing cotton?,en,Cotton,dry storage check,9,1,234;242;261;262;263;264;265;266;268
+Q067,66,ganna ke patte peele kyu hain?,hinglish,Sugarcane,yellow leaves,1,1,288
+Q068,67,pyaz mein keede dikh rahe hain kya karun?,hinglish,Onion,leaf feeding insect,5,1,315;318;334;348;350
+Q069,68,मिर्च को storage से पहले क्या करना चाहिए?,hi,Chilli,dry storage check,9,1,369;377;396;397;398;399;400;401;403
+Q070,69,सरसों के पत्ते पीले हैं क्या करें?,hi,Mustard,yellow leaves,1,1,423
+Q071,70,Why are soybean leaves yellow?,en,Soybean,yellow leaves,1,1,468
+Q072,71,How should I manage pests in groundnut?,en,Groundnut,sap sucking pest,4,1,498;499;500;536
+Q073,72,What should I do before storing brinjal?,en,Brinjal,dry storage check,9,1,549;557;576;577;578;579;580;581;583
+Q074,73,patta gobhi ke patte peele kyu hain?,hinglish,Cabbage,yellow leaves,1,1,603
+Q075,74,gobhi mein keede dikh rahe hain kya karun?,hinglish,Cauliflower,leaf feeding insect,5,1,630;633;649;663;665
+Q076,75,केला को storage से पहले क्या करना चाहिए?,hi,Banana,dry storage check,9,1,684;692;711;712;713;714;715;716;718
+Q077,76,आम के पत्ते पीले हैं क्या करें?,hi,Mango,yellow leaves,1,1,738
+Q078,77,Why are gram leaves yellow?,en,Gram,yellow leaves,1,1,783
+Q079,78,How should I manage pests in pea?,en,Pea,sap sucking pest,4,1,813;814;815;851
+Q080,79,What should I do before storing okra?,en,Okra,dry storage check,9,1,864;872;891;892;893;894;895;896;898
+Q081,80,tomato ke patte peele kyu hain?,hinglish,Tomato,yellow leaves,1,1,18
+Q082,81,paddy mein keede dikh rahe hain kya karun?,hinglish,Paddy,leaf feeding insect,5,1,45;48;64;78;80
+Q083,82,गेहूं को storage से पहले क्या करना चाहिए?,hi,Wheat,dry storage check,9,1,99;107;126;127;128;129;130;131;133
+Q084,83,आलू के पत्ते पीले हैं क्या करें?,hi,Potato,yellow leaves,1,1,153
+Q085,84,Why are maize leaves yellow?,en,Maize,yellow leaves,1,1,198
+Q086,85,How should I manage pests in cotton?,en,Cotton,sap sucking pest,4,1,228;229;230;266
+Q087,86,What should I do before storing sugarcane?,en,Sugarcane,dry storage check,9,1,279;287;306;307;308;309;310;311;313
+Q088,87,pyaz ke patte peele kyu hain?,hinglish,Onion,yellow leaves,1,1,333
+Q089,88,mirch mein keede dikh rahe hain kya karun?,hinglish,Chilli,leaf feeding insect,5,1,360;363;379;393;395
+Q090,89,सरसों को storage से पहले क्या करना चाहिए?,hi,Mustard,dry storage check,9,1,414;422;441;442;443;444;445;446;448
+Q091,90,सोयाबीन के पत्ते पीले हैं क्या करें?,hi,Soybean,yellow leaves,1,1,468
+Q092,91,Why are groundnut leaves yellow?,en,Groundnut,yellow leaves,1,1,513
+Q093,92,How should I manage pests in brinjal?,en,Brinjal,sap sucking pest,4,1,543;544;545;581
+Q094,93,What should I do before storing cabbage?,en,Cabbage,dry storage check,9,1,594;602;621;622;623;624;625;626;628
+Q095,94,gobhi ke patte peele kyu hain?,hinglish,Cauliflower,yellow leaves,1,1,648
+Q096,95,kela mein keede dikh rahe hain kya karun?,hinglish,Banana,leaf feeding insect,5,1,675;678;694;708;710
+Q097,96,आम को storage से पहले क्या करना चाहिए?,hi,Mango,dry storage check,9,1,729;737;756;757;758;759;760;761;763
+Q098,97,चना के पत्ते पीले हैं क्या करें?,hi,Gram,yellow leaves,1,1,783
+Q099,98,Why are pea leaves yellow?,en,Pea,yellow leaves,1,1,828
+Q100,99,How should I manage pests in okra?,en,Okra,sap sucking pest,4,1,858;859;860;896
+Q101,100,What should I do before storing tomato?,en,Tomato,dry storage check,9,1,9;17;36;37;38;39;40;41;43
+Q102,101,paddy ke patte peele kyu hain?,hinglish,Paddy,yellow leaves,1,1,63
+Q103,102,gehun mein keede dikh rahe hain kya karun?,hinglish,Wheat,leaf feeding insect,5,1,90;93;109;123;125
+Q104,103,आलू को storage से पहले क्या करना चाहिए?,hi,Potato,dry storage check,9,1,144;152;171;172;173;174;175;176;178
+Q105,104,मक्का के पत्ते पीले हैं क्या करें?,hi,Maize,yellow leaves,1,1,198
+Q106,105,Why are cotton leaves yellow?,en,Cotton,yellow leaves,1,1,243
+Q107,106,How should I manage pests in sugarcane?,en,Sugarcane,sap sucking pest,4,1,273;274;275;311
+Q108,107,What should I do before storing onion?,en,Onion,dry storage check,9,1,324;332;351;352;353;354;355;356;358
+Q109,108,mirch ke patte peele kyu hain?,hinglish,Chilli,yellow leaves,1,1,378
+Q110,109,sarson mein keede dikh rahe hain kya karun?,hinglish,Mustard,leaf feeding insect,5,1,405;408;424;438;440
+Q111,110,सोयाबीन को storage से पहले क्या करना चाहिए?,hi,Soybean,dry storage check,9,1,459;467;486;487;488;489;490;491;493
+Q112,111,मूंगफली के पत्ते पीले हैं क्या करें?,hi,Groundnut,yellow leaves,1,1,513
+Q113,112,Why are brinjal leaves yellow?,en,Brinjal,yellow leaves,1,1,558
+Q114,113,How should I manage pests in cabbage?,en,Cabbage,sap sucking pest,4,1,588;589;590;626
+Q115,114,What should I do before storing cauliflower?,en,Cauliflower,dry storage check,9,1,639;647;666;667;668;669;670;671;673
+Q116,115,kela ke patte peele kyu hain?,hinglish,Banana,yellow leaves,1,1,693
+Q117,116,aam mein keede dikh rahe hain kya karun?,hinglish,Mango,leaf feeding insect,5,1,720;723;739;753;755
+Q118,117,चना को storage से पहले क्या करना चाहिए?,hi,Gram,dry storage check,9,1,774;782;801;802;803;804;805;806;808
+Q119,118,मटर के पत्ते पीले हैं क्या करें?,hi,Pea,yellow leaves,1,1,828
+Q120,119,Why are okra leaves yellow?,en,Okra,yellow leaves,1,1,873
+Q121,120,How should I manage pests in tomato?,en,Tomato,sap sucking pest,4,1,3;4;5;41
+Q122,121,What should I do before storing paddy?,en,Paddy,dry storage check,9,1,54;62;81;82;83;84;85;86;88
+Q123,122,gehun ke patte peele kyu hain?,hinglish,Wheat,yellow leaves,1,1,108
+Q124,123,aloo mein keede dikh rahe hain kya karun?,hinglish,Potato,leaf feeding insect,5,1,135;138;154;168;170
+Q125,124,मक्का को storage से पहले क्या करना चाहिए?,hi,Maize,dry storage check,9,1,189;197;216;217;218;219;220;221;223
+Q126,125,कपास के पत्ते पीले हैं क्या करें?,hi,Cotton,yellow leaves,1,1,243
+Q127,126,Why are sugarcane leaves yellow?,en,Sugarcane,yellow leaves,1,1,288
+Q128,127,How should I manage pests in onion?,en,Onion,sap sucking pest,4,1,318;319;320;356
+Q129,128,What should I do before storing chilli?,en,Chilli,dry storage check,9,1,369;377;396;397;398;399;400;401;403
+Q130,129,sarson ke patte peele kyu hain?,hinglish,Mustard,yellow leaves,1,1,423
+Q131,130,soya mein keede dikh rahe hain kya karun?,hinglish,Soybean,leaf feeding insect,5,1,450;453;469;483;485
+Q132,131,मूंगफली को storage से पहले क्या करना चाहिए?,hi,Groundnut,dry storage check,9,1,504;512;531;532;533;534;535;536;538
+Q133,132,बैंगन के पत्ते पीले हैं क्या करें?,hi,Brinjal,yellow leaves,1,1,558
+Q134,133,Why are cabbage leaves yellow?,en,Cabbage,yellow leaves,1,1,603
+Q135,134,How should I manage pests in cauliflower?,en,Cauliflower,sap sucking pest,4,1,633;634;635;671
+Q136,135,What should I do before storing banana?,en,Banana,dry storage check,9,1,684;692;711;712;713;714;715;716;718
+Q137,136,aam ke patte peele kyu hain?,hinglish,Mango,yellow leaves,1,1,738
+Q138,137,chana mein keede dikh rahe hain kya karun?,hinglish,Gram,leaf feeding insect,5,1,765;768;784;798;800
+Q139,138,मटर को storage से पहले क्या करना चाहिए?,hi,Pea,dry storage check,9,1,819;827;846;847;848;849;850;851;853
+Q140,139,भिंडी के पत्ते पीले हैं क्या करें?,hi,Okra,yellow leaves,1,1,873

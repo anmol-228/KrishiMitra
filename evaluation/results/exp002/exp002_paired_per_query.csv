@@ -1,0 +1,141 @@
+query_id,language,expected_crop,expected_topic,A_hit1,B_hit1,C_hit1,A_hit3,B_hit3,C_hit3,A_hit5,B_hit5,C_hit5,A_rr5,B_rr5,C_rr5,A_first_rank,B_first_rank,C_first_rank,B_to_C_hit1,A_to_C_hit1,A_to_B_hit1
+Q001,en,Tomato,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q002,en,Paddy,sap sucking pest,0,1,1,0,1,1,1,1,1,0.250000,1.000000,1.000000,4,1,1,both_hit,gained,gained
+Q003,en,Wheat,dry storage check,0,1,1,0,1,1,0,1,1,0.000000,1.000000,1.000000,10,1,1,both_hit,gained,gained
+Q004,hinglish,Potato,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q005,hinglish,Maize,leaf feeding insect,1,0,1,1,0,1,1,0,1,1.000000,0.000000,1.000000,1,7,1,gained,both_hit,lost
+Q006,hi,Cotton,dry storage check,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q007,hi,Sugarcane,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q008,en,Onion,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q009,en,Chilli,sap sucking pest,0,1,1,0,1,1,1,1,1,0.250000,1.000000,1.000000,4,1,1,both_hit,gained,gained
+Q010,en,Mustard,dry storage check,0,1,1,0,1,1,0,1,1,0.000000,1.000000,1.000000,10,1,1,both_hit,gained,gained
+Q011,hinglish,Soybean,yellow leaves,1,0,0,1,0,0,1,1,1,1.000000,0.200000,0.200000,1,5,5,both_miss,lost,lost
+Q012,hinglish,Groundnut,leaf feeding insect,1,0,0,1,0,0,1,0,0,1.000000,0.000000,0.000000,1,40,27,both_miss,lost,lost
+Q013,hi,Brinjal,dry storage check,0,0,0,0,0,0,0,0,0,0.000000,0.000000,0.000000,46,17,17,both_miss,both_miss,both_miss
+Q014,hi,Cabbage,yellow leaves,1,0,0,1,0,0,1,0,0,1.000000,0.000000,0.000000,1,15,15,both_miss,lost,lost
+Q015,en,Cauliflower,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q016,en,Banana,sap sucking pest,0,1,1,0,1,1,1,1,1,0.250000,1.000000,1.000000,4,1,1,both_hit,gained,gained
+Q017,en,Mango,dry storage check,0,1,1,0,1,1,0,1,1,0.000000,1.000000,1.000000,10,1,1,both_hit,gained,gained
+Q018,hinglish,Gram,yellow leaves,1,0,1,1,0,1,1,1,1,1.000000,0.250000,1.000000,1,4,1,gained,both_hit,lost
+Q019,hinglish,Pea,leaf feeding insect,1,0,1,1,0,1,1,0,1,1.000000,0.000000,1.000000,1,6,1,gained,both_hit,lost
+Q020,hi,Okra,dry storage check,1,0,1,1,1,1,1,1,1,1.000000,0.500000,1.000000,1,2,1,gained,both_hit,lost
+Q021,hi,Tomato,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q022,en,Paddy,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q023,en,Wheat,sap sucking pest,0,1,1,0,1,1,1,1,1,0.250000,1.000000,1.000000,4,1,1,both_hit,gained,gained
+Q024,en,Potato,dry storage check,0,1,1,0,1,1,0,1,1,0.000000,1.000000,1.000000,10,1,1,both_hit,gained,gained
+Q025,hinglish,Maize,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q026,hinglish,Cotton,leaf feeding insect,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q027,hi,Sugarcane,dry storage check,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q028,hi,Onion,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q029,en,Chilli,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q030,en,Mustard,sap sucking pest,0,1,1,0,1,1,1,1,1,0.250000,1.000000,1.000000,4,1,1,both_hit,gained,gained
+Q031,en,Soybean,dry storage check,0,1,1,0,1,1,0,1,1,0.000000,1.000000,1.000000,10,1,1,both_hit,gained,gained
+Q032,hinglish,Groundnut,yellow leaves,1,0,0,1,0,0,1,0,0,1.000000,0.000000,0.000000,1,16,14,both_miss,lost,lost
+Q033,hinglish,Brinjal,leaf feeding insect,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q034,hi,Cabbage,dry storage check,1,0,0,1,1,1,1,1,1,1.000000,0.333333,0.333333,1,3,3,both_miss,lost,lost
+Q035,hi,Cauliflower,yellow leaves,0,0,0,1,1,1,1,1,1,0.500000,0.333333,0.333333,2,3,3,both_miss,both_miss,both_miss
+Q036,en,Banana,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q037,en,Mango,sap sucking pest,0,1,1,0,1,1,1,1,1,0.250000,1.000000,1.000000,4,1,1,both_hit,gained,gained
+Q038,en,Gram,dry storage check,0,1,1,0,1,1,0,1,1,0.000000,1.000000,1.000000,10,1,1,both_hit,gained,gained
+Q039,hinglish,Pea,yellow leaves,1,0,1,1,1,1,1,1,1,1.000000,0.500000,1.000000,1,2,1,gained,both_hit,lost
+Q040,hinglish,Okra,leaf feeding insect,1,0,1,1,1,1,1,1,1,1.000000,0.500000,1.000000,1,2,1,gained,both_hit,lost
+Q041,hi,Tomato,dry storage check,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q042,hi,Paddy,yellow leaves,1,0,1,1,1,1,1,1,1,1.000000,0.500000,1.000000,1,2,1,gained,both_hit,lost
+Q043,en,Wheat,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q044,en,Potato,sap sucking pest,0,1,1,0,1,1,1,1,1,0.250000,1.000000,1.000000,4,1,1,both_hit,gained,gained
+Q045,en,Maize,dry storage check,0,1,1,0,1,1,0,1,1,0.000000,1.000000,1.000000,10,1,1,both_hit,gained,gained
+Q046,hinglish,Cotton,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q047,hinglish,Sugarcane,leaf feeding insect,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q048,hi,Onion,dry storage check,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q049,hi,Chilli,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q050,en,Mustard,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q051,en,Soybean,sap sucking pest,0,1,1,0,1,1,1,1,1,0.250000,1.000000,1.000000,4,1,1,both_hit,gained,gained
+Q052,en,Groundnut,dry storage check,0,1,1,0,1,1,0,1,1,0.000000,1.000000,1.000000,10,1,1,both_hit,gained,gained
+Q053,hinglish,Brinjal,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q054,hinglish,Cabbage,leaf feeding insect,1,0,0,1,0,0,1,0,0,1.000000,0.000000,0.000000,1,36,27,both_miss,lost,lost
+Q055,hi,Cauliflower,dry storage check,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q056,hi,Banana,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q057,en,Mango,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q058,en,Gram,sap sucking pest,0,1,1,0,1,1,1,1,1,0.250000,1.000000,1.000000,4,1,1,both_hit,gained,gained
+Q059,en,Pea,dry storage check,0,1,1,0,1,1,0,1,1,0.000000,1.000000,1.000000,10,1,1,both_hit,gained,gained
+Q060,hinglish,Okra,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q061,hinglish,Tomato,leaf feeding insect,1,0,1,1,0,1,1,1,1,1.000000,0.200000,1.000000,1,5,1,gained,both_hit,lost
+Q062,hi,Paddy,dry storage check,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q063,hi,Wheat,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q064,en,Potato,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q065,en,Maize,sap sucking pest,0,1,1,0,1,1,1,1,1,0.250000,1.000000,1.000000,4,1,1,both_hit,gained,gained
+Q066,en,Cotton,dry storage check,0,1,1,0,1,1,0,1,1,0.000000,1.000000,1.000000,10,1,1,both_hit,gained,gained
+Q067,hinglish,Sugarcane,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q068,hinglish,Onion,leaf feeding insect,1,0,1,1,1,1,1,1,1,1.000000,0.333333,1.000000,1,3,1,gained,both_hit,lost
+Q069,hi,Chilli,dry storage check,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q070,hi,Mustard,yellow leaves,0,1,1,1,1,1,1,1,1,0.500000,1.000000,1.000000,2,1,1,both_hit,gained,gained
+Q071,en,Soybean,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q072,en,Groundnut,sap sucking pest,0,1,1,0,1,1,1,1,1,0.250000,1.000000,1.000000,4,1,1,both_hit,gained,gained
+Q073,en,Brinjal,dry storage check,0,1,1,0,1,1,0,1,1,0.000000,1.000000,1.000000,10,1,1,both_hit,gained,gained
+Q074,hinglish,Cabbage,yellow leaves,1,0,0,1,0,0,1,0,0,1.000000,0.000000,0.000000,1,24,16,both_miss,lost,lost
+Q075,hinglish,Cauliflower,leaf feeding insect,0,0,0,1,0,0,1,0,0,0.500000,0.000000,0.000000,2,69,45,both_miss,both_miss,both_miss
+Q076,hi,Banana,dry storage check,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q077,hi,Mango,yellow leaves,0,1,1,0,1,1,1,1,1,0.250000,1.000000,1.000000,4,1,1,both_hit,gained,gained
+Q078,en,Gram,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q079,en,Pea,sap sucking pest,0,1,1,0,1,1,1,1,1,0.250000,1.000000,1.000000,4,1,1,both_hit,gained,gained
+Q080,en,Okra,dry storage check,0,1,1,0,1,1,0,1,1,0.000000,1.000000,1.000000,10,1,1,both_hit,gained,gained
+Q081,hinglish,Tomato,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q082,hinglish,Paddy,leaf feeding insect,1,0,1,1,0,1,1,1,1,1.000000,0.250000,1.000000,1,4,1,gained,both_hit,lost
+Q083,hi,Wheat,dry storage check,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q084,hi,Potato,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q085,en,Maize,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q086,en,Cotton,sap sucking pest,0,1,1,0,1,1,1,1,1,0.250000,1.000000,1.000000,4,1,1,both_hit,gained,gained
+Q087,en,Sugarcane,dry storage check,0,1,1,0,1,1,0,1,1,0.000000,1.000000,1.000000,10,1,1,both_hit,gained,gained
+Q088,hinglish,Onion,yellow leaves,1,0,1,1,1,1,1,1,1,1.000000,0.500000,1.000000,1,2,1,gained,both_hit,lost
+Q089,hinglish,Chilli,leaf feeding insect,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q090,hi,Mustard,dry storage check,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q091,hi,Soybean,yellow leaves,1,0,0,1,0,0,1,0,0,1.000000,0.000000,0.000000,1,12,12,both_miss,lost,lost
+Q092,en,Groundnut,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q093,en,Brinjal,sap sucking pest,0,1,1,0,1,1,1,1,1,0.250000,1.000000,1.000000,4,1,1,both_hit,gained,gained
+Q094,en,Cabbage,dry storage check,0,1,1,0,1,1,0,1,1,0.000000,1.000000,1.000000,10,1,1,both_hit,gained,gained
+Q095,hinglish,Cauliflower,yellow leaves,0,0,0,1,0,0,1,0,0,0.500000,0.000000,0.000000,2,37,16,both_miss,both_miss,both_miss
+Q096,hinglish,Banana,leaf feeding insect,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q097,hi,Mango,dry storage check,0,1,1,0,1,1,1,1,1,0.200000,1.000000,1.000000,5,1,1,both_hit,gained,gained
+Q098,hi,Gram,yellow leaves,0,1,1,0,1,1,1,1,1,0.250000,1.000000,1.000000,4,1,1,both_hit,gained,gained
+Q099,en,Pea,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q100,en,Okra,sap sucking pest,0,1,1,0,1,1,1,1,1,0.250000,1.000000,1.000000,4,1,1,both_hit,gained,gained
+Q101,en,Tomato,dry storage check,0,1,1,0,1,1,0,1,1,0.000000,1.000000,1.000000,10,1,1,both_hit,gained,gained
+Q102,hinglish,Paddy,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q103,hinglish,Wheat,leaf feeding insect,1,0,1,1,0,1,1,0,1,1.000000,0.000000,1.000000,1,10,1,gained,both_hit,lost
+Q104,hi,Potato,dry storage check,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q105,hi,Maize,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q106,en,Cotton,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q107,en,Sugarcane,sap sucking pest,0,1,1,0,1,1,1,1,1,0.250000,1.000000,1.000000,4,1,1,both_hit,gained,gained
+Q108,en,Onion,dry storage check,0,1,1,0,1,1,0,1,1,0.000000,1.000000,1.000000,10,1,1,both_hit,gained,gained
+Q109,hinglish,Chilli,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q110,hinglish,Mustard,leaf feeding insect,1,0,1,1,0,1,1,1,1,1.000000,0.250000,1.000000,1,4,1,gained,both_hit,lost
+Q111,hi,Soybean,dry storage check,1,0,0,1,1,1,1,1,1,1.000000,0.500000,0.500000,1,2,2,both_miss,lost,lost
+Q112,hi,Groundnut,yellow leaves,0,0,0,1,1,1,1,1,1,0.500000,0.333333,0.333333,2,3,3,both_miss,both_miss,both_miss
+Q113,en,Brinjal,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q114,en,Cabbage,sap sucking pest,0,1,1,0,1,1,1,1,1,0.250000,1.000000,1.000000,4,1,1,both_hit,gained,gained
+Q115,en,Cauliflower,dry storage check,0,1,1,0,1,1,0,1,1,0.000000,1.000000,1.000000,10,1,1,both_hit,gained,gained
+Q116,hinglish,Banana,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q117,hinglish,Mango,leaf feeding insect,1,0,1,1,1,1,1,1,1,1.000000,0.500000,1.000000,1,2,1,gained,both_hit,lost
+Q118,hi,Gram,dry storage check,0,1,1,0,1,1,1,1,1,0.200000,1.000000,1.000000,5,1,1,both_hit,gained,gained
+Q119,hi,Pea,yellow leaves,0,1,1,0,1,1,1,1,1,0.250000,1.000000,1.000000,4,1,1,both_hit,gained,gained
+Q120,en,Okra,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q121,en,Tomato,sap sucking pest,0,1,1,0,1,1,1,1,1,0.250000,1.000000,1.000000,4,1,1,both_hit,gained,gained
+Q122,en,Paddy,dry storage check,0,1,1,0,1,1,0,1,1,0.000000,1.000000,1.000000,10,1,1,both_hit,gained,gained
+Q123,hinglish,Wheat,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q124,hinglish,Potato,leaf feeding insect,1,0,1,1,1,1,1,1,1,1.000000,0.333333,1.000000,1,3,1,gained,both_hit,lost
+Q125,hi,Maize,dry storage check,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q126,hi,Cotton,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q127,en,Sugarcane,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q128,en,Onion,sap sucking pest,0,1,1,0,1,1,1,1,1,0.250000,1.000000,1.000000,4,1,1,both_hit,gained,gained
+Q129,en,Chilli,dry storage check,0,1,1,0,1,1,0,1,1,0.000000,1.000000,1.000000,10,1,1,both_hit,gained,gained
+Q130,hinglish,Mustard,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q131,hinglish,Soybean,leaf feeding insect,1,0,0,1,0,0,1,0,0,1.000000,0.000000,0.000000,1,7,6,both_miss,lost,lost
+Q132,hi,Groundnut,dry storage check,0,1,1,0,1,1,0,1,1,0.000000,1.000000,1.000000,9,1,1,both_hit,gained,gained
+Q133,hi,Brinjal,yellow leaves,0,0,0,1,1,1,1,1,1,0.333333,0.333333,0.333333,3,3,3,both_miss,both_miss,both_miss
+Q134,en,Cabbage,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q135,en,Cauliflower,sap sucking pest,0,1,1,0,1,1,1,1,1,0.250000,1.000000,1.000000,4,1,1,both_hit,gained,gained
+Q136,en,Banana,dry storage check,0,1,1,0,1,1,0,1,1,0.000000,1.000000,1.000000,10,1,1,both_hit,gained,gained
+Q137,hinglish,Mango,yellow leaves,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q138,hinglish,Gram,leaf feeding insect,1,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000,1,1,1,both_hit,both_hit,both_hit
+Q139,hi,Pea,dry storage check,0,0,1,0,1,1,1,1,1,0.200000,0.333333,1.000000,5,3,1,gained,gained,both_miss
+Q140,hi,Okra,yellow leaves,0,1,1,1,1,1,1,1,1,0.500000,1.000000,1.000000,2,1,1,both_hit,gained,gained

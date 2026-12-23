@@ -1,0 +1,7 @@
+{
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "records": 900,
+  "embeddingDimension": 384,
+  "createdAt": "2026-07-08T05:52:25.241930+00:00",
+  "sourceFile": "ml/data/knowledge_base_seed_review.csv"
+}

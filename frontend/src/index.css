@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --km-primary: #0f5f2f;
+  --km-primary-dark: #084522;
+  --km-bg: #f6f5ee;
+  --km-surface: #ffffff;
+  --km-text: #10291d;
+  --km-muted: #4d6b58;
+  --km-border: rgba(15, 95, 47, 0.14);
+  --km-accent: #b87900;
+  --km-error: #b42318;
+  color: var(--km-text);
+  background: var(--km-bg);
+  font-family: Inter, "Noto Sans Devanagari", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--km-bg);
+}
+
+/* Mobile-first guards: never allow horizontal page scroll, and make code/debug
+   blocks and long tokens (record IDs, URLs, Devanagari strings) wrap instead of
+   overflowing the phone width. */
+html,
+body,
+#root {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+}
+
+pre {
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+
+img,
+svg,
+video,
+canvas {
+  max-width: 100%;
+  height: auto;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+select,
+textarea,
+input {
+  letter-spacing: 0;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+*:focus-visible {
+  outline: 3px solid rgba(15, 95, 47, 0.28);
+  outline-offset: 2px;
+}

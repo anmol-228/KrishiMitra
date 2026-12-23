@@ -1,0 +1,10 @@
+reference \ predicted,activity_log,crop_cycle_log,crop_cycle_query,crop_health_log,history_query,knowledge_query,reminder_create,reminder_query,unknown
+activity_log,8,1,0,0,0,0,0,0,4
+crop_cycle_log,3,3,2,0,0,0,0,0,0
+crop_cycle_query,0,0,4,0,0,0,0,0,2
+crop_health_log,0,1,0,5,0,0,0,0,1
+history_query,0,0,0,0,5,2,0,0,0
+knowledge_query,0,0,0,2,0,5,0,0,2
+reminder_create,1,0,0,0,0,0,6,0,0
+reminder_query,0,0,0,0,0,0,1,4,1
+unknown,0,0,0,0,0,3,2,0,4

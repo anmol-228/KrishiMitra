@@ -1,0 +1,597 @@
+{
+  "meta": {
+    "label_universe": [
+      "activity_log",
+      "crop_cycle_log",
+      "crop_cycle_query",
+      "crop_health_log",
+      "history_query",
+      "knowledge_query",
+      "reminder_create",
+      "reminder_query",
+      "unknown"
+    ],
+    "zero_division": "0 for precision/recall/F1 when the denominator is 0 (matches sklearn zero_division=0); undefined precision flagged",
+    "macro_average": "unweighted mean over all 9 labels (support>0 for every label)",
+    "weighted_average": "support-weighted mean",
+    "wilson": "95% Wilson score interval, descriptive; assumes independent Bernoulli trials which this set does not demonstrably satisfy",
+    "n": 72,
+    "language_counts": {
+      "en": 32,
+      "hinglish": 21,
+      "hi": 19
+    },
+    "intent_counts": {
+      "activity_log": 13,
+      "crop_cycle_log": 8,
+      "crop_cycle_query": 6,
+      "crop_health_log": 7,
+      "history_query": 7,
+      "knowledge_query": 9,
+      "reminder_create": 7,
+      "reminder_query": 6,
+      "unknown": 9
+    }
+  },
+  "layers": {
+    "raw": {
+      "n": 72,
+      "correct": 42,
+      "incorrect": 30,
+      "accuracy": 0.5833333333333334,
+      "wilson95_accuracy": [
+        0.4680769784187672,
+        0.6901478260220589
+      ],
+      "macro_precision": 0.6156664810173582,
+      "macro_recall": 0.5956111789445122,
+      "macro_f1": 0.5680193444899326,
+      "weighted_precision": 0.603693260930103,
+      "weighted_recall": 0.5833333333333334,
+      "weighted_f1": 0.5557216476334124,
+      "per_language": {
+        "en": {
+          "n": 32,
+          "correct": 22,
+          "incorrect": 10,
+          "accuracy": 0.6875,
+          "wilson95": [
+            0.51433321561082,
+            0.8204745844774248
+          ]
+        },
+        "hi": {
+          "n": 19,
+          "correct": 8,
+          "incorrect": 11,
+          "accuracy": 0.42105263157894735,
+          "wilson95": [
+            0.23141891166171535,
+            0.637240966168742
+          ]
+        },
+        "hinglish": {
+          "n": 21,
+          "correct": 12,
+          "incorrect": 9,
+          "accuracy": 0.5714285714285714,
+          "wilson95": [
+            0.36546554224185784,
+            0.7553003119028359
+          ]
+        }
+      },
+      "per_intent": {
+        "activity_log": {
+          "tp": 10,
+          "fp": 9,
+          "fn": 3,
+          "support": 13,
+          "predicted_count": 19,
+          "precision": 0.5263157894736842,
+          "recall": 0.7692307692307693,
+          "f1": 0.625,
+          "precision_undefined_no_predictions": false
+        },
+        "crop_cycle_log": {
+          "tp": 2,
+          "fp": 3,
+          "fn": 6,
+          "support": 8,
+          "predicted_count": 5,
+          "precision": 0.4,
+          "recall": 0.25,
+          "f1": 0.3076923076923077,
+          "precision_undefined_no_predictions": false
+        },
+        "crop_cycle_query": {
+          "tp": 4,
+          "fp": 5,
+          "fn": 2,
+          "support": 6,
+          "predicted_count": 9,
+          "precision": 0.4444444444444444,
+          "recall": 0.6666666666666666,
+          "f1": 0.5333333333333333,
+          "precision_undefined_no_predictions": false
+        },
+        "crop_health_log": {
+          "tp": 6,
+          "fp": 2,
+          "fn": 1,
+          "support": 7,
+          "predicted_count": 8,
+          "precision": 0.75,
+          "recall": 0.8571428571428571,
+          "f1": 0.7999999999999999,
+          "precision_undefined_no_predictions": false
+        },
+        "history_query": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 4,
+          "support": 7,
+          "predicted_count": 3,
+          "precision": 1.0,
+          "recall": 0.42857142857142855,
+          "f1": 0.6,
+          "precision_undefined_no_predictions": false
+        },
+        "knowledge_query": {
+          "tp": 3,
+          "fp": 4,
+          "fn": 6,
+          "support": 9,
+          "predicted_count": 7,
+          "precision": 0.42857142857142855,
+          "recall": 0.3333333333333333,
+          "f1": 0.375,
+          "precision_undefined_no_predictions": false
+        },
+        "reminder_create": {
+          "tp": 7,
+          "fp": 3,
+          "fn": 0,
+          "support": 7,
+          "predicted_count": 10,
+          "precision": 0.7,
+          "recall": 1.0,
+          "f1": 0.8235294117647058,
+          "precision_undefined_no_predictions": false
+        },
+        "reminder_query": {
+          "tp": 5,
+          "fp": 3,
+          "fn": 1,
+          "support": 6,
+          "predicted_count": 8,
+          "precision": 0.625,
+          "recall": 0.8333333333333334,
+          "f1": 0.7142857142857143,
+          "precision_undefined_no_predictions": false
+        },
+        "unknown": {
+          "tp": 2,
+          "fp": 1,
+          "fn": 7,
+          "support": 9,
+          "predicted_count": 3,
+          "precision": 0.6666666666666666,
+          "recall": 0.2222222222222222,
+          "f1": 0.3333333333333333,
+          "precision_undefined_no_predictions": false
+        }
+      },
+      "predictions_outside_label_universe": 0
+    },
+    "wrapper": {
+      "n": 72,
+      "correct": 44,
+      "incorrect": 28,
+      "accuracy": 0.6111111111111112,
+      "wilson95_accuracy": [
+        0.49562354903304096,
+        0.7153428568880604
+      ],
+      "macro_precision": 0.6777777777777777,
+      "macro_recall": 0.6232702482702482,
+      "macro_f1": 0.6377740058060425,
+      "weighted_precision": 0.655621693121693,
+      "weighted_recall": 0.6111111111111112,
+      "weighted_f1": 0.6217071932432344,
+      "per_language": {
+        "en": {
+          "n": 32,
+          "correct": 19,
+          "incorrect": 13,
+          "accuracy": 0.59375,
+          "wilson95": [
+            0.42260024747333746,
+            0.7448036525707851
+          ]
+        },
+        "hi": {
+          "n": 19,
+          "correct": 12,
+          "incorrect": 7,
+          "accuracy": 0.631578947368421,
+          "wilson95": [
+            0.4103953300354444,
+            0.8085048735804599
+          ]
+        },
+        "hinglish": {
+          "n": 21,
+          "correct": 13,
+          "incorrect": 8,
+          "accuracy": 0.6190476190476191,
+          "wilson95": [
+            0.4087865362145808,
+            0.7924898873599089
+          ]
+        }
+      },
+      "per_intent": {
+        "activity_log": {
+          "tp": 8,
+          "fp": 4,
+          "fn": 5,
+          "support": 13,
+          "predicted_count": 12,
+          "precision": 0.6666666666666666,
+          "recall": 0.6153846153846154,
+          "f1": 0.64,
+          "precision_undefined_no_predictions": false
+        },
+        "crop_cycle_log": {
+          "tp": 3,
+          "fp": 2,
+          "fn": 5,
+          "support": 8,
+          "predicted_count": 5,
+          "precision": 0.6,
+          "recall": 0.375,
+          "f1": 0.4615384615384615,
+          "precision_undefined_no_predictions": false
+        },
+        "crop_cycle_query": {
+          "tp": 4,
+          "fp": 2,
+          "fn": 2,
+          "support": 6,
+          "predicted_count": 6,
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "f1": 0.6666666666666666,
+          "precision_undefined_no_predictions": false
+        },
+        "crop_health_log": {
+          "tp": 5,
+          "fp": 2,
+          "fn": 2,
+          "support": 7,
+          "predicted_count": 7,
+          "precision": 0.7142857142857143,
+          "recall": 0.7142857142857143,
+          "f1": 0.7142857142857143,
+          "precision_undefined_no_predictions": false
+        },
+        "history_query": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 2,
+          "support": 7,
+          "predicted_count": 5,
+          "precision": 1.0,
+          "recall": 0.7142857142857143,
+          "f1": 0.8333333333333333,
+          "precision_undefined_no_predictions": false
+        },
+        "knowledge_query": {
+          "tp": 5,
+          "fp": 5,
+          "fn": 4,
+          "support": 9,
+          "predicted_count": 10,
+          "precision": 0.5,
+          "recall": 0.5555555555555556,
+          "f1": 0.5263157894736842,
+          "precision_undefined_no_predictions": false
+        },
+        "reminder_create": {
+          "tp": 6,
+          "fp": 3,
+          "fn": 1,
+          "support": 7,
+          "predicted_count": 9,
+          "precision": 0.6666666666666666,
+          "recall": 0.8571428571428571,
+          "f1": 0.75,
+          "precision_undefined_no_predictions": false
+        },
+        "reminder_query": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 2,
+          "support": 6,
+          "predicted_count": 4,
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8,
+          "precision_undefined_no_predictions": false
+        },
+        "unknown": {
+          "tp": 4,
+          "fp": 10,
+          "fn": 5,
+          "support": 9,
+          "predicted_count": 14,
+          "precision": 0.2857142857142857,
+          "recall": 0.4444444444444444,
+          "f1": 0.34782608695652173,
+          "precision_undefined_no_predictions": false
+        }
+      },
+      "predictions_outside_label_universe": 0
+    },
+    "router": {
+      "n": 72,
+      "correct": 56,
+      "incorrect": 16,
+      "accuracy": 0.7777777777777778,
+      "wilson95_accuracy": [
+        0.669090449685034,
+        0.8583255651177192
+      ],
+      "macro_precision": 0.7991822991822991,
+      "macro_recall": 0.7704348121014788,
+      "macro_f1": 0.7748677248677249,
+      "weighted_precision": 0.7959054834054835,
+      "weighted_recall": 0.7777777777777778,
+      "weighted_f1": 0.7780092592592592,
+      "per_language": {
+        "en": {
+          "n": 32,
+          "correct": 26,
+          "incorrect": 6,
+          "accuracy": 0.8125,
+          "wilson95": [
+            0.6469084465243861,
+            0.9111045536226888
+          ]
+        },
+        "hi": {
+          "n": 19,
+          "correct": 14,
+          "incorrect": 5,
+          "accuracy": 0.7368421052631579,
+          "wilson95": [
+            0.5120844892295056,
+            0.8819358772791221
+          ]
+        },
+        "hinglish": {
+          "n": 21,
+          "correct": 16,
+          "incorrect": 5,
+          "accuracy": 0.7619047619047619,
+          "wilson95": [
+            0.5490882614178733,
+            0.8937198704460038
+          ]
+        }
+      },
+      "per_intent": {
+        "activity_log": {
+          "tp": 10,
+          "fp": 2,
+          "fn": 3,
+          "support": 13,
+          "predicted_count": 12,
+          "precision": 0.8333333333333334,
+          "recall": 0.7692307692307693,
+          "f1": 0.8,
+          "precision_undefined_no_predictions": false
+        },
+        "crop_cycle_log": {
+          "tp": 5,
+          "fp": 2,
+          "fn": 3,
+          "support": 8,
+          "predicted_count": 7,
+          "precision": 0.7142857142857143,
+          "recall": 0.625,
+          "f1": 0.6666666666666666,
+          "precision_undefined_no_predictions": false
+        },
+        "crop_cycle_query": {
+          "tp": 4,
+          "fp": 2,
+          "fn": 2,
+          "support": 6,
+          "predicted_count": 6,
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "f1": 0.6666666666666666,
+          "precision_undefined_no_predictions": false
+        },
+        "crop_health_log": {
+          "tp": 6,
+          "fp": 1,
+          "fn": 1,
+          "support": 7,
+          "predicted_count": 7,
+          "precision": 0.8571428571428571,
+          "recall": 0.8571428571428571,
+          "f1": 0.8571428571428571,
+          "precision_undefined_no_predictions": false
+        },
+        "history_query": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 2,
+          "support": 7,
+          "predicted_count": 5,
+          "precision": 1.0,
+          "recall": 0.7142857142857143,
+          "f1": 0.8333333333333333,
+          "precision_undefined_no_predictions": false
+        },
+        "knowledge_query": {
+          "tp": 8,
+          "fp": 3,
+          "fn": 1,
+          "support": 9,
+          "predicted_count": 11,
+          "precision": 0.7272727272727273,
+          "recall": 0.8888888888888888,
+          "f1": 0.7999999999999999,
+          "precision_undefined_no_predictions": false
+        },
+        "reminder_create": {
+          "tp": 6,
+          "fp": 3,
+          "fn": 1,
+          "support": 7,
+          "predicted_count": 9,
+          "precision": 0.6666666666666666,
+          "recall": 0.8571428571428571,
+          "f1": 0.75,
+          "precision_undefined_no_predictions": false
+        },
+        "reminder_query": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 2,
+          "support": 6,
+          "predicted_count": 4,
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8,
+          "precision_undefined_no_predictions": false
+        },
+        "unknown": {
+          "tp": 8,
+          "fp": 3,
+          "fn": 1,
+          "support": 9,
+          "predicted_count": 11,
+          "precision": 0.7272727272727273,
+          "recall": 0.8888888888888888,
+          "f1": 0.7999999999999999,
+          "precision_undefined_no_predictions": false
+        }
+      },
+      "predictions_outside_label_universe": 0
+    }
+  },
+  "paired": {
+    "raw_vs_wrapper": {
+      "n": 72,
+      "both_correct": 36,
+      "both_incorrect": 22,
+      "corrected_by_later_layer": 8,
+      "broken_by_later_layer": 6,
+      "net_change": 2,
+      "accuracy_diff_pp": 2.777777777777779,
+      "predictions_identical": 50,
+      "predictions_changed": 22,
+      "outcome_unchanged": 58,
+      "by_language": {
+        "en": {
+          "corrected": 1,
+          "broken": 4,
+          "both_correct": 18,
+          "both_incorrect": 9
+        },
+        "hi": {
+          "corrected": 5,
+          "broken": 1,
+          "both_correct": 7,
+          "both_incorrect": 6
+        },
+        "hinglish": {
+          "corrected": 2,
+          "broken": 1,
+          "both_correct": 11,
+          "both_incorrect": 7
+        }
+      },
+      "exact_mcnemar_two_sided_p_SUPPLEMENTARY": 0.79052734375,
+      "mcnemar_note": "descriptive only; units are hand-authored and not an independent random sample; router rules may have been developed with exposure to this set; no significance claim is made"
+    },
+    "wrapper_vs_router": {
+      "n": 72,
+      "both_correct": 43,
+      "both_incorrect": 15,
+      "corrected_by_later_layer": 13,
+      "broken_by_later_layer": 1,
+      "net_change": 12,
+      "accuracy_diff_pp": 16.666666666666664,
+      "predictions_identical": 57,
+      "predictions_changed": 15,
+      "outcome_unchanged": 58,
+      "by_language": {
+        "en": {
+          "corrected": 7,
+          "broken": 0,
+          "both_correct": 19,
+          "both_incorrect": 6
+        },
+        "hi": {
+          "corrected": 2,
+          "broken": 0,
+          "both_correct": 12,
+          "both_incorrect": 5
+        },
+        "hinglish": {
+          "corrected": 4,
+          "broken": 1,
+          "both_correct": 12,
+          "both_incorrect": 4
+        }
+      },
+      "exact_mcnemar_two_sided_p_SUPPLEMENTARY": 0.0018310546875,
+      "mcnemar_note": "descriptive only; units are hand-authored and not an independent random sample; router rules may have been developed with exposure to this set; no significance claim is made"
+    },
+    "raw_vs_router": {
+      "n": 72,
+      "both_correct": 38,
+      "both_incorrect": 12,
+      "corrected_by_later_layer": 18,
+      "broken_by_later_layer": 4,
+      "net_change": 14,
+      "accuracy_diff_pp": 19.444444444444443,
+      "predictions_identical": 46,
+      "predictions_changed": 26,
+      "outcome_unchanged": 50,
+      "by_language": {
+        "en": {
+          "corrected": 5,
+          "broken": 1,
+          "both_correct": 21,
+          "both_incorrect": 5
+        },
+        "hi": {
+          "corrected": 7,
+          "broken": 1,
+          "both_correct": 7,
+          "both_incorrect": 4
+        },
+        "hinglish": {
+          "corrected": 6,
+          "broken": 2,
+          "both_correct": 10,
+          "both_incorrect": 3
+        }
+      },
+      "exact_mcnemar_two_sided_p_SUPPLEMENTARY": 0.004343509674072266,
+      "mcnemar_note": "descriptive only; units are hand-authored and not an independent random sample; router rules may have been developed with exposure to this set; no significance claim is made"
+    }
+  },
+  "historical_reference": {
+    "raw": "42/72",
+    "wrapper": "44/72",
+    "router": "56/72"
+  }
+}
