@@ -47,6 +47,7 @@ test("scopedUserId only accepts plain strings/numbers; operator objects become t
   assert.equal(scopedUserId(["a", "b"]), "");
   assert.deepEqual(primitiveFilter({ crop: "Tomato", userId: { $ne: "x" }, $where: "1", n: 2, ok: true, u: undefined }), {
     crop: "Tomato",
+    userId: "",
     n: 2,
     ok: true
   });

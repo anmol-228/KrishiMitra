@@ -3,7 +3,7 @@ const asyncHandler = require("../utils/asyncHandler");
 const { createOrUpdateCropCycle, getActiveCropCycles } = require("../services/cropCycleService");
 const { isDbConnected } = require("../services/dbState");
 const memoryStore = require("../services/memoryStore");
-const { scopedUserId, primitiveFilter } = require("../utils/userScope");
+const { scopedUserId, primitiveFilter, safeBody } = require("../utils/userScope");
 
 // Optional ?userId=... ownership scope shared by the get/update handlers.
 function ownerFilter(req) {
@@ -39,7 +39,7 @@ exports.getCropCycle = asyncHandler(async (req, res) => {
 
 exports.updateCropCycle = asyncHandler(async (req, res) => {
   // The owner of a record is fixed: a request body may not reassign it.
-  const { userId: _ignoredUserId, _id: _ignoredId, ...patch } = req.body || {};
+  const { userId: _ignoredUserId, ...patch } = safeBody(req.body);
   const owner = ownerFilter(req);
   const cropCycle = isDbConnected()
     ? await CropCycle.findOneAndUpdate({ _id: req.params.id, ...owner }, patch, { new: true })

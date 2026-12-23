@@ -10,6 +10,7 @@
 ![Python 3.12](https://img.shields.io/badge/Python-3.12-166534)
 ![Node.js 24](https://img.shields.io/badge/Node.js-24-166534)
 ![License: MIT](https://img.shields.io/badge/license-MIT-0F5F2F)
+[![CI](https://github.com/anmol-228/KrishiMitra/actions/workflows/ci.yml/badge.svg)](https://github.com/anmol-228/KrishiMitra/actions/workflows/ci.yml)
 
 Developed as a research project in June and July 2026. Formal title: *A Multilingual Voice-First Machine Learning Framework for Structured Farm Lifecycle Management and Agricultural Knowledge Retrieval*.
 
@@ -178,7 +179,7 @@ Remove-Item Env:ENABLE_SEMANTIC_KB
 npm.cmd --prefix frontend run build
 ```
 
-134 of 134 backend tests passed on Windows 11 (December 2026). There are no frontend unit tests. Passing tests show the code behaves as written, not that its advice is right.
+135 of 135 backend tests passed on Windows 11 (December 2026). There are no frontend unit tests. Passing tests show the code behaves as written, not that its advice is right.
 
 ## Repository layout
 

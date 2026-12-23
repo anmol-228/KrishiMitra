@@ -64,3 +64,10 @@ test("the activity timeline is scoped to the requested user", async () => {
   assert.equal(await read({ userId: "timeline_bob" }), 0);
   assert.equal(await read({ userId: { $ne: "x" } }), 0);
 });
+
+test("an operator userId narrows list queries instead of removing the scope", () => {
+  const { primitiveFilter, safeBody } = require("../utils/userScope");
+  assert.deepEqual(primitiveFilter({ userId: { $ne: "x" } }), { userId: "" });
+  assert.deepEqual(primitiveFilter({ userId: undefined }), {});
+  assert.deepEqual(safeBody({ notes: "n", _id: "1", $set: { userId: "x" } }), { notes: "n" });
+});

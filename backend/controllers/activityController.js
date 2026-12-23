@@ -2,7 +2,7 @@ const Activity = require("../models/Activity");
 const asyncHandler = require("../utils/asyncHandler");
 const memoryStore = require("../services/memoryStore");
 const { isDbConnected } = require("../services/dbState");
-const { scopedUserId, primitiveFilter } = require("../utils/userScope");
+const { scopedUserId, primitiveFilter, safeBody } = require("../utils/userScope");
 
 function sortByDateDesc(items) {
   return [...items].sort((a, b) => new Date(b.date || b.createdAt || 0) - new Date(a.date || a.createdAt || 0));
@@ -29,10 +29,10 @@ exports.listActivities = asyncHandler(async (req, res) => {
 
 exports.createActivity = asyncHandler(async (req, res) => {
   if (isDbConnected()) {
-    res.status(201).json(await Activity.create(req.body));
+    res.status(201).json(await Activity.create(safeBody(req.body)));
     return;
   }
-  res.status(201).json(memoryStore.add("activities", { ...req.body, date: req.body.date || new Date() }));
+  res.status(201).json(memoryStore.add("activities", { ...safeBody(req.body), date: req.body.date || new Date() }));
 });
 
 exports.recentActivities = asyncHandler(async (req, res) => {

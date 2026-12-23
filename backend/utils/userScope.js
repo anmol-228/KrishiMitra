@@ -19,6 +19,11 @@ function primitiveFilter(query = {}) {
   const out = {};
   for (const [key, value] of Object.entries(query || {})) {
     if (key.startsWith("$")) continue;
+    // An odd userId must narrow the query to the anonymous scope, never widen it by vanishing.
+    if (key === "userId" && value !== undefined) {
+      out.userId = scopedUserId(value);
+      continue;
+    }
     if (typeof value === "string" || typeof value === "number" || typeof value === "boolean") {
       out[key] = value;
     }
@@ -26,4 +31,11 @@ function primitiveFilter(query = {}) {
   return out;
 }
 
-module.exports = { scopedUserId, primitiveFilter };
+// Request bodies are client-controlled: drop Mongo operators and _id, keep userId a plain string.
+function safeBody(body = {}) {
+  const out = Object.fromEntries(Object.entries(body || {}).filter(([key]) => !key.startsWith("$") && key !== "_id"));
+  if ("userId" in out) out.userId = scopedUserId(out.userId);
+  return out;
+}
+
+module.exports = { scopedUserId, primitiveFilter, safeBody };
